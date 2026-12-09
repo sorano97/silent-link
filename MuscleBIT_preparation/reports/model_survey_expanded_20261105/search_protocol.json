@@ -1,0 +1,798 @@
+{
+  "date": "2026-11-05",
+  "description": "今回の追加調査で記録した検索・ページ確認操作。前回80件の全操作と追加調査冒頭の一部検索は含まない。検索結果数・スクリーニング論文数ではない。アクセス失敗や無関係だった候補も監査用に残す。内部参照は可能な範囲でURLへ置換した。",
+  "query_count": 85,
+  "actions": [
+    {
+      "search_query": [
+        {
+          "q": "\"silent speech\" EMG \"neural network\" 2003 Jorgensen"
+        },
+        {
+          "q": "\"EMG\" \"speech recognition\" \"2006\" Jou Schultz"
+        },
+        {
+          "q": "\"silent speech\" \"parallel inception\" neural network"
+        },
+        {
+          "q": "\"silent speech\" \"sEMG\" \"2026\" model recognition"
+        }
+      ]
+    },
+    {
+      "search_query": [
+        {
+          "q": "\"silent speech\" \"Mamba\""
+        },
+        {
+          "q": "\"silent speech\" \"diffusion\" EMG"
+        },
+        {
+          "q": "\"silent speech\" \"graph convolutional\" electromyography"
+        },
+        {
+          "q": "\"silent speech\" \"attention\" \"hybrid\" \"electromyogram\""
+        }
+      ]
+    },
+    {
+      "search_query": [
+        {
+          "q": "\"electromyography\" \"speech\" \"GAN\" synthesis"
+        },
+        {
+          "q": "\"silent speech\" \"sEMG\" \"network\" \"2025\" -review"
+        },
+        {
+          "q": "\"silent speech\" \"sEMG\" \"network\" \"2024\" -review"
+        },
+        {
+          "q": "\"silent speech\" \"Mamba\" \"EMG-To-Speech\""
+        }
+      ]
+    },
+    {
+      "search_query": [
+        {
+          "q": "\"GETS: Guiding EMG-to-Speech\" site.isca-archive.org"
+        },
+        {
+          "q": "\"silent speech\" \"2026\" site.isca-archive.org"
+        },
+        {
+          "q": "\"EMG\" \"2025\" site.isca-archive.org \"speech\" -EEG -review"
+        },
+        {
+          "q": "\"EMG\" \"2024\" site.isca-archive.org speech -review"
+        }
+      ]
+    },
+    {
+      "open": [
+        {
+          "ref_id": "https://www.isca-archive.org/interspeech_2026/"
+        },
+        {
+          "ref_id": "https://github.com/timeseriesAI/tsai"
+        },
+        {
+          "ref_id": "https://www.aeon-toolkit.org/en/stable/api_reference/classification.html"
+        },
+        {
+          "ref_id": "https://github.com/supernaiter/silent-speech-review"
+        }
+      ]
+    },
+    {
+      "find": [
+        {
+          "ref_id": "https://www.isca-archive.org/interspeech_2026/",
+          "pattern": "EMG"
+        },
+        {
+          "ref_id": "https://www.isca-archive.org/interspeech_2026/",
+          "pattern": "Electromyography"
+        },
+        {
+          "ref_id": "https://github.com/timeseriesAI/tsai",
+          "pattern": "Models"
+        },
+        {
+          "ref_id": "https://www.aeon-toolkit.org/en/stable/api_reference/classification.html",
+          "pattern": "Shapelet"
+        },
+        {
+          "ref_id": "https://github.com/supernaiter/silent-speech-review",
+          "pattern": "Surface EMG"
+        }
+      ]
+    },
+    {
+      "click": [
+        {
+          "ref_id": "https://www.isca-archive.org/interspeech_2026/",
+          "id": 985
+        },
+        {
+          "ref_id": "https://www.isca-archive.org/interspeech_2026/",
+          "id": 986
+        },
+        {
+          "ref_id": "https://github.com/supernaiter/silent-speech-review",
+          "id": 90
+        },
+        {
+          "ref_id": "https://github.com/supernaiter/silent-speech-review",
+          "id": 115
+        },
+        {
+          "ref_id": "https://github.com/supernaiter/silent-speech-review",
+          "id": 120
+        },
+        {
+          "ref_id": "https://github.com/supernaiter/silent-speech-review",
+          "id": 124
+        },
+        {
+          "ref_id": "https://github.com/supernaiter/silent-speech-review",
+          "id": 127
+        }
+      ]
+    },
+    {
+      "search_query": [
+        {
+          "q": "\"AESSI\" \"silent speech\""
+        },
+        {
+          "q": "\"CS-ETS\" \"Samba\""
+        },
+        {
+          "q": "\"CAT-Net\" \"Tone\" \"EMG\""
+        },
+        {
+          "q": "\"From Silent Signals to Natural Language\""
+        }
+      ]
+    },
+    {
+      "search_query": [
+        {
+          "q": "\"silent speech\" \"extreme learning\""
+        },
+        {
+          "q": "\"silent speech\" \"random vector\" functional"
+        },
+        {
+          "q": "\"silent speech\" \"wavelet\" \"neural\" Jorgensen"
+        },
+        {
+          "q": "\"silent speech\" \"conditional random\" EMG"
+        }
+      ]
+    },
+    {
+      "search_query": [
+        {
+          "q": "site.ntrs.nasa.gov \"Sub Auditory\" \"Jorgensen\""
+        },
+        {
+          "q": "\"EMG-Based Speech Recognition Using Hidden Markov Models With Global Control Variables\""
+        },
+        {
+          "q": "\"Multi-stream HMM\" \"EMG\""
+        },
+        {
+          "q": "\"Development of sEMG sensors and algorithms for silent speech recognition\""
+        }
+      ]
+    },
+    {
+      "search_query": [
+        {
+          "q": "time series classification self supervised learning TS-TCC TNC TFC TimeMAE official github"
+        },
+        {
+          "q": "time series classification foundation Mantis MantisV2 RocketPFN official"
+        },
+        {
+          "q": "time series classification state space S4 Mamba S5 official github"
+        },
+        {
+          "q": "tabular deep learning FT-Transformer TabNet SAINT NODE TabR TabM official"
+        }
+      ]
+    },
+    {
+      "open": [
+        {
+          "ref_id": "https://github.com/emadeldeen24/TS-TCC"
+        },
+        {
+          "ref_id": "https://github.com/sanatonek/TNC"
+        },
+        {
+          "ref_id": "https://github.com/mims-harvard/TFC-pretraining"
+        },
+        {
+          "ref_id": "https://github.com/Mingyue-Cheng/TimeMAE"
+        },
+        {
+          "ref_id": "https://github.com/thuml/Time-Series-Library"
+        },
+        {
+          "ref_id": "https://github.com/state-spaces/mamba"
+        },
+        {
+          "ref_id": "https://github.com/lindermanlab/S5"
+        },
+        {
+          "ref_id": "https://deeptab.readthedocs.io/en/stable/getting_started/overview.html"
+        }
+      ]
+    },
+    {
+      "search_query": [
+        {
+          "q": "\"silent speech\" \"network\" \"sEMG\" \"domain adaptation\""
+        },
+        {
+          "q": "\"silent speech\" \"sEMG\" \"multi-task\" neural network"
+        },
+        {
+          "q": "\"silent speech\" \"CNN\" \"2021\" \"electromyography\""
+        },
+        {
+          "q": "\"silent speech\" \"neural network\" \"2023\" \"high-density\""
+        }
+      ]
+    },
+    {
+      "search_query": [
+        {
+          "q": "\"KDE-SSI\" \"MuscleBIT\""
+        },
+        {
+          "q": "\"EMG-based cross-subject silent speech recognition using conditional domain adversarial network\""
+        },
+        {
+          "q": "\"Silent Speech Reconstruction Network\" SSRNet"
+        },
+        {
+          "q": "\"silent speech\" \"Deep Canonical\" electromyography"
+        }
+      ],
+      "open": [
+        {
+          "ref_id": "https://laiwenq.github.io/assets/pdf/kde_ssi.pdf"
+        },
+        {
+          "ref_id": "https://cse.lmu.edu/media/lmucse/departments/electricalengineering/CPaper11.pdf"
+        },
+        {
+          "ref_id": "https://ietresearch.onlinelibrary.wiley.com/doi/abs/10.1049/ell2.13285"
+        },
+        {
+          "ref_id": "https://pubmed.ncbi.nlm.nih.gov/37040243/"
+        }
+      ]
+    },
+    {
+      "search_query": [
+        {
+          "q": "\"silent speech\" \"meta-learning\" EMG"
+        },
+        {
+          "q": "\"silent speech\" \"SVM\" \"2016\" Bangla"
+        },
+        {
+          "q": "\"EMG-to-Speech\" \"unit selection\""
+        },
+        {
+          "q": "\"EMG-to-Speech\" \"soft speech units\""
+        }
+      ]
+    },
+    {
+      "search_query": [
+        {
+          "q": "\"Adaptation of an EMG-Based Speech Recognizer via Meta-Learning\""
+        },
+        {
+          "q": "\"silent speech\" 筋電 モデル ニューラルネット 認識"
+        },
+        {
+          "q": "\"Voiceless Bangla Vowel Recognition Using sEMG Signal\""
+        },
+        {
+          "q": "\"silent speech\" \"sEMG\" \"support vector\" \"Bayesian\""
+        }
+      ]
+    },
+    {
+      "search_query": [
+        {
+          "q": "\"Myo-electric signals to augment speech recognition\" Chan 2001"
+        },
+        {
+          "q": "\"Small-vocabulary speech recognition using surface electromyography\" neural"
+        },
+        {
+          "q": "\"Modeling coarticulation in EMG-based continuous speech recognition\""
+        },
+        {
+          "q": "\"EMG\" \"speech\" \"Gaussian mixture\" Toth 2009"
+        }
+      ]
+    },
+    {
+      "search_query": [
+        {
+          "q": "\"Ti-MAE\" \"Time Series\""
+        },
+        {
+          "q": "\"TimeDRL\" \"github\""
+        },
+        {
+          "q": "\"TimesURL\" \"github\""
+        },
+        {
+          "q": "\"TS-CoT\" \"github\""
+        }
+      ]
+    },
+    {
+      "open": [
+        {
+          "ref_id": "https://github.com/gzerveas/mvts_transformer"
+        },
+        {
+          "ref_id": "https://github.com/White-Link/UnsupervisedScalableRepresentationLearningTimeSeries"
+        },
+        {
+          "ref_id": "https://github.com/sanatonek/TNC_representation_learning"
+        },
+        {
+          "ref_id": "https://github.com/thuml/SimMTM"
+        },
+        {
+          "ref_id": "https://github.com/thuml/TimeSiam"
+        },
+        {
+          "ref_id": "https://github.com/Alrash/TimesURL"
+        },
+        {
+          "ref_id": "https://github.com/emadeldeen24/CA-TCC"
+        },
+        {
+          "ref_id": "https://github.com/Navidfoumani/ConvTran"
+        }
+      ]
+    },
+    {
+      "search_query": [
+        {
+          "q": "\"RocketPFN\" arxiv"
+        },
+        {
+          "q": "\"CauKer\" time series foundation"
+        },
+        {
+          "q": "\"TiCT\" time series classification in context"
+        },
+        {
+          "q": "\"TS2Vec-FM\" time series"
+        }
+      ]
+    },
+    {
+      "open": [
+        {
+          "ref_id": "https://arxiv.org/abs/2606.21786"
+        },
+        {
+          "ref_id": "https://arxiv.org/abs/2602.00620"
+        },
+        {
+          "ref_id": "https://arxiv.org/abs/2607.07500"
+        },
+        {
+          "ref_id": "https://arxiv.org/abs/2608.24033"
+        },
+        {
+          "ref_id": "https://arxiv.org/abs/2602.17868"
+        },
+        {
+          "ref_id": "https://arxiv.org/abs/2605.27406"
+        },
+        {
+          "ref_id": "https://arxiv.org/abs/2609.21436"
+        },
+        {
+          "ref_id": "https://arxiv.org/abs/2607.18629"
+        }
+      ]
+    },
+    {
+      "open": [
+        {
+          "ref_id": "https://scikit-learn.org/stable/supervised_learning.html"
+        },
+        {
+          "ref_id": "https://scikit-learn.org/stable/modules/semi_supervised.html"
+        },
+        {
+          "ref_id": "https://scikit-learn.org/stable/modules/sgd.html"
+        },
+        {
+          "ref_id": "https://river.ml/latest/api/overview/"
+        },
+        {
+          "ref_id": "https://pyriemann.readthedocs.io/en/latest/api.html"
+        },
+        {
+          "ref_id": "https://reservoirpy.readthedocs.io/en/latest/user_guide/quickstart.html"
+        },
+        {
+          "ref_id": "https://github.com/sktime/sktime/blob/main/sktime/classification/distance_based/__init__.py"
+        },
+        {
+          "ref_id": "https://www.aeon-toolkit.org/en/stable/api_reference/distances.html"
+        }
+      ]
+    },
+    {
+      "search_query": [
+        {
+          "q": "site.river.ml \"AdaptiveRandomForestClassifier\" \"HoeffdingTreeClassifier\""
+        },
+        {
+          "q": "site.arxiv.org TabDPT TabSTAR TabICL foundation model tabular"
+        },
+        {
+          "q": "site.arxiv.org \"extreme learning machine\" original Huang"
+        },
+        {
+          "q": "site.arxiv.org \"Kolmogorov-Arnold Networks\""
+        }
+      ],
+      "open": [
+        {
+          "ref_id": "https://github.com/dreamquark-ai/tabnet"
+        },
+        {
+          "ref_id": "https://github.com/soda-inria/tabicl"
+        },
+        {
+          "ref_id": "https://interpret.ml/docs/ebm.html"
+        },
+        {
+          "ref_id": "https://imbalanced-learn.org/stable/ensemble.html"
+        }
+      ]
+    },
+    {
+      "open": [
+        {
+          "ref_id": "https://github.com/LAMDA-Tabular/TALENT"
+        }
+      ],
+      "find": [
+        {
+          "ref_id": "https://pyriemann.readthedocs.io/en/latest/api.html",
+          "pattern": "MDM"
+        },
+        {
+          "ref_id": "https://github.com/thuml/Time-Series-Library",
+          "pattern": "Classification"
+        }
+      ]
+    },
+    {
+      "search_query": [
+        {
+          "q": "\"Speaking Without Sound\" \"Facial Inputs Only\""
+        },
+        {
+          "q": "\"Silent Speech Recognition using Electromyography Signals\" autoregressive"
+        },
+        {
+          "q": "\"Neural Chinese silent speech recognition\" transformer"
+        },
+        {
+          "q": "\"Non-Audible Speech Classification Using Deep Learning Approaches\""
+        }
+      ]
+    },
+    {
+      "search_query": [
+        {
+          "q": "\"Convbi-ensemble\" silent speech"
+        },
+        {
+          "q": "\"silent speech\" \"MUTE\" model EMG"
+        },
+        {
+          "q": "\"silent speech\" \"DRDA\" electromyography"
+        },
+        {
+          "q": "\"silent speech\" \"Bayes network\" Dobrucki"
+        }
+      ]
+    },
+    {
+      "find": [
+        {
+          "ref_id": "https://github.com/LAMDA-Tabular/TALENT",
+          "pattern": "Supported"
+        },
+        {
+          "ref_id": "https://github.com/LAMDA-Tabular/TALENT",
+          "pattern": "DANets"
+        },
+        {
+          "ref_id": "https://www.aeon-toolkit.org/en/stable/api_reference/classification.html",
+          "pattern": "Feature-based"
+        },
+        {
+          "ref_id": "https://www.aeon-toolkit.org/en/stable/api_reference/distances.html",
+          "pattern": "Amerced"
+        }
+      ]
+    },
+    {
+      "open": [
+        {
+          "ref_id": "https://pytorch-geometric.readthedocs.io/en/latest/modules/nn.html"
+        },
+        {
+          "ref_id": "https://snntorch.readthedocs.io/en/latest/tutorials/tutorial_6.html"
+        },
+        {
+          "ref_id": "https://github.com/YuliaRubanova/latent_ode"
+        },
+        {
+          "ref_id": "https://github.com/patrick-kidger/NeuralCDE"
+        },
+        {
+          "ref_id": "https://github.com/YanxuanWei/PatchMTSC"
+        },
+        {
+          "ref_id": "https://github.com/LAMDA-Tabular/TALENT"
+        }
+      ]
+    },
+    {
+      "open": [
+        {
+          "ref_id": "https://arxiv.org/abs/2610.28602"
+        },
+        {
+          "ref_id": "https://arxiv.org/abs/2502.15637"
+        },
+        {
+          "ref_id": "https://arxiv.org/abs/2511.19694"
+        },
+        {
+          "ref_id": "https://arxiv.org/abs/2502.05564"
+        }
+      ]
+    },
+    {
+      "search_query": [
+        {
+          "q": "\"least squares support vector machine\" Suykens 1999 pdf"
+        },
+        {
+          "q": "\"Sparse Bayesian Learning and the Relevance Vector Machine\" JMLR"
+        },
+        {
+          "q": "\"Online Passive-Aggressive Algorithms\" JMLR"
+        },
+        {
+          "q": "\"radial basis function networks\" Broomhead Lowe 1988"
+        }
+      ],
+      "open": [
+        {
+          "ref_id": "https://scikit-learn.org/stable/modules/density.html"
+        },
+        {
+          "ref_id": "https://scikit-learn.org/stable/modules/ensemble.html"
+        },
+        {
+          "ref_id": "https://scikit-learn.org/stable/modules/neighbors.html"
+        }
+      ]
+    },
+    {
+      "open": [
+        {
+          "ref_id": "https://docs.nvidia.com/nemo-framework/user-guide/latest/nemotoolkit/asr/models.html"
+        },
+        {
+          "ref_id": "https://github.com/espnet/espnet"
+        },
+        {
+          "ref_id": "https://arxiv.org/abs/1211.3711"
+        },
+        {
+          "ref_id": "https://arxiv.org/abs/2205.03073"
+        },
+        {
+          "ref_id": "https://arxiv.org/abs/2210.00077"
+        },
+        {
+          "ref_id": "https://arxiv.org/abs/2206.00888"
+        },
+        {
+          "ref_id": "https://arxiv.org/abs/2010.10504"
+        }
+      ]
+    },
+    {
+      "find": [
+        {
+          "ref_id": "https://docs.nvidia.com/nemo-framework/user-guide/latest/nemotoolkit/asr/models.html",
+          "pattern": "QuartzNet"
+        },
+        {
+          "ref_id": "https://github.com/espnet/espnet",
+          "pattern": "Branchformer"
+        }
+      ],
+      "search_query": [
+        {
+          "q": "Branchformer original paper arxiv 2022"
+        },
+        {
+          "q": "Zipformer paper arxiv encoder speech recognition"
+        }
+      ],
+      "open": [
+        {
+          "ref_id": "https://scikit-learn.org/stable/modules/linear_model.html"
+        },
+        {
+          "ref_id": "https://imbalanced-learn.org/stable/ensemble.html"
+        },
+        {
+          "ref_id": "https://interpret.ml/docs/ebm.html"
+        }
+      ]
+    },
+    {
+      "open": [
+        {
+          "ref_id": "https://docs.nvidia.com/nemo-framework/user-guide/latest/nemotoolkit/asr/models.html",
+          "lineno": 370
+        },
+        {
+          "ref_id": "https://scikit-learn.org/stable/modules/semi_supervised.html"
+        },
+        {
+          "ref_id": "https://www.jmlr.org/papers/volume1/tipping01a/tipping01a.pdf"
+        },
+        {
+          "ref_id": "https://extreme-learning-machines.org/pdf/ELM-NC-2006.pdf"
+        }
+      ]
+    },
+    {
+      "open": [
+        {
+          "ref_id": "https://laiwenq.github.io/assets/pdf/kde_ssi.pdf"
+        },
+        {
+          "ref_id": "https://cse.lmu.edu/media/lmucse/departments/electricalengineering/CPaper11.pdf"
+        },
+        {
+          "ref_id": "https://arxiv.org/abs/2602.06460"
+        },
+        {
+          "ref_id": "https://arxiv.org/abs/2506.11862"
+        },
+        {
+          "ref_id": "https://arxiv.org/abs/2609.21288"
+        },
+        {
+          "ref_id": "https://www.isca-archive.org/interspeech_2026/lee26v_interspeech.html"
+        }
+      ]
+    },
+    {
+      "find": [
+        {
+          "ref_id": "https://laiwenq.github.io/assets/pdf/kde_ssi.pdf",
+          "pattern": "1000"
+        },
+        {
+          "ref_id": "https://laiwenq.github.io/assets/pdf/kde_ssi.pdf",
+          "pattern": "85.9"
+        },
+        {
+          "ref_id": "https://cse.lmu.edu/media/lmucse/departments/electricalengineering/CPaper11.pdf",
+          "pattern": "wavelet"
+        },
+        {
+          "ref_id": "https://docs.nvidia.com/nemo-framework/user-guide/latest/nemotoolkit/asr/models.html",
+          "pattern": "ContextNet"
+        }
+      ]
+    },
+    {
+      "search_query": [
+        {
+          "q": "\"silent speech\" \"electromyography\" \"2026\" model -site:reddit.com -site:arxivlens.com"
+        },
+        {
+          "q": "\"silent speech\" \"EMG\" \"2025\" recognition model architecture"
+        },
+        {
+          "q": "\"silent speech\" \"sEMG\" \"2024\" attention classification model"
+        },
+        {
+          "q": "\"silent speech\" \"EMG\" classifier \"1995\""
+        }
+      ]
+    },
+    {
+      "open": [
+        {
+          "ref_id": "https://arxiv.org/abs/2610.27678"
+        },
+        {
+          "ref_id": "https://www.isca-archive.org/interspeech_2025/inoue25b_interspeech.pdf"
+        }
+      ],
+      "search_query": [
+        {
+          "q": "\"EMG\" \"silent speech\" \"2026\" \"network\" -site:reddit.com -site:researchgate.net -site:arxivlens.com -review"
+        },
+        {
+          "q": "\"electromyographic\" \"speech recognition\" \"1995\" neural"
+        },
+        {
+          "q": "NASA subvocal speech recognition 2004 neural network Jorgensen Lee Agabon paper"
+        }
+      ]
+    },
+    {
+      "open": [
+        {
+          "ref_id": "https://arxiv.org/abs/2610.27678",
+          "lineno": 8
+        },
+        {
+          "ref_id": "https://ntrs.nasa.gov/citations/20030018896"
+        },
+        {
+          "ref_id": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13537912/"
+        }
+      ],
+      "find": [
+        {
+          "ref_id": "https://www.isca-archive.org/interspeech_2025/inoue25b_interspeech.pdf",
+          "pattern": "network"
+        },
+        {
+          "ref_id": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13537912/",
+          "pattern": "model"
+        }
+      ]
+    },
+    {
+      "open": [
+        {
+          "ref_id": "https://arxiv.org/abs/2606.09667"
+        },
+        {
+          "ref_id": "https://arxiv.org/abs/2508.02879"
+        },
+        {
+          "ref_id": "https://pubmed.ncbi.nlm.nih.gov/42694022/"
+        }
+      ]
+    }
+  ]
+}

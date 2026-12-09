@@ -1,0 +1,4428 @@
+{
+  "SL001": {
+    "status": "ok",
+    "model": {
+      "id": "SL001",
+      "name": "縮小推定LDA（現行）",
+      "kind": "sklearn",
+      "cls": "sklearn.discriminant_analysis.LinearDiscriminantAnalysis",
+      "params": {
+        "solver": "lsqr",
+        "shrinkage": "auto"
+      },
+      "view": "strict",
+      "adaptation": ""
+    },
+    "cv": {
+      "accuracy": 0.6530612244897959
+    },
+    "elapsed_seconds": 0.7794694170006551
+  },
+  "SL002": {
+    "status": "ok",
+    "model": {
+      "id": "SL002",
+      "name": "OAS共分散推定を使うLDA",
+      "kind": "oas_lda",
+      "cls": "",
+      "params": {},
+      "view": "strict",
+      "adaptation": ""
+    },
+    "cv": {
+      "accuracy": 0.6938775510204082
+    },
+    "elapsed_seconds": 0.09349266701610759
+  },
+  "SL003": {
+    "status": "ok",
+    "model": {
+      "id": "SL003",
+      "name": "通常LDA（縮小なし）",
+      "kind": "sklearn",
+      "cls": "sklearn.discriminant_analysis.LinearDiscriminantAnalysis",
+      "params": {
+        "solver": "svd"
+      },
+      "view": "strict",
+      "adaptation": ""
+    },
+    "cv": {
+      "accuracy": 0.7142857142857143
+    },
+    "elapsed_seconds": 0.08168808300979435
+  },
+  "SL004": {
+    "status": "ok",
+    "model": {
+      "id": "SL004",
+      "name": "正則化QDA",
+      "kind": "sklearn",
+      "cls": "sklearn.discriminant_analysis.QuadraticDiscriminantAnalysis",
+      "params": {
+        "reg_param": 0.1
+      },
+      "view": "strict",
+      "adaptation": ""
+    },
+    "cv": {
+      "accuracy": 0.5918367346938775
+    },
+    "elapsed_seconds": 0.08288270904449746
+  },
+  "SL005": {
+    "status": "ok",
+    "model": {
+      "id": "SL005",
+      "name": "L2ロジスティック回帰",
+      "kind": "sklearn",
+      "cls": "sklearn.linear_model.LogisticRegression",
+      "params": {
+        "C": 1,
+        "max_iter": 1000
+      },
+      "view": "strict",
+      "adaptation": ""
+    },
+    "cv": {
+      "accuracy": 0.6326530612244898
+    },
+    "elapsed_seconds": 0.09977037500357255
+  },
+  "SL006": {
+    "status": "ok",
+    "model": {
+      "id": "SL006",
+      "name": "Ridge Classifier",
+      "kind": "sklearn",
+      "cls": "sklearn.linear_model.RidgeClassifier",
+      "params": {
+        "alpha": 1
+      },
+      "view": "strict",
+      "adaptation": ""
+    },
+    "cv": {
+      "accuracy": 0.673469387755102
+    },
+    "elapsed_seconds": 0.0789975409861654
+  },
+  "SL007": {
+    "status": "ok",
+    "model": {
+      "id": "SL007",
+      "name": "線形SVM",
+      "kind": "sklearn",
+      "cls": "sklearn.svm.LinearSVC",
+      "params": {
+        "C": 1,
+        "max_iter": 5000
+      },
+      "view": "strict",
+      "adaptation": ""
+    },
+    "cv": {
+      "accuracy": 0.6122448979591837
+    },
+    "elapsed_seconds": 0.09570445900317281
+  },
+  "SL008": {
+    "status": "ok",
+    "model": {
+      "id": "SL008",
+      "name": "RBFカーネルSVM",
+      "kind": "sklearn",
+      "cls": "sklearn.svm.SVC",
+      "params": {
+        "C": 1,
+        "kernel": "rbf",
+        "gamma": "scale"
+      },
+      "view": "strict",
+      "adaptation": ""
+    },
+    "cv": {
+      "accuracy": 0.4897959183673469
+    },
+    "elapsed_seconds": 0.09985166596015915
+  },
+  "SL009": {
+    "status": "ok",
+    "model": {
+      "id": "SL009",
+      "name": "多項式カーネルSVM",
+      "kind": "sklearn",
+      "cls": "sklearn.svm.SVC",
+      "params": {
+        "C": 1,
+        "kernel": "poly",
+        "degree": 3,
+        "gamma": "scale"
+      },
+      "view": "strict",
+      "adaptation": ""
+    },
+    "cv": {
+      "accuracy": 0.46938775510204084
+    },
+    "elapsed_seconds": 0.07856395799899474
+  },
+  "SL010": {
+    "status": "ok",
+    "model": {
+      "id": "SL010",
+      "name": "k近傍法（kNN）",
+      "kind": "sklearn",
+      "cls": "sklearn.neighbors.KNeighborsClassifier",
+      "params": {
+        "n_neighbors": 3
+      },
+      "view": "strict",
+      "adaptation": ""
+    },
+    "cv": {
+      "accuracy": 0.6122448979591837
+    },
+    "elapsed_seconds": 0.1725763750146143
+  },
+  "SL011": {
+    "status": "ok",
+    "model": {
+      "id": "SL011",
+      "name": "距離重み付きkNN",
+      "kind": "sklearn",
+      "cls": "sklearn.neighbors.KNeighborsClassifier",
+      "params": {
+        "n_neighbors": 3,
+        "weights": "distance"
+      },
+      "view": "strict",
+      "adaptation": ""
+    },
+    "cv": {
+      "accuracy": 0.6326530612244898
+    },
+    "elapsed_seconds": 0.1286289159907028
+  },
+  "SL012": {
+    "status": "ok",
+    "model": {
+      "id": "SL012",
+      "name": "Nearest Centroid",
+      "kind": "sklearn",
+      "cls": "sklearn.neighbors.NearestCentroid",
+      "params": {},
+      "view": "strict",
+      "adaptation": ""
+    },
+    "cv": {
+      "accuracy": 0.5102040816326531
+    },
+    "elapsed_seconds": 0.12197149998974055
+  },
+  "SL013": {
+    "status": "ok",
+    "model": {
+      "id": "SL013",
+      "name": "Gaussian Naive Bayes",
+      "kind": "sklearn",
+      "cls": "sklearn.naive_bayes.GaussianNB",
+      "params": {},
+      "view": "strict",
+      "adaptation": ""
+    },
+    "cv": {
+      "accuracy": 0.5714285714285714
+    },
+    "elapsed_seconds": 0.027326959010679275
+  },
+  "SL014": {
+    "status": "ok",
+    "model": {
+      "id": "SL014",
+      "name": "Gaussian Process Classifier",
+      "kind": "sklearn",
+      "cls": "sklearn.gaussian_process.GaussianProcessClassifier",
+      "params": {
+        "max_iter_predict": 100
+      },
+      "view": "strict",
+      "adaptation": ""
+    },
+    "cv": {
+      "accuracy": 0.6122448979591837
+    },
+    "elapsed_seconds": 0.09174495801562443
+  },
+  "SL015": {
+    "status": "ok",
+    "model": {
+      "id": "SL015",
+      "name": "クラス別Gaussian Mixture Model",
+      "kind": "gmm",
+      "cls": "",
+      "params": {},
+      "view": "strict",
+      "adaptation": ""
+    },
+    "cv": {
+      "accuracy": 0.673469387755102
+    },
+    "elapsed_seconds": 0.3025184159632772
+  },
+  "SL016": {
+    "status": "ok",
+    "model": {
+      "id": "SL016",
+      "name": "決定木（CART）",
+      "kind": "sklearn",
+      "cls": "sklearn.tree.DecisionTreeClassifier",
+      "params": {
+        "max_depth": 4,
+        "min_samples_leaf": 2
+      },
+      "view": "strict",
+      "adaptation": ""
+    },
+    "cv": {
+      "accuracy": 0.7551020408163265
+    },
+    "elapsed_seconds": 0.1488806669949554
+  },
+  "SL017": {
+    "status": "ok",
+    "model": {
+      "id": "SL017",
+      "name": "Random Forest",
+      "kind": "sklearn",
+      "cls": "sklearn.ensemble.RandomForestClassifier",
+      "params": {
+        "n_estimators": 128,
+        "min_samples_leaf": 2
+      },
+      "view": "strict",
+      "adaptation": ""
+    },
+    "cv": {
+      "accuracy": 0.7346938775510204
+    },
+    "elapsed_seconds": 0.8367502500186674
+  },
+  "SL018": {
+    "status": "ok",
+    "model": {
+      "id": "SL018",
+      "name": "Extra Trees",
+      "kind": "sklearn",
+      "cls": "sklearn.ensemble.ExtraTreesClassifier",
+      "params": {
+        "n_estimators": 128,
+        "min_samples_leaf": 2
+      },
+      "view": "strict",
+      "adaptation": ""
+    },
+    "cv": {
+      "accuracy": 0.6938775510204082
+    },
+    "elapsed_seconds": 0.5993268750025891
+  },
+  "SL019": {
+    "status": "ok",
+    "model": {
+      "id": "SL019",
+      "name": "AdaBoost",
+      "kind": "sklearn",
+      "cls": "sklearn.ensemble.AdaBoostClassifier",
+      "params": {
+        "n_estimators": 64
+      },
+      "view": "strict",
+      "adaptation": ""
+    },
+    "cv": {
+      "accuracy": 0.6530612244897959
+    },
+    "elapsed_seconds": 0.6936852079816163
+  },
+  "SL020": {
+    "status": "ok",
+    "model": {
+      "id": "SL020",
+      "name": "Gradient Boosting",
+      "kind": "sklearn",
+      "cls": "sklearn.ensemble.GradientBoostingClassifier",
+      "params": {
+        "n_estimators": 64,
+        "max_depth": 2
+      },
+      "view": "strict",
+      "adaptation": ""
+    },
+    "cv": {
+      "accuracy": 0.7551020408163265
+    },
+    "elapsed_seconds": 2.6277363339904696
+  },
+  "SL021": {
+    "status": "ok",
+    "model": {
+      "id": "SL021",
+      "name": "HistGradientBoosting",
+      "kind": "sklearn",
+      "cls": "sklearn.ensemble.HistGradientBoostingClassifier",
+      "params": {
+        "max_iter": 64,
+        "min_samples_leaf": 3,
+        "max_leaf_nodes": 7
+      },
+      "view": "strict",
+      "adaptation": ""
+    },
+    "cv": {
+      "accuracy": 0.7959183673469388
+    },
+    "elapsed_seconds": 0.9158749579801224
+  },
+  "SL022": {
+    "status": "ok",
+    "model": {
+      "id": "SL022",
+      "name": "XGBoost",
+      "kind": "sklearn",
+      "cls": "xgboost.XGBClassifier",
+      "params": {
+        "n_estimators": 64,
+        "max_depth": 3,
+        "learning_rate": 0.1,
+        "verbosity": 0
+      },
+      "view": "strict",
+      "adaptation": ""
+    },
+    "cv": {
+      "accuracy": 0.7755102040816326
+    },
+    "elapsed_seconds": 0.3182094999938272
+  },
+  "SL023": {
+    "status": "ok",
+    "model": {
+      "id": "SL023",
+      "name": "LightGBM",
+      "kind": "sklearn",
+      "cls": "lightgbm.LGBMClassifier",
+      "params": {
+        "n_estimators": 64,
+        "num_leaves": 7,
+        "min_child_samples": 3,
+        "verbosity": -1
+      },
+      "view": "strict",
+      "adaptation": ""
+    },
+    "cv": {
+      "accuracy": 0.7346938775510204
+    },
+    "elapsed_seconds": 0.34655691601801664
+  },
+  "SL024": {
+    "status": "ok",
+    "model": {
+      "id": "SL024",
+      "name": "CatBoost",
+      "kind": "sklearn",
+      "cls": "catboost.CatBoostClassifier",
+      "params": {
+        "iterations": 64,
+        "depth": 4,
+        "verbose": false,
+        "allow_writing_files": false,
+        "thread_count": 1
+      },
+      "view": "strict",
+      "adaptation": ""
+    },
+    "cv": {
+      "accuracy": 0.7142857142857143
+    },
+    "elapsed_seconds": 1.5406757920281962
+  },
+  "SL025": {
+    "status": "ok",
+    "model": {
+      "id": "SL025",
+      "name": "小型MLP",
+      "kind": "sklearn",
+      "cls": "sklearn.neural_network.MLPClassifier",
+      "params": {
+        "hidden_layer_sizes": [
+          32
+        ],
+        "alpha": 0.01,
+        "solver": "lbfgs",
+        "max_iter": 500
+      },
+      "view": "strict",
+      "adaptation": ""
+    },
+    "cv": {
+      "accuracy": 0.6938775510204082
+    },
+    "elapsed_seconds": 0.6244479579618201
+  },
+  "SL026": {
+    "status": "ok",
+    "model": {
+      "id": "SL026",
+      "name": "TabPFN",
+      "kind": "tabpfn",
+      "cls": "",
+      "params": {
+        "device": "cpu",
+        "n_estimators": 4,
+        "model_path": ".benchmark-model-cache/tabpfn-v2-classifier.ckpt"
+      },
+      "view": "strict",
+      "adaptation": ""
+    },
+    "cv": {
+      "accuracy": 0.7142857142857143
+    },
+    "elapsed_seconds": 10.047076207993086
+  },
+  "SL027": {
+    "status": "ok",
+    "model": {
+      "id": "SL027",
+      "name": "多変量DTW＋kNN",
+      "kind": "aeon",
+      "cls": "aeon.classification.distance_based.KNeighborsTimeSeriesClassifier",
+      "params": {
+        "distance": "dtw",
+        "n_neighbors": 3
+      },
+      "view": "env",
+      "adaptation": "4×100の20ms RMS包絡。単変量実装はch別モデルの確率平均。計算量を制限した設定で原論文の再現ではない。"
+    },
+    "cv": {
+      "accuracy": 0.6938775510204082
+    },
+    "elapsed_seconds": 4.975912542024162
+  },
+  "SL028": {
+    "status": "ok",
+    "model": {
+      "id": "SL028",
+      "name": "Derivative DTW＋kNN",
+      "kind": "aeon",
+      "cls": "aeon.classification.distance_based.KNeighborsTimeSeriesClassifier",
+      "params": {
+        "distance": "ddtw",
+        "n_neighbors": 3
+      },
+      "view": "env",
+      "adaptation": "4×100の20ms RMS包絡。単変量実装はch別モデルの確率平均。計算量を制限した設定で原論文の再現ではない。"
+    },
+    "cv": {
+      "accuracy": 0.1836734693877551
+    },
+    "elapsed_seconds": 2.9887130000279285
+  },
+  "SL029": {
+    "status": "ok",
+    "model": {
+      "id": "SL029",
+      "name": "Global Alignment Kernel＋SVM",
+      "kind": "gak",
+      "cls": "",
+      "params": {},
+      "view": "env",
+      "adaptation": ""
+    },
+    "cv": {
+      "accuracy": 0.32653061224489793
+    },
+    "elapsed_seconds": 13.40512975002639
+  },
+  "SL030": {
+    "status": "ok",
+    "model": {
+      "id": "SL030",
+      "name": "Learning Shapelets",
+      "kind": "shapelets",
+      "cls": "",
+      "params": {
+        "max_iter": 40,
+        "batch_size": 64,
+        "n_shapelets_per_size": {
+          "10": 8,
+          "20": 8
+        }
+      },
+      "view": "env",
+      "adaptation": "40epoch固定の探索用。最適化収束を保証しない。"
+    },
+    "cv": {
+      "accuracy": 0.46938775510204084
+    },
+    "elapsed_seconds": 224.43799829197815
+  },
+  "SL031": {
+    "status": "ok",
+    "model": {
+      "id": "SL031",
+      "name": "ROCKET＋Ridge",
+      "kind": "aeon",
+      "cls": "aeon.classification.convolution_based.RocketClassifier",
+      "params": {
+        "n_kernels": 1008
+      },
+      "view": "env",
+      "adaptation": "4×100の20ms RMS包絡。単変量実装はch別モデルの確率平均。計算量を制限した設定で原論文の再現ではない。"
+    },
+    "cv": {
+      "accuracy": 0.6938775510204082
+    },
+    "elapsed_seconds": 17.431186708039604
+  },
+  "SL032": {
+    "status": "ok",
+    "model": {
+      "id": "SL032",
+      "name": "MiniRocket＋Ridge",
+      "kind": "aeon",
+      "cls": "aeon.classification.convolution_based.MiniRocketClassifier",
+      "params": {
+        "n_kernels": 1008
+      },
+      "view": "env",
+      "adaptation": "4×100の20ms RMS包絡。単変量実装はch別モデルの確率平均。計算量を制限した設定で原論文の再現ではない。"
+    },
+    "cv": {
+      "accuracy": 0.8163265306122449
+    },
+    "elapsed_seconds": 30.502257040992845
+  },
+  "SL033": {
+    "status": "ok",
+    "model": {
+      "id": "SL033",
+      "name": "MultiRocket＋Ridge",
+      "kind": "aeon",
+      "cls": "aeon.classification.convolution_based.MultiRocketClassifier",
+      "params": {
+        "n_kernels": 1008
+      },
+      "view": "env",
+      "adaptation": "4×100の20ms RMS包絡。単変量実装はch別モデルの確率平均。計算量を制限した設定で原論文の再現ではない。"
+    },
+    "cv": {
+      "accuracy": 0.7755102040816326
+    },
+    "elapsed_seconds": 52.19419674994424
+  },
+  "SL034": {
+    "status": "ok",
+    "model": {
+      "id": "SL034",
+      "name": "Hydra＋線形分類器",
+      "kind": "aeon",
+      "cls": "aeon.classification.convolution_based.HydraClassifier",
+      "params": {
+        "n_kernels": 8,
+        "n_groups": 16
+      },
+      "view": "env",
+      "adaptation": "4×100の20ms RMS包絡。単変量実装はch別モデルの確率平均。計算量を制限した設定で原論文の再現ではない。"
+    },
+    "cv": {
+      "accuracy": 0.673469387755102
+    },
+    "elapsed_seconds": 5.141389666998293
+  },
+  "SL035": {
+    "status": "ok",
+    "model": {
+      "id": "SL035",
+      "name": "Arsenal",
+      "kind": "aeon",
+      "cls": "aeon.classification.convolution_based.Arsenal",
+      "params": {
+        "n_kernels": 1008,
+        "n_estimators": 5
+      },
+      "view": "env",
+      "adaptation": "4×100の20ms RMS包絡。単変量実装はch別モデルの確率平均。計算量を制限した設定で原論文の再現ではない。"
+    },
+    "cv": {
+      "accuracy": 0.6530612244897959
+    },
+    "elapsed_seconds": 10.387224667007104
+  },
+  "SL036": {
+    "status": "ok",
+    "model": {
+      "id": "SL036",
+      "name": "Time Series Forest",
+      "kind": "aeon",
+      "cls": "aeon.classification.interval_based.TimeSeriesForestClassifier",
+      "params": {
+        "n_estimators": 32
+      },
+      "view": "env",
+      "adaptation": "4×100の20ms RMS包絡。単変量実装はch別モデルの確率平均。計算量を制限した設定で原論文の再現ではない。"
+    },
+    "cv": {
+      "accuracy": 0.7755102040816326
+    },
+    "elapsed_seconds": 8.239038041967433
+  },
+  "SL037": {
+    "status": "ok",
+    "model": {
+      "id": "SL037",
+      "name": "Canonical Interval Forest（CIF）",
+      "kind": "aeon",
+      "cls": "aeon.classification.interval_based.CanonicalIntervalForestClassifier",
+      "params": {
+        "n_estimators": 32
+      },
+      "view": "env",
+      "adaptation": "4×100の20ms RMS包絡。単変量実装はch別モデルの確率平均。計算量を制限した設定で原論文の再現ではない。"
+    },
+    "cv": {
+      "accuracy": 0.673469387755102
+    },
+    "elapsed_seconds": 7.661316958023235
+  },
+  "SL038": {
+    "status": "ok",
+    "model": {
+      "id": "SL038",
+      "name": "DrCIF",
+      "kind": "aeon",
+      "cls": "aeon.classification.interval_based.DrCIFClassifier",
+      "params": {
+        "n_estimators": 32
+      },
+      "view": "env",
+      "adaptation": "4×100の20ms RMS包絡。単変量実装はch別モデルの確率平均。計算量を制限した設定で原論文の再現ではない。"
+    },
+    "cv": {
+      "accuracy": 0.7346938775510204
+    },
+    "elapsed_seconds": 11.751076124957763
+  },
+  "SL039": {
+    "status": "ok",
+    "model": {
+      "id": "SL039",
+      "name": "BOSS",
+      "kind": "aeon",
+      "cls": "aeon.classification.dictionary_based.BOSSEnsemble",
+      "params": {
+        "max_ensemble_size": 10,
+        "max_win_len_prop": 0.5
+      },
+      "view": "env",
+      "adaptation": "4×100の20ms RMS包絡。単変量実装はch別モデルの確率平均。計算量を制限した設定で原論文の再現ではない。"
+    },
+    "cv": {
+      "accuracy": 0.5918367346938775
+    },
+    "elapsed_seconds": 100.12821158301085
+  },
+  "SL040": {
+    "status": "ok",
+    "model": {
+      "id": "SL040",
+      "name": "WEASEL＋MUSE",
+      "kind": "aeon",
+      "cls": "aeon.classification.dictionary_based.MUSE",
+      "params": {},
+      "view": "env",
+      "adaptation": "4×100の20ms RMS包絡。単変量実装はch別モデルの確率平均。計算量を制限した設定で原論文の再現ではない。"
+    },
+    "cv": {
+      "accuracy": 0.6938775510204082
+    },
+    "elapsed_seconds": 113.45871783298207
+  },
+  "SL041": {
+    "status": "ok",
+    "model": {
+      "id": "SL041",
+      "name": "Temporal Dictionary Ensemble（TDE）",
+      "kind": "aeon",
+      "cls": "aeon.classification.dictionary_based.TemporalDictionaryEnsemble",
+      "params": {
+        "n_parameter_samples": 10,
+        "max_ensemble_size": 5,
+        "randomly_selected_params": 5
+      },
+      "view": "env",
+      "adaptation": "4×100の20ms RMS包絡。単変量実装はch別モデルの確率平均。計算量を制限した設定で原論文の再現ではない。"
+    },
+    "cv": {
+      "accuracy": 0.6938775510204082
+    },
+    "elapsed_seconds": 15.184890875010751
+  },
+  "SL042": {
+    "status": "ok",
+    "model": {
+      "id": "SL042",
+      "name": "HIVE-COTE 2.0",
+      "kind": "aeon",
+      "cls": "aeon.classification.hybrid.HIVECOTEV2",
+      "params": {
+        "stc_params": {
+          "n_shapelet_samples": 256,
+          "max_shapelets": 32
+        },
+        "drcif_params": {
+          "n_estimators": 16
+        },
+        "arsenal_params": {
+          "n_estimators": 3,
+          "n_kernels": 1008
+        },
+        "tde_params": {
+          "n_parameter_samples": 10,
+          "max_ensemble_size": 5,
+          "randomly_selected_params": 5
+        }
+      },
+      "view": "env",
+      "adaptation": "4×100の20ms RMS包絡。単変量実装はch別モデルの確率平均。計算量を制限した設定で原論文の再現ではない。"
+    },
+    "cv": {
+      "accuracy": 0.7346938775510204
+    },
+    "elapsed_seconds": 117.07040866703028
+  },
+  "SL043": {
+    "status": "ok",
+    "model": {
+      "id": "SL043",
+      "name": "catch22＋Ridge等",
+      "kind": "aeon",
+      "cls": "aeon.classification.feature_based.Catch22Classifier",
+      "params": {},
+      "view": "env",
+      "adaptation": "4×100の20ms RMS包絡。単変量実装はch別モデルの確率平均。計算量を制限した設定で原論文の再現ではない。"
+    },
+    "cv": {
+      "accuracy": 0.7346938775510204
+    },
+    "elapsed_seconds": 1.7184953749529086
+  },
+  "SL044": {
+    "status": "ok",
+    "model": {
+      "id": "SL044",
+      "name": "tsfresh＋正則化線形分類器",
+      "kind": "tsfresh_cached",
+      "cls": "aeon.classification.feature_based.TSFreshClassifier",
+      "params": {
+        "feature_set": "efficient",
+        "alpha": 1
+      },
+      "view": "tsfresh",
+      "adaptation": "20ms RMS包絡から試行ごとに独立なtsfresh特徴を抽出・保存。欠損補完、標準化、Ridgeの学習は各学習集合内だけ。"
+    },
+    "cv": {
+      "accuracy": 0.7755102040816326
+    },
+    "elapsed_seconds": 22.578306249983143
+  },
+  "SL045": {
+    "status": "ok",
+    "model": {
+      "id": "SL045",
+      "name": "小型1D-CNN",
+      "kind": "torch_custom",
+      "cls": "cnn",
+      "params": {
+        "epochs": 60,
+        "width": 32
+      },
+      "view": "env",
+      "adaptation": "母音分類用の小型構成を新規学習。論文固有システムや公開checkpointの再現ではない。60epoch固定、1 seed。"
+    },
+    "cv": {
+      "accuracy": 0.6530612244897959
+    },
+    "elapsed_seconds": 15.214863750035875
+  },
+  "SL046": {
+    "status": "ok",
+    "model": {
+      "id": "SL046",
+      "name": "STFTスペクトログラム＋2D-CNN",
+      "kind": "torch_custom",
+      "cls": "image",
+      "params": {
+        "epochs": 60,
+        "width": 32
+      },
+      "view": "stft",
+      "adaptation": "母音分類用の小型構成を新規学習。論文固有システムや公開checkpointの再現ではない。60epoch固定、1 seed。"
+    },
+    "cv": {
+      "accuracy": 0.6326530612244898
+    },
+    "elapsed_seconds": 26.430959917022847
+  },
+  "SL047": {
+    "status": "ok",
+    "model": {
+      "id": "SL047",
+      "name": "CWTスカログラム＋CNN",
+      "kind": "torch_custom",
+      "cls": "image",
+      "params": {
+        "epochs": 60,
+        "width": 32
+      },
+      "view": "cwt",
+      "adaptation": "母音分類用の小型構成を新規学習。論文固有システムや公開checkpointの再現ではない。60epoch固定、1 seed。"
+    },
+    "cv": {
+      "accuracy": 0.5918367346938775
+    },
+    "elapsed_seconds": 20.69644862494897
+  },
+  "SL048": {
+    "status": "ok",
+    "model": {
+      "id": "SL048",
+      "name": "Fully Convolutional Network（FCN）",
+      "kind": "aeon_deep",
+      "cls": "aeon.classification.deep_learning.FCNClassifier",
+      "params": {
+        "n_epochs": 40,
+        "batch_size": 64,
+        "n_filters": [
+          16,
+          32,
+          16
+        ]
+      },
+      "view": "env",
+      "adaptation": "公式実装の小型構成、40epoch固定・1 seed。原論文の学習条件の再現ではない。"
+    },
+    "cv": {
+      "accuracy": 0.5510204081632653
+    },
+    "elapsed_seconds": 38.798315958993044
+  },
+  "SL049": {
+    "status": "ok",
+    "model": {
+      "id": "SL049",
+      "name": "1D-ResNet",
+      "kind": "aeon_deep",
+      "cls": "aeon.classification.deep_learning.ResNetClassifier",
+      "params": {
+        "n_epochs": 40,
+        "batch_size": 64,
+        "n_filters": [
+          16,
+          32,
+          32
+        ]
+      },
+      "view": "env",
+      "adaptation": "公式実装の小型構成、40epoch固定・1 seed。原論文の学習条件の再現ではない。"
+    },
+    "cv": {
+      "accuracy": 0.40816326530612246
+    },
+    "elapsed_seconds": 128.84639291703934
+  },
+  "SL050": {
+    "status": "ok",
+    "model": {
+      "id": "SL050",
+      "name": "InceptionTime",
+      "kind": "aeon_deep",
+      "cls": "aeon.classification.deep_learning.InceptionTimeClassifier",
+      "params": {
+        "n_epochs": 40,
+        "batch_size": 64,
+        "n_classifiers": 1,
+        "n_filters": 8,
+        "depth": 3
+      },
+      "view": "env",
+      "adaptation": "公式実装の小型構成、40epoch固定・1 seed。原論文の学習条件の再現ではない。"
+    },
+    "cv": {
+      "accuracy": 0.5306122448979592
+    },
+    "elapsed_seconds": 167.02150045800954
+  },
+  "SL051": {
+    "status": "ok",
+    "model": {
+      "id": "SL051",
+      "name": "Temporal Convolutional Network（TCN）",
+      "kind": "torch_custom",
+      "cls": "tcn",
+      "params": {
+        "epochs": 60,
+        "width": 32
+      },
+      "view": "env",
+      "adaptation": "母音分類用の小型構成を新規学習。論文固有システムや公開checkpointの再現ではない。60epoch固定、1 seed。"
+    },
+    "cv": {
+      "accuracy": 0.7346938775510204
+    },
+    "elapsed_seconds": 13.551737499947194
+  },
+  "SL052": {
+    "status": "ok",
+    "model": {
+      "id": "SL052",
+      "name": "LSTM",
+      "kind": "torch_custom",
+      "cls": "lstm",
+      "params": {
+        "epochs": 60,
+        "width": 32
+      },
+      "view": "env",
+      "adaptation": "母音分類用の小型構成を新規学習。論文固有システムや公開checkpointの再現ではない。60epoch固定、1 seed。"
+    },
+    "cv": {
+      "accuracy": 0.5918367346938775
+    },
+    "elapsed_seconds": 14.812800374988
+  },
+  "SL053": {
+    "status": "ok",
+    "model": {
+      "id": "SL053",
+      "name": "BiLSTM",
+      "kind": "torch_custom",
+      "cls": "bilstm",
+      "params": {
+        "epochs": 60,
+        "width": 32
+      },
+      "view": "env",
+      "adaptation": "母音分類用の小型構成を新規学習。論文固有システムや公開checkpointの再現ではない。60epoch固定、1 seed。"
+    },
+    "cv": {
+      "accuracy": 0.6122448979591837
+    },
+    "elapsed_seconds": 31.297050458029844
+  },
+  "SL054": {
+    "status": "ok",
+    "model": {
+      "id": "SL054",
+      "name": "GRU",
+      "kind": "torch_custom",
+      "cls": "gru",
+      "params": {
+        "epochs": 60,
+        "width": 32
+      },
+      "view": "env",
+      "adaptation": "母音分類用の小型構成を新規学習。論文固有システムや公開checkpointの再現ではない。60epoch固定、1 seed。"
+    },
+    "cv": {
+      "accuracy": 0.46938775510204084
+    },
+    "elapsed_seconds": 20.60862829198595
+  },
+  "SL055": {
+    "status": "ok",
+    "model": {
+      "id": "SL055",
+      "name": "BiGRU",
+      "kind": "torch_custom",
+      "cls": "bigru",
+      "params": {
+        "epochs": 60,
+        "width": 32
+      },
+      "view": "env",
+      "adaptation": "母音分類用の小型構成を新規学習。論文固有システムや公開checkpointの再現ではない。60epoch固定、1 seed。"
+    },
+    "cv": {
+      "accuracy": 0.6530612244897959
+    },
+    "elapsed_seconds": 35.324979791999795
+  },
+  "SL056": {
+    "status": "ok",
+    "model": {
+      "id": "SL056",
+      "name": "CNN＋LSTM",
+      "kind": "torch_custom",
+      "cls": "cnn_lstm",
+      "params": {
+        "epochs": 60,
+        "width": 32
+      },
+      "view": "env",
+      "adaptation": "母音分類用の小型構成を新規学習。論文固有システムや公開checkpointの再現ではない。60epoch固定、1 seed。"
+    },
+    "cv": {
+      "accuracy": 0.6122448979591837
+    },
+    "elapsed_seconds": 24.240797291044146
+  },
+  "SL057": {
+    "status": "ok",
+    "model": {
+      "id": "SL057",
+      "name": "CNN＋GRU",
+      "kind": "torch_custom",
+      "cls": "cnn_gru",
+      "params": {
+        "epochs": 60,
+        "width": 32
+      },
+      "view": "env",
+      "adaptation": "母音分類用の小型構成を新規学習。論文固有システムや公開checkpointの再現ではない。60epoch固定、1 seed。"
+    },
+    "cv": {
+      "accuracy": 0.6122448979591837
+    },
+    "elapsed_seconds": 24.99385649996111
+  },
+  "SL058": {
+    "status": "ok",
+    "model": {
+      "id": "SL058",
+      "name": "Transformer Encoder＋分類ヘッド",
+      "kind": "torch_custom",
+      "cls": "transformer",
+      "params": {
+        "epochs": 60,
+        "width": 32
+      },
+      "view": "env",
+      "adaptation": "母音分類用の小型構成を新規学習。論文固有システムや公開checkpointの再現ではない。60epoch固定、1 seed。"
+    },
+    "cv": {
+      "accuracy": 0.6326530612244898
+    },
+    "elapsed_seconds": 76.68232145800721
+  },
+  "SL059": {
+    "status": "ok",
+    "model": {
+      "id": "SL059",
+      "name": "Conformer＋分類ヘッド",
+      "kind": "torch_custom",
+      "cls": "conformer",
+      "params": {
+        "epochs": 60,
+        "width": 32
+      },
+      "view": "env",
+      "adaptation": "母音分類用の小型構成を新規学習。論文固有システムや公開checkpointの再現ではない。60epoch固定、1 seed。"
+    },
+    "cv": {
+      "accuracy": 0.6938775510204082
+    },
+    "elapsed_seconds": 97.90689595899312
+  },
+  "SL060": {
+    "status": "ok",
+    "model": {
+      "id": "SL060",
+      "name": "EEGNetを筋電向けに変更",
+      "kind": "torch_custom",
+      "cls": "eegnet",
+      "params": {
+        "epochs": 60,
+        "width": 32
+      },
+      "view": "wave",
+      "adaptation": "母音分類用の小型構成を新規学習。論文固有システムや公開checkpointの再現ではない。60epoch固定、1 seed。"
+    },
+    "cv": {
+      "accuracy": 0.4897959183673469
+    },
+    "elapsed_seconds": 115.2523867500131
+  },
+  "SL061": {
+    "status": "ok",
+    "model": {
+      "id": "SL061",
+      "name": "Xception特徴＋BiLSTM",
+      "kind": "xception_bilstm",
+      "cls": "",
+      "params": {
+        "epochs": 40,
+        "hidden_size": 32,
+        "layers": 3,
+        "conformal": false,
+        "calibration_fraction": 0
+      },
+      "view": "xception1000",
+      "adaptation": "原著のXception1000出力→3層BiLSTM＋2隠れdenseを4ch母音へ小型適用。公式ImageNet重み凍結、ch別STFTを個別min-max灰色RGB299×299へ変更、chを系列軸・hidden32、40epoch。原著の6ch・STFT/前処理・語彙設定とは異なる。"
+    },
+    "cv": {
+      "accuracy": 0.4897959183673469
+    },
+    "elapsed_seconds": 6.047764000017196
+  },
+  "SL062": {
+    "status": "ok",
+    "model": {
+      "id": "SL062",
+      "name": "MFCC＋DNN",
+      "kind": "torch_custom",
+      "cls": "mlp",
+      "params": {
+        "epochs": 60,
+        "width": 32
+      },
+      "view": "mfcc",
+      "adaptation": "母音分類用の小型構成を新規学習。論文固有システムや公開checkpointの再現ではない。60epoch固定、1 seed。"
+    },
+    "cv": {
+      "accuracy": 0.5918367346938775
+    },
+    "elapsed_seconds": 22.797018332988955
+  },
+  "SL071": {
+    "status": "ok",
+    "model": {
+      "id": "SL071",
+      "name": "SpeechNet（SilentWear）",
+      "kind": "author_sequence",
+      "cls": "speechnet",
+      "params": {
+        "epochs": 40,
+        "d_model": 16,
+        "n_layers": 2
+      },
+      "view": "wave",
+      "adaptation": "公開著者実装を4ch母音分類へ適用。40epoch・1 seed。SSMは幅16・状態16・2層＋平均集約。SpeechNetはch方向kernelを7/7から3/2へ変更、250Hz入力。原論文条件の再現ではない。"
+    },
+    "cv": {
+      "accuracy": 0.4489795918367347
+    },
+    "elapsed_seconds": 37.2496145410114
+  },
+  "SL073": {
+    "status": "ok",
+    "model": {
+      "id": "SL073",
+      "name": "TS2Vec＋線形分類器",
+      "kind": "ts2vec_author",
+      "cls": "",
+      "params": {
+        "n_iters": 200,
+        "hidden_dims": 16,
+        "output_dims": 32,
+        "depth": 3
+      },
+      "view": "env",
+      "adaptation": "著者実装。外部事前学習なし。各outer学習波形だけで自己教師あり200反復、凍結表現＋Ridge。"
+    },
+    "cv": {
+      "accuracy": 0.673469387755102
+    },
+    "elapsed_seconds": 44.82202170899836
+  },
+  "SL075": {
+    "status": "ok",
+    "model": {
+      "id": "SL075",
+      "name": "MOMENT＋線形分類器",
+      "kind": "frozen_probe",
+      "cls": "",
+      "params": {
+        "alpha": 1,
+        "checkpoint": "official_frozen"
+      },
+      "view": "moment-small",
+      "adaptation": "公式学習済みencoderを凍結。20ms包絡を512点へ補間し特徴抽出。学習側だけで標準化＋Ridge。fine-tuningなし。"
+    },
+    "cv": {
+      "accuracy": 0.4489795918367347
+    },
+    "elapsed_seconds": 14.383284790965263
+  },
+  "SL076": {
+    "status": "ok",
+    "model": {
+      "id": "SL076",
+      "name": "共分散＋Riemannian MDM",
+      "kind": "riemann",
+      "cls": "pyriemann.classification.MDM",
+      "params": {
+        "metric": "riemann"
+      },
+      "view": "cov",
+      "adaptation": ""
+    },
+    "cv": {
+      "accuracy": 0.6938775510204082
+    },
+    "elapsed_seconds": 3.753157709026709
+  },
+  "SL077": {
+    "status": "ok",
+    "model": {
+      "id": "SL077",
+      "name": "共分散のTangent Space＋線形SVM",
+      "kind": "tangent_svm",
+      "cls": "",
+      "params": {},
+      "view": "cov",
+      "adaptation": ""
+    },
+    "cv": {
+      "accuracy": 0.7346938775510204
+    },
+    "elapsed_seconds": 1.5527273750049062
+  },
+  "SL078": {
+    "status": "ok",
+    "model": {
+      "id": "SL078",
+      "name": "Siamese Networkによる少数例認識",
+      "kind": "metric_torch",
+      "cls": "siamese",
+      "params": {
+        "epochs": 40,
+        "embedding_dim": 16,
+        "support_per_class": 3
+      },
+      "view": "env",
+      "adaptation": "同一人・既知5クラスでの距離学習への適用。幅16/32の時間CNN、40epoch。Siameseはmargin1のcontrastive loss、ProtoNetは学習側内で各class3例のsupport。学習全体の平均prototypeで分類。未知class・被験者間few-shot性能の検証ではない。"
+    },
+    "cv": {
+      "accuracy": 0.6938775510204082
+    },
+    "elapsed_seconds": 12.553065249987412
+  },
+  "SL079": {
+    "status": "ok",
+    "model": {
+      "id": "SL079",
+      "name": "Prototypical Network",
+      "kind": "metric_torch",
+      "cls": "prototypical",
+      "params": {
+        "epochs": 40,
+        "embedding_dim": 16,
+        "support_per_class": 3
+      },
+      "view": "env",
+      "adaptation": "同一人・既知5クラスでの距離学習への適用。幅16/32の時間CNN、40epoch。Siameseはmargin1のcontrastive loss、ProtoNetは学習側内で各class3例のsupport。学習全体の平均prototypeで分類。未知class・被験者間few-shot性能の検証ではない。"
+    },
+    "cv": {
+      "accuracy": 0.6326530612244898
+    },
+    "elapsed_seconds": 10.953328042000066
+  },
+  "SL081": {
+    "status": "ok",
+    "model": {
+      "id": "SL081",
+      "name": "PICNN（Parallel Inception CNN）",
+      "kind": "author_sequence",
+      "cls": "picnn",
+      "params": {
+        "epochs": 40,
+        "inception_width": 8,
+        "conv_widths": [
+          32,
+          16,
+          16,
+          32,
+          16
+        ],
+        "fc": 64,
+        "dropout": 0.25
+      },
+      "view": "mfsc36",
+      "adaptation": "原著Figure 3から実装した4ch・小型PICNN適用。ch別1/3/5 Inception→6畳み込み、BN/LeakyReLU・dropout25%、MFSC36×36。原著6chを4ch、filter幅を1/4へ変更。250Hz波形の0–125Hz Mel、ceil pooling、FC64、40epoch。原論文の100語彙・被験者間性能の再現ではない。"
+    },
+    "cv": {
+      "accuracy": 0.5918367346938775
+    },
+    "elapsed_seconds": 78.90983933396637
+  },
+  "SL083": {
+    "status": "ok",
+    "model": {
+      "id": "SL083",
+      "name": "KDE-SSI",
+      "kind": "paper_kdessi",
+      "cls": "",
+      "params": {
+        "teacher_count": 4,
+        "teacher_epochs": 40,
+        "student_epochs": 40,
+        "width": 16,
+        "residual_blocks": 14,
+        "kernel_size": 3,
+        "temperature": 10,
+        "alpha": 0.5
+      },
+      "view": "env",
+      "adaptation": "原著Figure 4・式4からの小型適用。29畳み込み(入力1＋2conv×14残差block)、幅16/kernel3固定・平均pool。4教師を独立40epoch→等重みsoft voting→学生40epoch、T10/alpha0.5、投票確率を再softmaxする原著式を使用。4ch/20ms包絡へ変更、外部事前学習なし。著者URLは404のため著者コード再現ではなく、原著の層幅・前処理・26語彙性能を再現していない。"
+    },
+    "cv": {
+      "accuracy": 0.7346938775510204
+    },
+    "elapsed_seconds": 162.5628999589826
+  },
+  "SL100": {
+    "status": "ok",
+    "model": {
+      "id": "SL100",
+      "name": "舌骨上筋CNNによる黙声母音推定",
+      "kind": "author_sequence",
+      "cls": "suprahyoid2018",
+      "params": {
+        "epochs": 40,
+        "batch_size": 32,
+        "l1": 0.0001,
+        "input_points": 640
+      },
+      "view": "wave640",
+      "adaptation": "原著Table 1から6畳み込み＋3全結合の構造を実装、kernel5/5/7/7/9/9・幅16/16/32/32/64/64、pool4/4/16・dropout25%、Adam＋L1。原著128ms/640点を2秒/640点へ変更、250Hz波形から補間、40epochに制限、標準化は学習側のみ。電極位置・帯域・舌運動同時推定を再現していない母音適用。"
+    },
+    "cv": {
+      "accuracy": 0.40816326530612246
+    },
+    "elapsed_seconds": 62.60203437501332
+  },
+  "SL101": {
+    "status": "ok",
+    "model": {
+      "id": "SL101",
+      "name": "mRMR＋ANN（Bangla母音）",
+      "kind": "mrmr_ann",
+      "cls": "",
+      "params": {
+        "n_selected": 12,
+        "hidden_layer_sizes": [
+          16
+        ]
+      },
+      "view": "strict",
+      "adaptation": "mRMR＋ANNの4ch母音への適用。現行16特徴から学習側のみでMI関連度−平均MI冗長度により12特徴選択。原著のBangla11母音・特徴集合の再現ではない。"
+    },
+    "cv": {
+      "accuracy": 0.673469387755102
+    },
+    "elapsed_seconds": 5.50785245798761
+  },
+  "SL110": {
+    "status": "ok",
+    "model": {
+      "id": "SL110",
+      "name": "Conformal prediction＋BiLSTM",
+      "kind": "xception_bilstm",
+      "cls": "",
+      "params": {
+        "epochs": 40,
+        "hidden_size": 32,
+        "layers": 3,
+        "conformal": true,
+        "calibration_fraction": 0.3
+      },
+      "view": "xception1000raw",
+      "adaptation": "原著のXception1000出力→3層BiLSTM＋2隠れdenseを4ch母音へ小型適用。公式ImageNet重み凍結、ch別STFTを個別min-max灰色RGB299×299へ変更、chを系列軸・hidden32、40epoch。原著の6ch・STFT/前処理・語彙設定とは異なる。 outer学習側を層化70:30に分け後者だけでsplit conformal(1−p_true,alpha0.1)。被覆率と集合サイズも保存。少数・固定順のため保証とはしない。"
+    },
+    "cv": {
+      "accuracy": 0.5102040816326531
+    },
+    "elapsed_seconds": 4.38575287500862
+  },
+  "SL117": {
+    "status": "ok",
+    "model": {
+      "id": "SL117",
+      "name": "MultiRocket–Hydra",
+      "kind": "aeon",
+      "cls": "aeon.classification.convolution_based.MultiRocketHydraClassifier",
+      "params": {
+        "n_kernels": 8,
+        "n_groups": 16
+      },
+      "view": "env",
+      "adaptation": "4×100の20ms RMS包絡。単変量実装はch別モデルの確率平均。計算量を制限した設定で原論文の再現ではない。"
+    },
+    "cv": {
+      "accuracy": 0.8163265306122449
+    },
+    "elapsed_seconds": 8.682835832994897
+  },
+  "SL118": {
+    "status": "ok",
+    "model": {
+      "id": "SL118",
+      "name": "cBOSS",
+      "kind": "aeon",
+      "cls": "aeon.classification.dictionary_based.ContractableBOSS",
+      "params": {
+        "n_parameter_samples": 16,
+        "max_ensemble_size": 5
+      },
+      "view": "env",
+      "adaptation": "4×100の20ms RMS包絡。単変量実装はch別モデルの確率平均。計算量を制限した設定で原論文の再現ではない。"
+    },
+    "cv": {
+      "accuracy": 0.40816326530612246
+    },
+    "elapsed_seconds": 36.29392829199787
+  },
+  "SL119": {
+    "status": "ok",
+    "model": {
+      "id": "SL119",
+      "name": "MrSEQL",
+      "kind": "aeon",
+      "cls": "aeon.classification.dictionary_based.MrSEQLClassifier",
+      "params": {},
+      "view": "env",
+      "adaptation": "4×100の20ms RMS包絡。単変量実装はch別モデルの確率平均。計算量を制限した設定で原論文の再現ではない。"
+    },
+    "cv": {
+      "accuracy": 0.5306122448979592
+    },
+    "elapsed_seconds": 76.93272029201034
+  },
+  "SL120": {
+    "status": "ok",
+    "model": {
+      "id": "SL120",
+      "name": "MrSQM",
+      "kind": "aeon",
+      "cls": "aeon.classification.dictionary_based.MrSQMClassifier",
+      "params": {},
+      "view": "env",
+      "adaptation": "4×100の20ms RMS包絡。単変量実装はch別モデルの確率平均。計算量を制限した設定で原論文の再現ではない。"
+    },
+    "cv": {
+      "accuracy": 0.7346938775510204
+    },
+    "elapsed_seconds": 44.26421862497227
+  },
+  "SL121": {
+    "status": "ok",
+    "model": {
+      "id": "SL121",
+      "name": "REDCOMETS",
+      "kind": "aeon",
+      "cls": "aeon.classification.dictionary_based.REDCOMETS",
+      "params": {},
+      "view": "env",
+      "adaptation": "4×100の20ms RMS包絡。単変量実装はch別モデルの確率平均。計算量を制限した設定で原論文の再現ではない。"
+    },
+    "cv": {
+      "accuracy": 0.673469387755102
+    },
+    "elapsed_seconds": 85.57201454200549
+  },
+  "SL122": {
+    "status": "ok",
+    "model": {
+      "id": "SL122",
+      "name": "WEASEL",
+      "kind": "aeon",
+      "cls": "aeon.classification.dictionary_based.WEASEL",
+      "params": {},
+      "view": "env",
+      "adaptation": "4×100の20ms RMS包絡。単変量実装はch別モデルの確率平均。計算量を制限した設定で原論文の再現ではない。"
+    },
+    "cv": {
+      "accuracy": 0.7346938775510204
+    },
+    "elapsed_seconds": 55.867515709018335
+  },
+  "SL123": {
+    "status": "ok",
+    "model": {
+      "id": "SL123",
+      "name": "WEASEL 2.0",
+      "kind": "aeon",
+      "cls": "aeon.classification.dictionary_based.WEASEL_V2",
+      "params": {},
+      "view": "env",
+      "adaptation": "4×100の20ms RMS包絡。単変量実装はch別モデルの確率平均。計算量を制限した設定で原論文の再現ではない。"
+    },
+    "cv": {
+      "accuracy": 0.6326530612244898
+    },
+    "elapsed_seconds": 69.3970889999764
+  },
+  "SL124": {
+    "status": "ok",
+    "model": {
+      "id": "SL124",
+      "name": "Elastic Ensemble",
+      "kind": "aeon",
+      "cls": "aeon.classification.distance_based.ElasticEnsemble",
+      "params": {
+        "proportion_of_param_options": 0.1
+      },
+      "view": "env",
+      "adaptation": "4×100の20ms RMS包絡。単変量実装はch別モデルの確率平均。計算量を制限した設定で原論文の再現ではない。"
+    },
+    "cv": {
+      "accuracy": 0.673469387755102
+    },
+    "elapsed_seconds": 215.1651553749689
+  },
+  "SL125": {
+    "status": "ok",
+    "model": {
+      "id": "SL125",
+      "name": "Proximity Forest",
+      "kind": "aeon",
+      "cls": "aeon.classification.distance_based.ProximityForest",
+      "params": {
+        "n_trees": 16
+      },
+      "view": "env",
+      "adaptation": "4×100の20ms RMS包絡。単変量実装はch別モデルの確率平均。計算量を制限した設定で原論文の再現ではない。"
+    },
+    "cv": {
+      "accuracy": 0.7551020408163265
+    },
+    "elapsed_seconds": 51.60284458298702
+  },
+  "SL126": {
+    "status": "ok",
+    "model": {
+      "id": "SL126",
+      "name": "Proximity Tree",
+      "kind": "aeon",
+      "cls": "aeon.classification.distance_based.ProximityTree",
+      "params": {},
+      "view": "env",
+      "adaptation": "4×100の20ms RMS包絡。単変量実装はch別モデルの確率平均。計算量を制限した設定で原論文の再現ではない。"
+    },
+    "cv": {
+      "accuracy": 0.6530612244897959
+    },
+    "elapsed_seconds": 4.705841207993217
+  },
+  "SL127": {
+    "status": "ok",
+    "model": {
+      "id": "SL127",
+      "name": "FreshPRINCE",
+      "kind": "aeon",
+      "cls": "aeon.classification.feature_based.FreshPRINCEClassifier",
+      "params": {
+        "n_estimators": 32
+      },
+      "view": "env",
+      "adaptation": "4×100の20ms RMS包絡。単変量実装はch別モデルの確率平均。計算量を制限した設定で原論文の再現ではない。"
+    },
+    "cv": {
+      "accuracy": 0.5918367346938775
+    },
+    "elapsed_seconds": 206.29333625000436
+  },
+  "SL128": {
+    "status": "ok",
+    "model": {
+      "id": "SL128",
+      "name": "Signature Classifier",
+      "kind": "aeon",
+      "cls": "aeon.classification.feature_based.SignatureClassifier",
+      "params": {},
+      "view": "env",
+      "adaptation": "4×100の20ms RMS包絡。単変量実装はch別モデルの確率平均。計算量を制限した設定で原論文の再現ではない。"
+    },
+    "cv": {
+      "accuracy": 0.5918367346938775
+    },
+    "elapsed_seconds": 7.7530185409705155
+  },
+  "SL129": {
+    "status": "ok",
+    "model": {
+      "id": "SL129",
+      "name": "TDMVDC Classifier",
+      "kind": "aeon",
+      "cls": "aeon.classification.feature_based.TDMVDCClassifier",
+      "params": {},
+      "view": "env_unscaled",
+      "adaptation": "公式TDMVDCの特徴選択・分類を使用。入力は標準化前の20ms包絡。TSFreshは試行ごとに独立抽出してcacheし、欠損補完は学習側のみ。時間短縮のための適用構成。"
+    },
+    "cv": {
+      "accuracy": 0.6530612244897959
+    },
+    "elapsed_seconds": 1371.5040658330545
+  },
+  "SL130": {
+    "status": "ok",
+    "model": {
+      "id": "SL130",
+      "name": "HIVE-COTE 1",
+      "kind": "aeon",
+      "cls": "aeon.classification.hybrid.HIVECOTEV1",
+      "params": {
+        "stc_params": {
+          "n_shapelet_samples": 256,
+          "max_shapelets": 32
+        },
+        "tsf_params": {
+          "n_estimators": 16
+        },
+        "rise_params": {
+          "n_estimators": 16
+        },
+        "cboss_params": {
+          "n_parameter_samples": 16,
+          "max_ensemble_size": 5
+        }
+      },
+      "view": "env",
+      "adaptation": "4×100の20ms RMS包絡。単変量実装はch別モデルの確率平均。計算量を制限した設定で原論文の再現ではない。"
+    },
+    "cv": {
+      "accuracy": 0.7755102040816326
+    },
+    "elapsed_seconds": 120.78266625001561
+  },
+  "SL131": {
+    "status": "ok",
+    "model": {
+      "id": "SL131",
+      "name": "RIST",
+      "kind": "aeon",
+      "cls": "aeon.classification.hybrid.RISTClassifier",
+      "params": {
+        "n_intervals": 4,
+        "n_shapelets": 8
+      },
+      "view": "env",
+      "adaptation": "4×100の20ms RMS包絡。単変量実装はch別モデルの確率平均。計算量を制限した設定で原論文の再現ではない。"
+    },
+    "cv": {
+      "accuracy": 0.6122448979591837
+    },
+    "elapsed_seconds": 105.72149966697907
+  },
+  "SL132": {
+    "status": "ok",
+    "model": {
+      "id": "SL132",
+      "name": "QUANT",
+      "kind": "aeon",
+      "cls": "aeon.classification.interval_based.QUANTClassifier",
+      "params": {},
+      "view": "env",
+      "adaptation": "4×100の20ms RMS包絡。単変量実装はch別モデルの確率平均。計算量を制限した設定で原論文の再現ではない。"
+    },
+    "cv": {
+      "accuracy": 0.7551020408163265
+    },
+    "elapsed_seconds": 23.84220933303004
+  },
+  "SL133": {
+    "status": "ok",
+    "model": {
+      "id": "SL133",
+      "name": "RISE",
+      "kind": "aeon",
+      "cls": "aeon.classification.interval_based.RandomIntervalSpectralEnsembleClassifier",
+      "params": {
+        "n_estimators": 32
+      },
+      "view": "env",
+      "adaptation": "4×100の20ms RMS包絡。単変量実装はch別モデルの確率平均。計算量を制限した設定で原論文の再現ではない。"
+    },
+    "cv": {
+      "accuracy": 0.4897959183673469
+    },
+    "elapsed_seconds": 11.21379737497773
+  },
+  "SL134": {
+    "status": "ok",
+    "model": {
+      "id": "SL134",
+      "name": "RSTSF",
+      "kind": "aeon",
+      "cls": "aeon.classification.interval_based.RSTSF",
+      "params": {
+        "n_estimators": 32
+      },
+      "view": "env",
+      "adaptation": "4×100の20ms RMS包絡。単変量実装はch別モデルの確率平均。計算量を制限した設定で原論文の再現ではない。"
+    },
+    "cv": {
+      "accuracy": 0.6326530612244898
+    },
+    "elapsed_seconds": 76.35469879099401
+  },
+  "SL135": {
+    "status": "ok",
+    "model": {
+      "id": "SL135",
+      "name": "STSF",
+      "kind": "aeon",
+      "cls": "aeon.classification.interval_based.SupervisedTimeSeriesForest",
+      "params": {
+        "n_estimators": 32
+      },
+      "view": "env",
+      "adaptation": "4×100の20ms RMS包絡。単変量実装はch別モデルの確率平均。計算量を制限した設定で原論文の再現ではない。"
+    },
+    "cv": {
+      "accuracy": 0.5714285714285714
+    },
+    "elapsed_seconds": 49.85231254098471
+  },
+  "SL136": {
+    "status": "ok",
+    "model": {
+      "id": "SL136",
+      "name": "RDST",
+      "kind": "aeon",
+      "cls": "aeon.classification.shapelet_based.RDSTClassifier",
+      "params": {
+        "max_shapelets": 128
+      },
+      "view": "env",
+      "adaptation": "4×100の20ms RMS包絡。単変量実装はch別モデルの確率平均。計算量を制限した設定で原論文の再現ではない。"
+    },
+    "cv": {
+      "accuracy": 0.673469387755102
+    },
+    "elapsed_seconds": 3.3553385420236737
+  },
+  "SL137": {
+    "status": "ok",
+    "model": {
+      "id": "SL137",
+      "name": "SAST",
+      "kind": "aeon",
+      "cls": "aeon.classification.shapelet_based.SASTClassifier",
+      "params": {
+        "length_list": [
+          5,
+          10,
+          20
+        ],
+        "nb_inst_per_class": 2
+      },
+      "view": "env",
+      "adaptation": "4×100の20ms RMS包絡。単変量実装はch別モデルの確率平均。計算量を制限した設定で原論文の再現ではない。"
+    },
+    "cv": {
+      "accuracy": 0.40816326530612246
+    },
+    "elapsed_seconds": 192.4435898749507
+  },
+  "SL138": {
+    "status": "ok",
+    "model": {
+      "id": "SL138",
+      "name": "RSAST",
+      "kind": "aeon",
+      "cls": "aeon.classification.shapelet_based.RSASTClassifier",
+      "params": {
+        "n_random_points": 5,
+        "nb_inst_per_class": 2
+      },
+      "view": "env",
+      "adaptation": "4×100の20ms RMS包絡。単変量実装はch別モデルの確率平均。計算量を制限した設定で原論文の再現ではない。"
+    },
+    "cv": {
+      "accuracy": 0.5714285714285714
+    },
+    "elapsed_seconds": 56.466129833017476
+  },
+  "SL139": {
+    "status": "ok",
+    "model": {
+      "id": "SL139",
+      "name": "Shapelet Transform Classifier",
+      "kind": "aeon",
+      "cls": "aeon.classification.shapelet_based.ShapeletTransformClassifier",
+      "params": {
+        "n_shapelet_samples": 256,
+        "max_shapelets": 32
+      },
+      "view": "env",
+      "adaptation": "4×100の20ms RMS包絡。単変量実装はch別モデルの確率平均。計算量を制限した設定で原論文の再現ではない。"
+    },
+    "cv": {
+      "accuracy": 0.5714285714285714
+    },
+    "elapsed_seconds": 35.575226874963846
+  },
+  "SL140": {
+    "status": "ok",
+    "model": {
+      "id": "SL140",
+      "name": "Rotation Forest",
+      "kind": "aeon",
+      "cls": "aeon.classification.sklearn.RotationForestClassifier",
+      "params": {
+        "n_estimators": 32
+      },
+      "view": "strict",
+      "adaptation": "4×100の20ms RMS包絡。単変量実装はch別モデルの確率平均。計算量を制限した設定で原論文の再現ではない。"
+    },
+    "cv": {
+      "accuracy": 0.6938775510204082
+    },
+    "elapsed_seconds": 3.9638335410272703
+  },
+  "SL141": {
+    "status": "ok",
+    "model": {
+      "id": "SL141",
+      "name": "TEASER",
+      "kind": "aeon",
+      "cls": "aeon.classification.early_classification.TEASER",
+      "params": {
+        "classification_points": [
+          25,
+          50,
+          75,
+          100
+        ],
+        "base_estimator": "TimeSeriesForest16"
+      },
+      "view": "env",
+      "adaptation": "公式TEASER＋16木のTimeSeriesForest。25/50/75/100点で判定。全100点を渡した最終分類を採点するオフライン比較であり、非因果フィルタを含むため実時間の早期認識性能ではない。"
+    },
+    "cv": {
+      "accuracy": 0.6530612244897959
+    },
+    "elapsed_seconds": 7.243151583010331
+  },
+  "SL142": {
+    "status": "ok",
+    "model": {
+      "id": "SL142",
+      "name": "ADTW＋kNN",
+      "kind": "aeon",
+      "cls": "aeon.classification.distance_based.KNeighborsTimeSeriesClassifier",
+      "params": {
+        "distance": "adtw",
+        "n_neighbors": 3
+      },
+      "view": "env",
+      "adaptation": "4×100の20ms RMS包絡。単変量実装はch別モデルの確率平均。計算量を制限した設定で原論文の再現ではない。"
+    },
+    "cv": {
+      "accuracy": 0.7142857142857143
+    },
+    "elapsed_seconds": 4.220492666005157
+  },
+  "SL143": {
+    "status": "ok",
+    "model": {
+      "id": "SL143",
+      "name": "ERP＋kNN",
+      "kind": "aeon",
+      "cls": "aeon.classification.distance_based.KNeighborsTimeSeriesClassifier",
+      "params": {
+        "distance": "erp",
+        "n_neighbors": 3
+      },
+      "view": "env",
+      "adaptation": "4×100の20ms RMS包絡。単変量実装はch別モデルの確率平均。計算量を制限した設定で原論文の再現ではない。"
+    },
+    "cv": {
+      "accuracy": 0.6938775510204082
+    },
+    "elapsed_seconds": 6.95286020898493
+  },
+  "SL144": {
+    "status": "ok",
+    "model": {
+      "id": "SL144",
+      "name": "EDR＋kNN",
+      "kind": "aeon",
+      "cls": "aeon.classification.distance_based.KNeighborsTimeSeriesClassifier",
+      "params": {
+        "distance": "edr",
+        "n_neighbors": 3
+      },
+      "view": "env",
+      "adaptation": "4×100の20ms RMS包絡。単変量実装はch別モデルの確率平均。計算量を制限した設定で原論文の再現ではない。"
+    },
+    "cv": {
+      "accuracy": 0.5714285714285714
+    },
+    "elapsed_seconds": 6.1133983750478365
+  },
+  "SL145": {
+    "status": "ok",
+    "model": {
+      "id": "SL145",
+      "name": "LCSS＋kNN",
+      "kind": "aeon",
+      "cls": "aeon.classification.distance_based.KNeighborsTimeSeriesClassifier",
+      "params": {
+        "distance": "lcss",
+        "n_neighbors": 3
+      },
+      "view": "env",
+      "adaptation": "4×100の20ms RMS包絡。単変量実装はch別モデルの確率平均。計算量を制限した設定で原論文の再現ではない。"
+    },
+    "cv": {
+      "accuracy": 0.7346938775510204
+    },
+    "elapsed_seconds": 4.644294125027955
+  },
+  "SL146": {
+    "status": "ok",
+    "model": {
+      "id": "SL146",
+      "name": "MSM＋kNN",
+      "kind": "aeon",
+      "cls": "aeon.classification.distance_based.KNeighborsTimeSeriesClassifier",
+      "params": {
+        "distance": "msm",
+        "n_neighbors": 3
+      },
+      "view": "env",
+      "adaptation": "4×100の20ms RMS包絡。単変量実装はch別モデルの確率平均。計算量を制限した設定で原論文の再現ではない。"
+    },
+    "cv": {
+      "accuracy": 0.7755102040816326
+    },
+    "elapsed_seconds": 5.155431999999564
+  },
+  "SL147": {
+    "status": "ok",
+    "model": {
+      "id": "SL147",
+      "name": "SBD＋kNN",
+      "kind": "aeon",
+      "cls": "aeon.classification.distance_based.KNeighborsTimeSeriesClassifier",
+      "params": {
+        "distance": "sbd",
+        "n_neighbors": 3
+      },
+      "view": "env",
+      "adaptation": "4×100の20ms RMS包絡。単変量実装はch別モデルの確率平均。計算量を制限した設定で原論文の再現ではない。"
+    },
+    "cv": {
+      "accuracy": 0.5918367346938775
+    },
+    "elapsed_seconds": 8.495366874965839
+  },
+  "SL148": {
+    "status": "ok",
+    "model": {
+      "id": "SL148",
+      "name": "ShapeDTW＋kNN",
+      "kind": "aeon",
+      "cls": "aeon.classification.distance_based.KNeighborsTimeSeriesClassifier",
+      "params": {
+        "distance": "shape_dtw",
+        "n_neighbors": 3
+      },
+      "view": "env",
+      "adaptation": "4×100の20ms RMS包絡。単変量実装はch別モデルの確率平均。計算量を制限した設定で原論文の再現ではない。"
+    },
+    "cv": {
+      "accuracy": 0.7346938775510204
+    },
+    "elapsed_seconds": 13.38919758296106
+  },
+  "SL149": {
+    "status": "ok",
+    "model": {
+      "id": "SL149",
+      "name": "TWE＋kNN",
+      "kind": "aeon",
+      "cls": "aeon.classification.distance_based.KNeighborsTimeSeriesClassifier",
+      "params": {
+        "distance": "twe",
+        "n_neighbors": 3
+      },
+      "view": "env",
+      "adaptation": "4×100の20ms RMS包絡。単変量実装はch別モデルの確率平均。計算量を制限した設定で原論文の再現ではない。"
+    },
+    "cv": {
+      "accuracy": 0.7755102040816326
+    },
+    "elapsed_seconds": 4.93454450002173
+  },
+  "SL150": {
+    "status": "ok",
+    "model": {
+      "id": "SL150",
+      "name": "WDTW＋kNN",
+      "kind": "aeon",
+      "cls": "aeon.classification.distance_based.KNeighborsTimeSeriesClassifier",
+      "params": {
+        "distance": "wdtw",
+        "n_neighbors": 3
+      },
+      "view": "env",
+      "adaptation": "4×100の20ms RMS包絡。単変量実装はch別モデルの確率平均。計算量を制限した設定で原論文の再現ではない。"
+    },
+    "cv": {
+      "accuracy": 0.7346938775510204
+    },
+    "elapsed_seconds": 2.52870795794297
+  },
+  "SL151": {
+    "status": "ok",
+    "model": {
+      "id": "SL151",
+      "name": "WDDTW＋kNN",
+      "kind": "aeon",
+      "cls": "aeon.classification.distance_based.KNeighborsTimeSeriesClassifier",
+      "params": {
+        "distance": "wddtw",
+        "n_neighbors": 3
+      },
+      "view": "env",
+      "adaptation": "4×100の20ms RMS包絡。単変量実装はch別モデルの確率平均。計算量を制限した設定で原論文の再現ではない。"
+    },
+    "cv": {
+      "accuracy": 0.24489795918367346
+    },
+    "elapsed_seconds": 5.853873041982297
+  },
+  "SL152": {
+    "status": "ok",
+    "model": {
+      "id": "SL152",
+      "name": "FgMDM",
+      "kind": "riemann",
+      "cls": "pyriemann.classification.FgMDM",
+      "params": {},
+      "view": "cov",
+      "adaptation": ""
+    },
+    "cv": {
+      "accuracy": 0.7346938775510204
+    },
+    "elapsed_seconds": 1.8285874580033123
+  },
+  "SL153": {
+    "status": "ok",
+    "model": {
+      "id": "SL153",
+      "name": "Riemannian kNN",
+      "kind": "riemann",
+      "cls": "pyriemann.classification.KNearestNeighbor",
+      "params": {
+        "n_neighbors": 3
+      },
+      "view": "cov",
+      "adaptation": ""
+    },
+    "cv": {
+      "accuracy": 0.6326530612244898
+    },
+    "elapsed_seconds": 1.8018704580026679
+  },
+  "SL154": {
+    "status": "ok",
+    "model": {
+      "id": "SL154",
+      "name": "Riemannian kernel SVC",
+      "kind": "riemann",
+      "cls": "pyriemann.classification.SVC",
+      "params": {},
+      "view": "cov",
+      "adaptation": ""
+    },
+    "cv": {
+      "accuracy": 0.7755102040816326
+    },
+    "elapsed_seconds": 2.0805167499929667
+  },
+  "SL155": {
+    "status": "ok",
+    "model": {
+      "id": "SL155",
+      "name": "Mean Field Classifier",
+      "kind": "riemann",
+      "cls": "pyriemann.classification.MeanField",
+      "params": {},
+      "view": "cov",
+      "adaptation": ""
+    },
+    "cv": {
+      "accuracy": 0.7142857142857143
+    },
+    "elapsed_seconds": 2.019664291990921
+  },
+  "SL156": {
+    "status": "ok",
+    "model": {
+      "id": "SL156",
+      "name": "Nearest Convex Hull on SPD",
+      "kind": "riemann",
+      "cls": "pyriemann.classification.NearestConvexHull",
+      "params": {},
+      "view": "cov",
+      "adaptation": ""
+    },
+    "cv": {
+      "accuracy": 0.6938775510204082
+    },
+    "elapsed_seconds": 2.0241410830058157
+  },
+  "SL158": {
+    "status": "ok",
+    "model": {
+      "id": "SL158",
+      "name": "LSTM-FCN",
+      "kind": "tsai",
+      "cls": "tsai.models.RNN_FCN.LSTM_FCN",
+      "params": {
+        "epochs": 40
+      },
+      "view": "env",
+      "adaptation": "公式実装。分類用の設定で40epoch固定・1 seed。"
+    },
+    "cv": {
+      "accuracy": 0.673469387755102
+    },
+    "elapsed_seconds": 190.94777562498348
+  },
+  "SL159": {
+    "status": "ok",
+    "model": {
+      "id": "SL159",
+      "name": "GRU-FCN",
+      "kind": "tsai",
+      "cls": "tsai.models.RNN_FCN.GRU_FCN",
+      "params": {
+        "epochs": 40
+      },
+      "view": "env",
+      "adaptation": "公式実装。分類用の設定で40epoch固定・1 seed。"
+    },
+    "cv": {
+      "accuracy": 0.6938775510204082
+    },
+    "elapsed_seconds": 347.40060187497875
+  },
+  "SL160": {
+    "status": "ok",
+    "model": {
+      "id": "SL160",
+      "name": "MLSTM-FCN",
+      "kind": "tsai",
+      "cls": "tsai.models.RNN_FCN.MLSTM_FCN",
+      "params": {
+        "epochs": 40
+      },
+      "view": "env",
+      "adaptation": "公式実装。分類用の設定で40epoch固定・1 seed。"
+    },
+    "cv": {
+      "accuracy": 0.6938775510204082
+    },
+    "elapsed_seconds": 333.5181102079805
+  },
+  "SL161": {
+    "status": "ok",
+    "model": {
+      "id": "SL161",
+      "name": "mWDN",
+      "kind": "tsai",
+      "cls": "tsai.models.mWDN.mWDN",
+      "params": {
+        "epochs": 40
+      },
+      "view": "env",
+      "adaptation": "公式実装。分類用の設定で40epoch固定・1 seed。"
+    },
+    "cv": {
+      "accuracy": 0.5714285714285714
+    },
+    "elapsed_seconds": 342.4912902920041
+  },
+  "SL162": {
+    "status": "ok",
+    "model": {
+      "id": "SL162",
+      "name": "XceptionTime",
+      "kind": "tsai",
+      "cls": "tsai.models.XceptionTime.XceptionTime",
+      "params": {
+        "epochs": 40,
+        "architecture": {
+          "nf": 8
+        }
+      },
+      "view": "env",
+      "adaptation": "公式実装。分類用の設定で40epoch固定・1 seed。"
+    },
+    "cv": {
+      "accuracy": 0.7142857142857143
+    },
+    "elapsed_seconds": 757.4008048329852
+  },
+  "SL163": {
+    "status": "ok",
+    "model": {
+      "id": "SL163",
+      "name": "ResCNN",
+      "kind": "tsai",
+      "cls": "tsai.models.ResCNN.ResCNN",
+      "params": {
+        "epochs": 40
+      },
+      "view": "env",
+      "adaptation": "公式実装。分類用の設定で40epoch固定・1 seed。"
+    },
+    "cv": {
+      "accuracy": 0.7142857142857143
+    },
+    "elapsed_seconds": 815.1939403750002
+  },
+  "SL164": {
+    "status": "ok",
+    "model": {
+      "id": "SL164",
+      "name": "Omni-Scale CNN",
+      "kind": "tsai",
+      "cls": "tsai.models.OmniScaleCNN.OmniScaleCNN",
+      "params": {
+        "epochs": 40
+      },
+      "view": "env",
+      "adaptation": "公式実装。分類用の設定で40epoch固定・1 seed。"
+    },
+    "cv": {
+      "accuracy": 0.7551020408163265
+    },
+    "elapsed_seconds": 722.0963084999821
+  },
+  "SL165": {
+    "status": "ok",
+    "model": {
+      "id": "SL165",
+      "name": "TST（Zerveas）",
+      "kind": "tsai",
+      "cls": "tsai.models.TST.TST",
+      "params": {
+        "epochs": 40
+      },
+      "view": "env",
+      "adaptation": "公式実装。分類用の設定で40epoch固定・1 seed。"
+    },
+    "cv": {
+      "accuracy": 0.7755102040816326
+    },
+    "elapsed_seconds": 16.17249908397207
+  },
+  "SL166": {
+    "status": "ok",
+    "model": {
+      "id": "SL166",
+      "name": "TSiT",
+      "kind": "tsai",
+      "cls": "tsai.models.TSiTPlus.TSiTPlus",
+      "params": {
+        "epochs": 40
+      },
+      "view": "env",
+      "adaptation": "公式実装。分類用の設定で40epoch固定・1 seed。"
+    },
+    "cv": {
+      "accuracy": 0.6530612244897959
+    },
+    "elapsed_seconds": 14.806402958987746
+  },
+  "SL167": {
+    "status": "ok",
+    "model": {
+      "id": "SL167",
+      "name": "XCM",
+      "kind": "tsai",
+      "cls": "tsai.models.XCM.XCM",
+      "params": {
+        "epochs": 40
+      },
+      "view": "env",
+      "adaptation": "公式実装。分類用の設定で40epoch固定・1 seed。"
+    },
+    "cv": {
+      "accuracy": 0.6326530612244898
+    },
+    "elapsed_seconds": 36.576022166991606
+  },
+  "SL168": {
+    "status": "ok",
+    "model": {
+      "id": "SL168",
+      "name": "gMLP",
+      "kind": "tsai",
+      "cls": "tsai.models.gMLP.gMLP",
+      "params": {
+        "epochs": 40
+      },
+      "view": "env",
+      "adaptation": "公式実装。分類用の設定で40epoch固定・1 seed。"
+    },
+    "cv": {
+      "accuracy": 0.673469387755102
+    },
+    "elapsed_seconds": 380.01002187503036
+  },
+  "SL169": {
+    "status": "ok",
+    "model": {
+      "id": "SL169",
+      "name": "TSPerceiver",
+      "kind": "tsai",
+      "cls": "tsai.models.TSPerceiver.TSPerceiver",
+      "params": {
+        "epochs": 40,
+        "architecture": {
+          "n_latents": 32,
+          "d_latent": 32,
+          "self_n_heads": 4
+        }
+      },
+      "view": "env",
+      "adaptation": "公式実装。分類用の設定で40epoch固定・1 seed。"
+    },
+    "cv": {
+      "accuracy": 0.6122448979591837
+    },
+    "elapsed_seconds": 34.11686858400935
+  },
+  "SL170": {
+    "status": "ok",
+    "model": {
+      "id": "SL170",
+      "name": "TSSequencerPlus",
+      "kind": "tsai",
+      "cls": "tsai.models.TSSequencerPlus.TSSequencerPlus",
+      "params": {
+        "epochs": 40
+      },
+      "view": "env",
+      "adaptation": "公式実装。分類用の設定で40epoch固定・1 seed。"
+    },
+    "cv": {
+      "accuracy": 0.6326530612244898
+    },
+    "elapsed_seconds": 76.09502775000874
+  },
+  "SL171": {
+    "status": "ok",
+    "model": {
+      "id": "SL171",
+      "name": "PatchTST＋分類ヘッド",
+      "kind": "tsai",
+      "cls": "tsai.models.PatchTST.PatchTST",
+      "params": {
+        "epochs": 40
+      },
+      "view": "env",
+      "adaptation": "公式実装。分類用の設定で40epoch固定・1 seed。"
+    },
+    "cv": {
+      "accuracy": 0.673469387755102
+    },
+    "elapsed_seconds": 39.811732542002574
+  },
+  "SL172": {
+    "status": "ok",
+    "model": {
+      "id": "SL172",
+      "name": "LSTM＋Attention",
+      "kind": "tsai",
+      "cls": "tsai.models.RNNAttention.LSTMAttention",
+      "params": {
+        "epochs": 40
+      },
+      "view": "env",
+      "adaptation": "公式実装。分類用の設定で40epoch固定・1 seed。"
+    },
+    "cv": {
+      "accuracy": 0.6938775510204082
+    },
+    "elapsed_seconds": 102.65746879100334
+  },
+  "SL173": {
+    "status": "ok",
+    "model": {
+      "id": "SL173",
+      "name": "GRU＋Attention",
+      "kind": "tsai",
+      "cls": "tsai.models.RNNAttention.GRUAttention",
+      "params": {
+        "epochs": 40
+      },
+      "view": "env",
+      "adaptation": "公式実装。分類用の設定で40epoch固定・1 seed。"
+    },
+    "cv": {
+      "accuracy": 0.6938775510204082
+    },
+    "elapsed_seconds": 99.69679695897503
+  },
+  "SL174": {
+    "status": "ok",
+    "model": {
+      "id": "SL174",
+      "name": "LITE／LITETime",
+      "kind": "aeon_deep",
+      "cls": "aeon.classification.deep_learning.LITETimeClassifier",
+      "params": {
+        "n_epochs": 40,
+        "batch_size": 64,
+        "use_litemv": false,
+        "n_classifiers": 1,
+        "n_filters": 8
+      },
+      "view": "env",
+      "adaptation": "4×100の20ms RMS包絡。単変量実装はch別モデルの確率平均。計算量を制限した設定で原論文の再現ではない。"
+    },
+    "cv": {
+      "accuracy": 0.40816326530612246
+    },
+    "elapsed_seconds": 191.5441634170129
+  },
+  "SL175": {
+    "status": "ok",
+    "model": {
+      "id": "SL175",
+      "name": "LITEMV／LITEMVTime",
+      "kind": "aeon_deep",
+      "cls": "aeon.classification.deep_learning.LITETimeClassifier",
+      "params": {
+        "n_epochs": 40,
+        "batch_size": 64,
+        "use_litemv": true,
+        "n_classifiers": 1,
+        "n_filters": 8
+      },
+      "view": "env",
+      "adaptation": "4×100の20ms RMS包絡。単変量実装はch別モデルの確率平均。計算量を制限した設定で原論文の再現ではない。"
+    },
+    "cv": {
+      "accuracy": 0.6530612244897959
+    },
+    "elapsed_seconds": 53.71065974998055
+  },
+  "SL176": {
+    "status": "ok",
+    "model": {
+      "id": "SL176",
+      "name": "Disjoint CNN",
+      "kind": "aeon_deep",
+      "cls": "aeon.classification.deep_learning.DisjointCNNClassifier",
+      "params": {
+        "n_epochs": 40,
+        "batch_size": 64,
+        "n_filters": 16,
+        "hidden_fc_units": 32
+      },
+      "view": "env",
+      "adaptation": "4×100の20ms RMS包絡。単変量実装はch別モデルの確率平均。計算量を制限した設定で原論文の再現ではない。"
+    },
+    "cv": {
+      "accuracy": 0.20408163265306123
+    },
+    "elapsed_seconds": 68.05100145796314
+  },
+  "SL177": {
+    "status": "ok",
+    "model": {
+      "id": "SL177",
+      "name": "ConvTran",
+      "kind": "author_sequence",
+      "cls": "convtran",
+      "params": {
+        "epochs": 40,
+        "d_model": 16,
+        "n_layers": 2
+      },
+      "view": "env",
+      "adaptation": "公開著者実装を4ch母音分類へ適用。40epoch・1 seed。SSMは幅16・状態16・2層＋平均集約。SpeechNetはch方向kernelを7/7から3/2へ変更、250Hz入力。原論文条件の再現ではない。"
+    },
+    "cv": {
+      "accuracy": 0.7142857142857143
+    },
+    "elapsed_seconds": 43.38454166700831
+  },
+  "SL178": {
+    "status": "ok",
+    "model": {
+      "id": "SL178",
+      "name": "PatchMTSC",
+      "kind": "author_sequence",
+      "cls": "patchmtsc",
+      "params": {
+        "epochs": 40,
+        "d_model": 16,
+        "n_layers": 2
+      },
+      "view": "env",
+      "adaptation": "公開著者実装を4ch母音分類へ適用。40epoch・1 seed。SSMは幅16・状態16・2層＋平均集約。SpeechNetはch方向kernelを7/7から3/2へ変更、250Hz入力。原論文条件の再現ではない。"
+    },
+    "cv": {
+      "accuracy": 0.7959183673469388
+    },
+    "elapsed_seconds": 49.43380674999207
+  },
+  "SL179": {
+    "status": "ok",
+    "model": {
+      "id": "SL179",
+      "name": "TimesNet",
+      "kind": "timesnet_author",
+      "cls": "",
+      "params": {
+        "epochs": 40,
+        "d_model": 16,
+        "d_ff": 32,
+        "e_layers": 2
+      },
+      "view": "env",
+      "adaptation": "公式分類実装の小型適用。40epoch。予測時は各例を単独入力し、周期選択が他のテスト例に依存しない。"
+    },
+    "cv": {
+      "accuracy": 0.7142857142857143
+    },
+    "elapsed_seconds": 49.42113954201341
+  },
+  "SL180": {
+    "status": "ok",
+    "model": {
+      "id": "SL180",
+      "name": "S4",
+      "kind": "author_sequence",
+      "cls": "s4",
+      "params": {
+        "epochs": 40,
+        "d_model": 16,
+        "n_layers": 2
+      },
+      "view": "env",
+      "adaptation": "公開著者実装を4ch母音分類へ適用。40epoch・1 seed。SSMは幅16・状態16・2層＋平均集約。SpeechNetはch方向kernelを7/7から3/2へ変更、250Hz入力。原論文条件の再現ではない。"
+    },
+    "cv": {
+      "accuracy": 0.4897959183673469
+    },
+    "elapsed_seconds": 17.71191566705238
+  },
+  "SL181": {
+    "status": "ok",
+    "model": {
+      "id": "SL181",
+      "name": "S4D",
+      "kind": "author_sequence",
+      "cls": "s4d",
+      "params": {
+        "epochs": 40,
+        "d_model": 16,
+        "n_layers": 2
+      },
+      "view": "env",
+      "adaptation": "公開著者実装を4ch母音分類へ適用。40epoch・1 seed。SSMは幅16・状態16・2層＋平均集約。SpeechNetはch方向kernelを7/7から3/2へ変更、250Hz入力。原論文条件の再現ではない。"
+    },
+    "cv": {
+      "accuracy": 0.42857142857142855
+    },
+    "elapsed_seconds": 16.47637400001986
+  },
+  "SL182": {
+    "status": "ok",
+    "model": {
+      "id": "SL182",
+      "name": "DSS",
+      "kind": "author_sequence",
+      "cls": "dss",
+      "params": {
+        "epochs": 40,
+        "d_model": 16,
+        "n_layers": 2
+      },
+      "view": "env",
+      "adaptation": "公開著者実装を4ch母音分類へ適用。40epoch・1 seed。SSMは幅16・状態16・2層＋平均集約。SpeechNetはch方向kernelを7/7から3/2へ変更、250Hz入力。原論文条件の再現ではない。"
+    },
+    "cv": {
+      "accuracy": 0.46938775510204084
+    },
+    "elapsed_seconds": 14.952257416967768
+  },
+  "SL183": {
+    "status": "ok",
+    "model": {
+      "id": "SL183",
+      "name": "LSSL",
+      "kind": "author_sequence",
+      "cls": "lssl",
+      "params": {
+        "epochs": 40,
+        "d_model": 16,
+        "d_state": 16,
+        "layers": 2
+      },
+      "view": "env",
+      "adaptation": "著者LSSLの小型分類適用、40epoch・2層。LegS HiPPO行列を使用し、拡張依存の遷移計算は同じbilinear離散化のtorch.linalg.solveへ置換。A/Bとdtは固定、C/Dと周辺層を学習。"
+    },
+    "cv": {
+      "accuracy": 0.40816326530612246
+    },
+    "elapsed_seconds": 14.721808542031795
+  },
+  "SL184": {
+    "status": "ok",
+    "model": {
+      "id": "SL184",
+      "name": "S5",
+      "kind": "s5_jax",
+      "cls": "",
+      "params": {
+        "epochs": 40,
+        "d_model": 16,
+        "real_state_dim": 16,
+        "layers": 2
+      },
+      "view": "env",
+      "adaptation": "著者のS5SSMをJAX CPUで使用。幅16・実状態16・2層、ZOH離散化、GELU＋residual＋LayerNormと平均集約head。40epoch・1 seed。依存を隔離した小型母音分類適用。"
+    },
+    "cv": {
+      "accuracy": 0.3673469387755102
+    },
+    "elapsed_seconds": 110.53085008298513
+  },
+  "SL185": {
+    "status": "ok",
+    "model": {
+      "id": "SL185",
+      "name": "Mamba",
+      "kind": "author_sequence",
+      "cls": "mamba",
+      "params": {
+        "epochs": 40,
+        "d_model": 16,
+        "d_state": 8,
+        "layers": 2,
+        "headdim": 8
+      },
+      "view": "env",
+      "adaptation": "著者Mamba／Mamba2Simpleの小型分類適用。CUDA fused kernelを、同一著者のselective_scan_ref／SSD minimal・RMSNorm参照式へ置換してCPU実行。幅16・状態8・2層、40epoch・平均集約。"
+    },
+    "cv": {
+      "accuracy": 0.6326530612244898
+    },
+    "elapsed_seconds": 270.5312769159791
+  },
+  "SL186": {
+    "status": "ok",
+    "model": {
+      "id": "SL186",
+      "name": "Mamba-2",
+      "kind": "author_sequence",
+      "cls": "mamba2",
+      "params": {
+        "epochs": 40,
+        "d_model": 16,
+        "d_state": 8,
+        "layers": 2,
+        "headdim": 8
+      },
+      "view": "env",
+      "adaptation": "著者Mamba／Mamba2Simpleの小型分類適用。CUDA fused kernelを、同一著者のselective_scan_ref／SSD minimal・RMSNorm参照式へ置換してCPU実行。幅16・状態8・2層、40epoch・平均集約。"
+    },
+    "cv": {
+      "accuracy": 0.6326530612244898
+    },
+    "elapsed_seconds": 115.9603462080122
+  },
+  "SL187": {
+    "status": "ok",
+    "model": {
+      "id": "SL187",
+      "name": "MS4",
+      "kind": "author_sequence",
+      "cls": "ms4",
+      "params": {
+        "epochs": 40,
+        "d_model": 16,
+        "d_state": 16,
+        "layers": 1,
+        "dropout": 0.1
+      },
+      "view": "env",
+      "adaptation": "原著Algorithm 2から実装した小型適用。公式S4DのZOH/FFT・GELU/dropout・GLUを1block使用し、入力投影→SSM→GLU→MS4NのみLayerNorm→平均→2層head。幅/状態16、40epoch。著者MS4コードや論文実験条件そのものの再現ではない。"
+    },
+    "cv": {
+      "accuracy": 0.42857142857142855
+    },
+    "elapsed_seconds": 3.4762461670325138
+  },
+  "SL188": {
+    "status": "ok",
+    "model": {
+      "id": "SL188",
+      "name": "MS4N",
+      "kind": "author_sequence",
+      "cls": "ms4n",
+      "params": {
+        "epochs": 40,
+        "d_model": 16,
+        "d_state": 16,
+        "layers": 1,
+        "dropout": 0.1
+      },
+      "view": "env",
+      "adaptation": "原著Algorithm 2から実装した小型適用。公式S4DのZOH/FFT・GELU/dropout・GLUを1block使用し、入力投影→SSM→GLU→MS4NのみLayerNorm→平均→2層head。幅/状態16、40epoch。著者MS4コードや論文実験条件そのものの再現ではない。"
+    },
+    "cv": {
+      "accuracy": 0.4897959183673469
+    },
+    "elapsed_seconds": 2.9958319579600357
+  },
+  "SL189": {
+    "status": "ok",
+    "model": {
+      "id": "SL189",
+      "name": "Echo State Network＋readout",
+      "kind": "esn",
+      "cls": "",
+      "params": {},
+      "view": "env",
+      "adaptation": ""
+    },
+    "cv": {
+      "accuracy": 0.673469387755102
+    },
+    "elapsed_seconds": 0.33635883301030844
+  },
+  "SL190": {
+    "status": "ok",
+    "model": {
+      "id": "SL190",
+      "name": "ODE-RNN",
+      "kind": "differential",
+      "cls": "odernn",
+      "params": {
+        "epochs": 40,
+        "hidden_dim": 16
+      },
+      "view": "env",
+      "adaptation": "4ch母音分類への小型適用、40epoch・1 seed。ODE-RNNは著者の逆向きODE-GRU encoder＋CE。Latent ODEは著者モデルでCE＋再構成MSE＋0.01KL、予測は事後平均。CDEはtorchcdeの時間ch付き線形補間・幅16・RK4刻み1、CE。原論文条件の再現ではない。"
+    },
+    "cv": {
+      "accuracy": 0.24489795918367346
+    },
+    "elapsed_seconds": 40.936713207978755
+  },
+  "SL191": {
+    "status": "ok",
+    "model": {
+      "id": "SL191",
+      "name": "Latent ODE＋分類ヘッド",
+      "kind": "differential",
+      "cls": "latentode",
+      "params": {
+        "epochs": 40,
+        "hidden_dim": 16
+      },
+      "view": "env",
+      "adaptation": "4ch母音分類への小型適用、40epoch・1 seed。ODE-RNNは著者の逆向きODE-GRU encoder＋CE。Latent ODEは著者モデルでCE＋再構成MSE＋0.01KL、予測は事後平均。CDEはtorchcdeの時間ch付き線形補間・幅16・RK4刻み1、CE。原論文条件の再現ではない。"
+    },
+    "cv": {
+      "accuracy": 0.2653061224489796
+    },
+    "elapsed_seconds": 64.21737745800056
+  },
+  "SL192": {
+    "status": "ok",
+    "model": {
+      "id": "SL192",
+      "name": "Neural CDE＋分類ヘッド",
+      "kind": "differential",
+      "cls": "cde",
+      "params": {
+        "epochs": 40,
+        "hidden_dim": 16
+      },
+      "view": "env",
+      "adaptation": "4ch母音分類への小型適用、40epoch・1 seed。ODE-RNNは著者の逆向きODE-GRU encoder＋CE。Latent ODEは著者モデルでCE＋再構成MSE＋0.01KL、予測は事後平均。CDEはtorchcdeの時間ch付き線形補間・幅16・RK4刻み1、CE。原論文条件の再現ではない。"
+    },
+    "cv": {
+      "accuracy": 0.46938775510204084
+    },
+    "elapsed_seconds": 61.57853554195026
+  },
+  "SL193": {
+    "status": "ok",
+    "model": {
+      "id": "SL193",
+      "name": "GCN＋時間encoder",
+      "kind": "torch_custom",
+      "cls": "gcn",
+      "params": {
+        "epochs": 60,
+        "width": 32
+      },
+      "view": "env",
+      "adaptation": "各chの時間CNN→4ch完全グラフ→2層GNN→平均集約。転用構成の固定実装。"
+    },
+    "cv": {
+      "accuracy": 0.3673469387755102
+    },
+    "elapsed_seconds": 20.791094166983385
+  },
+  "SL194": {
+    "status": "ok",
+    "model": {
+      "id": "SL194",
+      "name": "GAT＋時間encoder",
+      "kind": "torch_custom",
+      "cls": "gat",
+      "params": {
+        "epochs": 60,
+        "width": 32
+      },
+      "view": "env",
+      "adaptation": "各chの時間CNN→4ch完全グラフ→2層GNN→平均集約。転用構成の固定実装。"
+    },
+    "cv": {
+      "accuracy": 0.4489795918367347
+    },
+    "elapsed_seconds": 23.91784120799275
+  },
+  "SL195": {
+    "status": "ok",
+    "model": {
+      "id": "SL195",
+      "name": "GraphSAGE＋時間encoder",
+      "kind": "torch_custom",
+      "cls": "sage",
+      "params": {
+        "epochs": 60,
+        "width": 32
+      },
+      "view": "env",
+      "adaptation": "各chの時間CNN→4ch完全グラフ→2層GNN→平均集約。転用構成の固定実装。"
+    },
+    "cv": {
+      "accuracy": 0.40816326530612246
+    },
+    "elapsed_seconds": 24.45205287495628
+  },
+  "SL196": {
+    "status": "ok",
+    "model": {
+      "id": "SL196",
+      "name": "GIN＋時間encoder",
+      "kind": "torch_custom",
+      "cls": "gin",
+      "params": {
+        "epochs": 60,
+        "width": 32
+      },
+      "view": "env",
+      "adaptation": "各chの時間CNN→4ch完全グラフ→2層GNN→平均集約。転用構成の固定実装。"
+    },
+    "cv": {
+      "accuracy": 0.3877551020408163
+    },
+    "elapsed_seconds": 20.04165341699263
+  },
+  "SL197": {
+    "status": "ok",
+    "model": {
+      "id": "SL197",
+      "name": "畳み込みSpiking Neural Network",
+      "kind": "torch_custom",
+      "cls": "spike",
+      "params": {
+        "epochs": 60,
+        "width": 32
+      },
+      "view": "wave",
+      "adaptation": "snntorchのLeakyニューロンと代理勾配。4chの波形を20区間で入力する小型適用。"
+    },
+    "cv": {
+      "accuracy": 0.2653061224489796
+    },
+    "elapsed_seconds": 26.531900250003673
+  },
+  "SL198": {
+    "status": "ok",
+    "model": {
+      "id": "SL198",
+      "name": "T-Loss encoder＋分類器",
+      "kind": "author_ssl",
+      "cls": "tloss",
+      "params": {
+        "nb_steps": 200,
+        "channels": 16,
+        "depth": 3,
+        "out_channels": 32
+      },
+      "view": "env",
+      "adaptation": "著者のCausalCNN＋triplet loss実装。outer学習波形だけで200更新、凍結表現＋著者のRBF SVM（C=1）。"
+    },
+    "cv": {
+      "accuracy": 0.4897959183673469
+    },
+    "elapsed_seconds": 68.90811858297093
+  },
+  "SL199": {
+    "status": "ok",
+    "model": {
+      "id": "SL199",
+      "name": "TNC＋分類器",
+      "kind": "author_ssl",
+      "cls": "tnc",
+      "params": {
+        "epochs": 40,
+        "window_size": 10,
+        "hidden_size": 16,
+        "mc_samples": 3,
+        "w": 0.05
+      },
+      "view": "env",
+      "adaptation": "著者TNCのADF近傍探索・損失・BiGRUを使用。outer学習側のみで40epoch。10時点の非重複窓表現を試行内平均、凍結表現＋Ridge。著者の描画処理だけを省略。"
+    },
+    "cv": {
+      "accuracy": 0.7346938775510204
+    },
+    "elapsed_seconds": 350.4408874580404
+  },
+  "SL200": {
+    "status": "ok",
+    "model": {
+      "id": "SL200",
+      "name": "TS-TCC＋分類器",
+      "kind": "author_ssl",
+      "cls": "tstcc",
+      "params": {
+        "epochs": 40,
+        "final_out_channels": 32,
+        "hidden_dim": 32,
+        "timesteps": 3
+      },
+      "view": "env",
+      "adaptation": "著者encoder・TC・NTXentを小型化、outer学習側だけで40epoch。強拡張は全ch共通の区間順シャッフル＋jitter。凍結encoder＋Ridge、fine-tuningなし。"
+    },
+    "cv": {
+      "accuracy": 0.6530612244897959
+    },
+    "elapsed_seconds": 82.57102729199687
+  },
+  "SL201": {
+    "status": "ok",
+    "model": {
+      "id": "SL201",
+      "name": "CA-TCC＋分類器",
+      "kind": "author_ssl_more",
+      "cls": "catcc",
+      "params": {
+        "epochs_per_stage": 40,
+        "support_per_class": 2
+      },
+      "view": "env",
+      "adaptation": "著者CA-TCCのSSL40→学習側各class2例でfine-tune40→pseudo-label SupCon40。幅32。最後の凍結encoder＋全outer学習ラベルのRidgeであり、論文の少数ラベル評価ではない。"
+    },
+    "cv": {
+      "accuracy": 0.7551020408163265
+    },
+    "elapsed_seconds": 400.40679141599685
+  },
+  "SL202": {
+    "status": "ok",
+    "model": {
+      "id": "SL202",
+      "name": "TF-C＋分類器",
+      "kind": "author_ssl_more",
+      "cls": "tfc",
+      "params": {
+        "epochs": 40,
+        "channel_shared": true
+      },
+      "view": "env",
+      "adaptation": "著者TF-CとNTXentLoss_polyを使用。4chを共有encoderで40epoch事前学習。著者Transformerのtensor解釈は維持。probeは試行・ch独立のtime/frequency投影を連結しRidge。"
+    },
+    "cv": {
+      "accuracy": 0.6938775510204082
+    },
+    "elapsed_seconds": 262.18077170901233
+  },
+  "SL203": {
+    "status": "ok",
+    "model": {
+      "id": "SL203",
+      "name": "TimeMAE＋分類器",
+      "kind": "author_ssl",
+      "cls": "timemae",
+      "params": {
+        "epochs": 40,
+        "d_model": 32,
+        "layers": 2,
+        "wave_length": 5,
+        "vocab_size": 32
+      },
+      "view": "env",
+      "adaptation": "著者TimeMAEのmasked token＋momentum表現回帰を使用。outer学習側のみで40epoch、幅32・2層。テストでepoch選択せず、最後の凍結表現＋Ridge。"
+    },
+    "cv": {
+      "accuracy": 0.673469387755102
+    },
+    "elapsed_seconds": 18.230895459011663
+  },
+  "SL204": {
+    "status": "ok",
+    "model": {
+      "id": "SL204",
+      "name": "Ti-MAE＋分類器",
+      "kind": "paper_timae",
+      "cls": "",
+      "params": {
+        "updates": 200,
+        "batch_size": 16,
+        "mask_ratio": 0.75,
+        "encoder_dim": 32,
+        "decoder_dim": 16,
+        "layers": 2,
+        "probe": "SVC_C1"
+      },
+      "view": "env",
+      "adaptation": "原著Appendix A.1からの小型実装。kernel3 Conv→固定sin/cos位置→75%random mask→可視tokenのみ2層pre-norm encoder→mask token復元→2層decoder、欠損点MSE。幅32/16、200更新・batch16・Adam/cosine。outer学習側のみSSL、凍結全時点max表現＋学習側標準化/RBF SVC(C1)。著者コードや原著300mask sampling等の完全再現ではない。"
+    },
+    "cv": {
+      "accuracy": 0.6326530612244898
+    },
+    "elapsed_seconds": 70.80322574998718
+  },
+  "SL205": {
+    "status": "ok",
+    "model": {
+      "id": "SL205",
+      "name": "SimMTM＋分類器",
+      "kind": "author_ssl_more",
+      "cls": "simmtm",
+      "params": {
+        "epochs": 40,
+        "positive_nums": 2,
+        "masking_ratio": 0.5
+      },
+      "view": "env",
+      "adaptation": "著者SimMTM分類実装のcontrastive aggregation＋再構成loss。幅32、40epoch、mask50%・2positive。4ch×100にdecoderの入出力寸法だけを変更、凍結表現＋Ridge。"
+    },
+    "cv": {
+      "accuracy": 0.7142857142857143
+    },
+    "elapsed_seconds": 98.35128779098159
+  },
+  "SL206": {
+    "status": "ok",
+    "model": {
+      "id": "SL206",
+      "name": "TimeSiam＋分類器",
+      "kind": "author_ssl_more",
+      "cls": "timesiam",
+      "params": {
+        "epochs": 40,
+        "d_model": 32,
+        "e_layers": 2,
+        "lineage_tokens": 1
+      },
+      "view": "env",
+      "adaptation": "著者TimeSiamのencoder・siamese decoder。各試行の前半50点→後半50点の対のみを学習し、50%のmasked MSE、40epoch。凍結した両半分の平均patch表現を連結＋Ridge。予測課題の原論文条件ではない。"
+    },
+    "cv": {
+      "accuracy": 0.3469387755102041
+    },
+    "elapsed_seconds": 111.4859873339883
+  },
+  "SL207": {
+    "status": "ok",
+    "model": {
+      "id": "SL207",
+      "name": "TimesURL＋分類器",
+      "kind": "author_ssl_more",
+      "cls": "timesurl",
+      "params": {
+        "n_iters": 200,
+        "hidden_dims": 16,
+        "output_dims": 32,
+        "depth": 3
+      },
+      "view": "env",
+      "adaptation": "著者TimesURLのhierarchical contrastive＋再構成、200更新・幅16/32。CUDA固定の乱数mask割当のみCPUへ変更。outer学習側のみで事前学習、凍結full-series表現＋Ridge。"
+    },
+    "cv": {
+      "accuracy": 0.6530612244897959
+    },
+    "elapsed_seconds": 636.82537674997
+  },
+  "SL208": {
+    "status": "ok",
+    "model": {
+      "id": "SL208",
+      "name": "TimeDRL＋分類器",
+      "kind": "author_ssl",
+      "cls": "timedrl",
+      "params": {
+        "epochs": 40,
+        "d_model": 32,
+        "layers": 2,
+        "patch_len": 10,
+        "stride": 10
+      },
+      "view": "env",
+      "adaptation": "著者TimeDRLのTransformer encoder・patch予測＋stop-gradient cosine loss。4ch結合・CLS表現、40epoch・幅32・2層。outer学習側のみで事前学習、最後の凍結CLS＋Ridge。"
+    },
+    "cv": {
+      "accuracy": 0.4897959183673469
+    },
+    "elapsed_seconds": 39.70903341699159
+  },
+  "SL209": {
+    "status": "ok",
+    "model": {
+      "id": "SL209",
+      "name": "Mantis＋probe",
+      "kind": "frozen_probe",
+      "cls": "",
+      "params": {
+        "alpha": 1,
+        "checkpoint": "official_frozen"
+      },
+      "view": "mantis-v1",
+      "adaptation": "公式学習済みencoderを凍結。20ms包絡を512点へ補間し特徴抽出。学習側だけで標準化＋Ridge。fine-tuningなし。"
+    },
+    "cv": {
+      "accuracy": 0.673469387755102
+    },
+    "elapsed_seconds": 2.6322769169928506
+  },
+  "SL210": {
+    "status": "ok",
+    "model": {
+      "id": "SL210",
+      "name": "MantisV2＋probe",
+      "kind": "frozen_probe",
+      "cls": "",
+      "params": {
+        "alpha": 1,
+        "checkpoint": "official_frozen"
+      },
+      "view": "mantis-v2",
+      "adaptation": "公式学習済みencoderを凍結。20ms包絡を512点へ補間し特徴抽出。学習側だけで標準化＋Ridge。fine-tuningなし。"
+    },
+    "cv": {
+      "accuracy": 0.7959183673469388
+    },
+    "elapsed_seconds": 3.322369291970972
+  },
+  "SL213": {
+    "status": "ok",
+    "model": {
+      "id": "SL213",
+      "name": "TiCT",
+      "kind": "foundation_icl",
+      "cls": "tict",
+      "params": {
+        "checkpoint": ".benchmark-model-cache/TiCT_r1d_large.pt",
+        "n_ensembles": 1
+      },
+      "view": "tict",
+      "adaptation": "著者TiCT largeの公開学習済み重み。著者の試行・ch内z正規化→4ch連結を凍結ResNetへ入力。凍結embeddingと公式ICL headを使用、全学習context・1 ensemble・テスト1例ずつ。重み取得完了後に実行。"
+    },
+    "cv": {
+      "accuracy": 0.6530612244897959
+    },
+    "elapsed_seconds": 5.8549207909964025
+  },
+  "SL215": {
+    "status": "ok",
+    "model": {
+      "id": "SL215",
+      "name": "TimEE",
+      "kind": "foundation_icl",
+      "cls": "timee",
+      "params": {
+        "checkpoint": ".benchmark-model-cache/timee",
+        "ensemble": true
+      },
+      "view": "env",
+      "adaptation": "公式TimEE学習済みモデルをCPUで利用。4変換×ch独立予測を確率平均する公式設定。outer学習側だけをcontextとし、テストは1例ずつ予測。"
+    },
+    "cv": {
+      "accuracy": 0.673469387755102
+    },
+    "elapsed_seconds": 97.24059612501878
+  },
+  "SL216": {
+    "status": "ok",
+    "model": {
+      "id": "SL216",
+      "name": "ChorusTIC",
+      "kind": "foundation_icl",
+      "cls": "chorustic",
+      "params": {
+        "checkpoint": ".benchmark-model-cache/chorustic/ChorusTIC.ckpt",
+        "n_ensembles": 1
+      },
+      "view": "chorustic",
+      "adaptation": "公式学習済みRSSC・task-level ICLを使用。signal encoderは各試行を独立に、seed固定で凍結抽出。1 ensemble・augmentationなし、学習側のみcontext、テストは1例ずつ。"
+    },
+    "cv": {
+      "accuracy": 0.7346938775510204
+    },
+    "elapsed_seconds": 244.27391937497305
+  },
+  "SL217": {
+    "status": "ok",
+    "model": {
+      "id": "SL217",
+      "name": "Tabular ResNet",
+      "kind": "pytabkit",
+      "cls": "pytabkit.Resnet_RTDL_D_Classifier",
+      "params": {
+        "max_epochs": 40,
+        "device": "cpu",
+        "n_threads": 1,
+        "verbosity": 0
+      },
+      "view": "strict",
+      "adaptation": "公式実装の40epoch。各outer学習内だけから検証集合を確保。"
+    },
+    "cv": {
+      "accuracy": 0.5510204081632653
+    },
+    "elapsed_seconds": 15.25469349999912
+  },
+  "SL218": {
+    "status": "ok",
+    "model": {
+      "id": "SL218",
+      "name": "SELU SNN",
+      "kind": "torch_custom",
+      "cls": "selu",
+      "params": {
+        "epochs": 60,
+        "width": 32
+      },
+      "view": "strict",
+      "adaptation": "SELU＋AlphaDropoutの2隠れ層。Spiking Neural Networkとは別。"
+    },
+    "cv": {
+      "accuracy": 0.40816326530612246
+    },
+    "elapsed_seconds": 6.398632124997675
+  },
+  "SL219": {
+    "status": "ok",
+    "model": {
+      "id": "SL219",
+      "name": "DANets",
+      "kind": "author_tabular",
+      "cls": "danets",
+      "params": {
+        "epochs": 40
+      },
+      "view": "strict",
+      "adaptation": "著者／TALENTの実装による小型構成。40epoch固定。予測は1例ずつ。具体的な幅・層数は保存コード参照。"
+    },
+    "cv": {
+      "accuracy": 0.6122448979591837
+    },
+    "elapsed_seconds": 12.437643167038914
+  },
+  "SL220": {
+    "status": "ok",
+    "model": {
+      "id": "SL220",
+      "name": "TabCaps",
+      "kind": "author_tabcaps",
+      "cls": "",
+      "params": {
+        "epochs": 40,
+        "capsule_size": 8
+      },
+      "view": "strict",
+      "adaptation": "TALENTの公開実装。小型capsule、40epoch。テスト例を早期停止に使用しない。"
+    },
+    "cv": {
+      "accuracy": 0.7346938775510204
+    },
+    "elapsed_seconds": 8.224775624985341
+  },
+  "SL221": {
+    "status": "ok",
+    "model": {
+      "id": "SL221",
+      "name": "DCNv2",
+      "kind": "author_tabular",
+      "cls": "dcn2",
+      "params": {
+        "epochs": 40
+      },
+      "view": "strict",
+      "adaptation": "著者／TALENTの実装による小型構成。40epoch固定。予測は1例ずつ。具体的な幅・層数は保存コード参照。"
+    },
+    "cv": {
+      "accuracy": 0.46938775510204084
+    },
+    "elapsed_seconds": 3.805320707964711
+  },
+  "SL222": {
+    "status": "ok",
+    "model": {
+      "id": "SL222",
+      "name": "NODE",
+      "kind": "mambular",
+      "cls": "mambular.models.NODEClassifier",
+      "params": {
+        "max_epochs": 40,
+        "config_caps": {
+          "d_model": 16,
+          "d_state": 16,
+          "n_layers": 2,
+          "num_layers": 2,
+          "layer_dim": 32,
+          "depth": 4
+        }
+      },
+      "view": "strict",
+      "adaptation": "公式実装を小型化。モデル幅・層数の上限はconfig_caps参照。依存関係を隔離、40epoch上限、outer学習集合内の検証のみ。"
+    },
+    "cv": {
+      "accuracy": 0.22448979591836735
+    },
+    "elapsed_seconds": 45.65211658301996
+  },
+  "SL223": {
+    "status": "ok",
+    "model": {
+      "id": "SL223",
+      "name": "GrowNet",
+      "kind": "author_multistage",
+      "cls": "grownet",
+      "params": {
+        "stages": 4,
+        "epochs_per_stage": 10,
+        "correct_epochs": 2,
+        "hidden_dim": 32,
+        "boost_rate": 0.1
+      },
+      "view": "strict",
+      "adaptation": "著者のMLP_2HLを使うone-vs-restの二値GrowNet適用。4stage×10更新＋各後段2回のjoint BCE補正、幅32。logistic Newton残差のmarginを±15へ数値制限。元の多クラス実装の精度を再現した意味ではない。"
+    },
+    "cv": {
+      "accuracy": 0.6122448979591837
+    },
+    "elapsed_seconds": 17.625557208957616
+  },
+  "SL224": {
+    "status": "ok",
+    "model": {
+      "id": "SL224",
+      "name": "TabNet",
+      "kind": "tabnet",
+      "cls": "",
+      "params": {
+        "max_epochs": 40,
+        "batch_size": 32,
+        "virtual_batch_size": 16
+      },
+      "view": "strict",
+      "adaptation": ""
+    },
+    "cv": {
+      "accuracy": 0.5918367346938775
+    },
+    "elapsed_seconds": 10.075589500018395
+  },
+  "SL225": {
+    "status": "ok",
+    "model": {
+      "id": "SL225",
+      "name": "TabR",
+      "kind": "pytabkit",
+      "cls": "pytabkit.TabR_S_D_Classifier",
+      "params": {
+        "n_epochs": 40,
+        "device": "cpu",
+        "n_threads": 1,
+        "verbosity": 0
+      },
+      "view": "strict",
+      "adaptation": "公式実装の40epoch。各outer学習内だけから検証集合を確保。"
+    },
+    "cv": {
+      "accuracy": 0.42857142857142855
+    },
+    "elapsed_seconds": 32.905885082960594
+  },
+  "SL226": {
+    "status": "ok",
+    "model": {
+      "id": "SL226",
+      "name": "ModernNCA",
+      "kind": "mambular",
+      "cls": "mambular.models.ModernNCAClassifier",
+      "params": {
+        "max_epochs": 40,
+        "config_caps": {
+          "d_model": 16,
+          "d_state": 16,
+          "n_layers": 2,
+          "num_layers": 2,
+          "layer_dim": 32,
+          "depth": 4
+        }
+      },
+      "view": "strict",
+      "adaptation": "公式実装を小型化。モデル幅・層数の上限はconfig_caps参照。依存関係を隔離、40epoch上限、outer学習集合内の検証のみ。"
+    },
+    "cv": {
+      "accuracy": 0.6530612244897959
+    },
+    "elapsed_seconds": 33.73959145799745
+  },
+  "SL227": {
+    "status": "ok",
+    "model": {
+      "id": "SL227",
+      "name": "AutoInt",
+      "kind": "mambular",
+      "cls": "mambular.models.AutoIntClassifier",
+      "params": {
+        "max_epochs": 40,
+        "config_caps": {
+          "d_model": 16,
+          "d_state": 16,
+          "n_layers": 2,
+          "num_layers": 2,
+          "layer_dim": 32,
+          "depth": 4
+        }
+      },
+      "view": "strict",
+      "adaptation": "公式実装を小型化。モデル幅・層数の上限はconfig_caps参照。依存関係を隔離、40epoch上限、outer学習集合内の検証のみ。"
+    },
+    "cv": {
+      "accuracy": 0.3469387755102041
+    },
+    "elapsed_seconds": 35.779863083036616
+  },
+  "SL228": {
+    "status": "ok",
+    "model": {
+      "id": "SL228",
+      "name": "SAINT",
+      "kind": "mambular",
+      "cls": "mambular.models.SAINTClassifier",
+      "params": {
+        "max_epochs": 40,
+        "config_caps": {
+          "d_model": 16,
+          "d_state": 16,
+          "n_layers": 2,
+          "num_layers": 2,
+          "layer_dim": 32,
+          "depth": 4
+        }
+      },
+      "view": "strict",
+      "adaptation": "公式実装を小型化。モデル幅・層数の上限はconfig_caps参照。依存関係を隔離、40epoch上限、outer学習集合内の検証のみ。"
+    },
+    "cv": {
+      "accuracy": 0.6938775510204082
+    },
+    "elapsed_seconds": 15.670390542014502
+  },
+  "SL229": {
+    "status": "ok",
+    "model": {
+      "id": "SL229",
+      "name": "TabTransformer",
+      "kind": "mambular",
+      "cls": "mambular.models.TabTransformerClassifier",
+      "params": {
+        "max_epochs": 40,
+        "config_caps": {
+          "d_model": 16,
+          "d_state": 16,
+          "n_layers": 2,
+          "num_layers": 2,
+          "layer_dim": 32,
+          "depth": 4
+        }
+      },
+      "view": "strict",
+      "adaptation": "公式実装を小型化。モデル幅・層数の上限はconfig_caps参照。依存関係を隔離、40epoch上限、outer学習集合内の検証のみ。 数値特徴は学習側の4分位でカテゴリ化する適用構成。"
+    },
+    "cv": {
+      "accuracy": 0.32653061224489793
+    },
+    "elapsed_seconds": 41.2401971250074
+  },
+  "SL230": {
+    "status": "ok",
+    "model": {
+      "id": "SL230",
+      "name": "FT-Transformer",
+      "kind": "pytabkit",
+      "cls": "pytabkit.FTT_D_Classifier",
+      "params": {
+        "max_epochs": 40,
+        "device": "cpu",
+        "n_threads": 1,
+        "verbosity": 0
+      },
+      "view": "strict",
+      "adaptation": "公式実装の40epoch。各outer学習内だけから検証集合を確保。"
+    },
+    "cv": {
+      "accuracy": 0.6530612244897959
+    },
+    "elapsed_seconds": 19.39433908398496
+  },
+  "SL231": {
+    "status": "ok",
+    "model": {
+      "id": "SL231",
+      "name": "MLP＋TANGOS",
+      "kind": "mambular",
+      "cls": "mambular.models.TangosClassifier",
+      "params": {
+        "max_epochs": 40,
+        "config_caps": {
+          "d_model": 16,
+          "d_state": 16,
+          "n_layers": 2,
+          "num_layers": 2,
+          "layer_dim": 32,
+          "depth": 4
+        }
+      },
+      "view": "strict",
+      "adaptation": "公式実装を小型化。モデル幅・層数の上限はconfig_caps参照。依存関係を隔離、40epoch上限、outer学習集合内の検証のみ。"
+    },
+    "cv": {
+      "accuracy": 0.16326530612244897
+    },
+    "elapsed_seconds": 6.8258200410055
+  },
+  "SL232": {
+    "status": "ok",
+    "model": {
+      "id": "SL232",
+      "name": "SwitchTab",
+      "kind": "author_tabular",
+      "cls": "switchtab",
+      "params": {
+        "epochs": 40
+      },
+      "view": "strict",
+      "adaptation": "著者／TALENTの実装による小型構成。40epoch固定。予測は1例ずつ。具体的な幅・層数は保存コード参照。"
+    },
+    "cv": {
+      "accuracy": 0.5918367346938775
+    },
+    "elapsed_seconds": 8.399988290970214
+  },
+  "SL233": {
+    "status": "ok",
+    "model": {
+      "id": "SL233",
+      "name": "PTaRL",
+      "kind": "author_multistage",
+      "cls": "ptarl",
+      "params": {
+        "epochs_per_stage": 40,
+        "n_clusters": 5,
+        "d_layers": [
+          32,
+          32
+        ]
+      },
+      "view": "strict",
+      "adaptation": "TALENTのPTaRL・run_one_epoch・generate_topicを使用。学習側のみでMLP40epoch→5topicのKMeans→OT/多様性/正則化込み40epoch。各幅32、外側テストによるepoch選択なし。"
+    },
+    "cv": {
+      "accuracy": 0.20408163265306123
+    },
+    "elapsed_seconds": 15.418236500001512
+  },
+  "SL236": {
+    "status": "ok",
+    "model": {
+      "id": "SL236",
+      "name": "BiSHop",
+      "kind": "author_tabular",
+      "cls": "bishop",
+      "params": {
+        "epochs": 40
+      },
+      "view": "strict",
+      "adaptation": "著者／TALENTの実装による小型構成。40epoch固定。予測は1例ずつ。具体的な幅・層数は保存コード参照。"
+    },
+    "cv": {
+      "accuracy": 0.4897959183673469
+    },
+    "elapsed_seconds": 64.9608075839933
+  },
+  "SL237": {
+    "status": "ok",
+    "model": {
+      "id": "SL237",
+      "name": "ProtoGate",
+      "kind": "protogate",
+      "cls": "",
+      "params": {
+        "epochs": 40,
+        "hidden_layers": [
+          32
+        ],
+        "k": 3,
+        "lr": 0.1,
+        "sorting_tau": 16
+      },
+      "view": "strict",
+      "adaptation": "TALENTのGatingNet・KNNNet・ProtoGate損失を使用。幅32、40epoch、train-only近傍。標準化も学習側だけ。"
+    },
+    "cv": {
+      "accuracy": 0.673469387755102
+    },
+    "elapsed_seconds": 5.376584667013958
+  },
+  "SL238": {
+    "status": "ok",
+    "model": {
+      "id": "SL238",
+      "name": "RealMLP",
+      "kind": "pytabkit",
+      "cls": "pytabkit.RealMLP_TD_Classifier",
+      "params": {
+        "n_epochs": 40,
+        "device": "cpu",
+        "n_threads": 1,
+        "verbosity": 0
+      },
+      "view": "strict",
+      "adaptation": "公式実装の40epoch。各outer学習内だけから検証集合を確保。"
+    },
+    "cv": {
+      "accuracy": 0.6938775510204082
+    },
+    "elapsed_seconds": 10.579801750020124
+  },
+  "SL239": {
+    "status": "ok",
+    "model": {
+      "id": "SL239",
+      "name": "MLP-PLR",
+      "kind": "pytabkit",
+      "cls": "pytabkit.MLP_PLR_D_Classifier",
+      "params": {
+        "max_epochs": 40,
+        "device": "cpu",
+        "n_threads": 1,
+        "verbosity": 0
+      },
+      "view": "strict",
+      "adaptation": "公式実装の40epoch。各outer学習内だけから検証集合を確保。"
+    },
+    "cv": {
+      "accuracy": 0.22448979591836735
+    },
+    "elapsed_seconds": 12.302163667045534
+  },
+  "SL240": {
+    "status": "ok",
+    "model": {
+      "id": "SL240",
+      "name": "ExcelFormer",
+      "kind": "author_tabular",
+      "cls": "excelformer",
+      "params": {
+        "epochs": 40
+      },
+      "view": "strict",
+      "adaptation": "著者／TALENTの実装による小型構成。40epoch固定。予測は1例ずつ。具体的な幅・層数は保存コード参照。"
+    },
+    "cv": {
+      "accuracy": 0.6530612244897959
+    },
+    "elapsed_seconds": 7.64471245900495
+  },
+  "SL241": {
+    "status": "ok",
+    "model": {
+      "id": "SL241",
+      "name": "GRANDE",
+      "kind": "author_tabular",
+      "cls": "grande",
+      "params": {
+        "epochs": 40
+      },
+      "view": "strict",
+      "adaptation": "著者／TALENTの実装による小型構成。40epoch固定。予測は1例ずつ。具体的な幅・層数は保存コード参照。"
+    },
+    "cv": {
+      "accuracy": 0.3673469387755102
+    },
+    "elapsed_seconds": 7.63059020799119
+  },
+  "SL242": {
+    "status": "ok",
+    "model": {
+      "id": "SL242",
+      "name": "AMFormer",
+      "kind": "author_tabular",
+      "cls": "amformer",
+      "params": {
+        "epochs": 40
+      },
+      "view": "strict",
+      "adaptation": "著者／TALENTの実装による小型構成。40epoch固定。予測は1例ずつ。具体的な幅・層数は保存コード参照。"
+    },
+    "cv": {
+      "accuracy": 0.42857142857142855
+    },
+    "elapsed_seconds": 18.600933332985733
+  },
+  "SL243": {
+    "status": "ok",
+    "model": {
+      "id": "SL243",
+      "name": "Trompt",
+      "kind": "mambular",
+      "cls": "mambular.models.TromptClassifier",
+      "params": {
+        "max_epochs": 40,
+        "config_caps": {
+          "d_model": 16,
+          "d_state": 16,
+          "n_layers": 2,
+          "num_layers": 2,
+          "layer_dim": 32,
+          "depth": 4
+        }
+      },
+      "view": "strict",
+      "adaptation": "公式実装を小型化。モデル幅・層数の上限はconfig_caps参照。依存関係を隔離、40epoch上限、outer学習集合内の検証のみ。"
+    },
+    "cv": {
+      "accuracy": 0.1836734693877551
+    },
+    "elapsed_seconds": 6.878360332979355
+  },
+  "SL244": {
+    "status": "ok",
+    "model": {
+      "id": "SL244",
+      "name": "TabM",
+      "kind": "pytabkit",
+      "cls": "pytabkit.TabM_D_Classifier",
+      "params": {
+        "n_epochs": 40,
+        "device": "cpu",
+        "n_threads": 1,
+        "verbosity": 0
+      },
+      "view": "strict",
+      "adaptation": "公式実装の40epoch。各outer学習内だけから検証集合を確保。"
+    },
+    "cv": {
+      "accuracy": 0.5510204081632653
+    },
+    "elapsed_seconds": 20.392967874999158
+  },
+  "SL245": {
+    "status": "ok",
+    "model": {
+      "id": "SL245",
+      "name": "Mambular",
+      "kind": "mambular",
+      "cls": "mambular.models.MambularClassifier",
+      "params": {
+        "max_epochs": 40,
+        "config_caps": {
+          "d_model": 16,
+          "d_state": 16,
+          "n_layers": 2,
+          "num_layers": 2,
+          "layer_dim": 32,
+          "depth": 4
+        }
+      },
+      "view": "strict",
+      "adaptation": "公式実装を小型化。モデル幅・層数の上限はconfig_caps参照。依存関係を隔離、40epoch上限、outer学習集合内の検証のみ。"
+    },
+    "cv": {
+      "accuracy": 0.22448979591836735
+    },
+    "elapsed_seconds": 9.30342945898883
+  },
+  "SL246": {
+    "status": "ok",
+    "model": {
+      "id": "SL246",
+      "name": "MambaTab",
+      "kind": "mambular",
+      "cls": "mambular.models.MambaTabClassifier",
+      "params": {
+        "max_epochs": 40,
+        "config_caps": {
+          "d_model": 16,
+          "d_state": 16,
+          "n_layers": 2,
+          "num_layers": 2,
+          "layer_dim": 32,
+          "depth": 4
+        }
+      },
+      "view": "strict",
+      "adaptation": "公式実装を小型化。モデル幅・層数の上限はconfig_caps参照。依存関係を隔離、40epoch上限、outer学習集合内の検証のみ。"
+    },
+    "cv": {
+      "accuracy": 0.3469387755102041
+    },
+    "elapsed_seconds": 8.574690375011414
+  },
+  "SL247": {
+    "status": "ok",
+    "model": {
+      "id": "SL247",
+      "name": "MambAttention",
+      "kind": "mambular",
+      "cls": "mambular.models.MambAttentionClassifier",
+      "params": {
+        "max_epochs": 40,
+        "config_caps": {
+          "d_model": 16,
+          "d_state": 16,
+          "n_layers": 2,
+          "num_layers": 2,
+          "layer_dim": 32,
+          "depth": 4
+        }
+      },
+      "view": "strict",
+      "adaptation": "公式実装を小型化。モデル幅・層数の上限はconfig_caps参照。依存関係を隔離、40epoch上限、outer学習集合内の検証のみ。"
+    },
+    "cv": {
+      "accuracy": 0.30612244897959184
+    },
+    "elapsed_seconds": 25.4070916249766
+  },
+  "SL248": {
+    "status": "ok",
+    "model": {
+      "id": "SL248",
+      "name": "ENODE",
+      "kind": "mambular",
+      "cls": "mambular.models.ENODEClassifier",
+      "params": {
+        "max_epochs": 40,
+        "config_caps": {
+          "d_model": 16,
+          "d_state": 16,
+          "n_layers": 2,
+          "num_layers": 2,
+          "layer_dim": 32,
+          "depth": 4
+        }
+      },
+      "view": "strict",
+      "adaptation": "公式実装を小型化。モデル幅・層数の上限はconfig_caps参照。依存関係を隔離、40epoch上限、outer学習集合内の検証のみ。"
+    },
+    "cv": {
+      "accuracy": 0.20408163265306123
+    },
+    "elapsed_seconds": 10.984988583019003
+  },
+  "SL249": {
+    "status": "ok",
+    "model": {
+      "id": "SL249",
+      "name": "NDTF",
+      "kind": "mambular",
+      "cls": "mambular.models.NDTFClassifier",
+      "params": {
+        "max_epochs": 40,
+        "config_caps": {
+          "d_model": 16,
+          "d_state": 16,
+          "n_layers": 2,
+          "num_layers": 2,
+          "layer_dim": 32,
+          "depth": 4,
+          "min_depth": 2,
+          "max_depth": 4,
+          "n_ensembles": 4
+        },
+        "numerical_preprocessing": "standardization"
+      },
+      "view": "strict",
+      "adaptation": "公式実装を小型化。モデル幅・層数の上限はconfig_caps参照。依存関係を隔離、40epoch上限、outer学習集合内の検証のみ。 公式実装の多クラス出力で不正だった行列積を、木の軸での加重和へ修正。 計算量制限のためPLE展開を使わず、16数値特徴を標準化して入力する。"
+    },
+    "cv": {
+      "accuracy": 0.2857142857142857
+    },
+    "elapsed_seconds": 6.416951875027735
+  },
+  "SL250": {
+    "status": "ok",
+    "model": {
+      "id": "SL250",
+      "name": "TabulaRNN",
+      "kind": "mambular",
+      "cls": "mambular.models.TabulaRNNClassifier",
+      "params": {
+        "max_epochs": 40,
+        "config_caps": {
+          "d_model": 16,
+          "d_state": 16,
+          "n_layers": 2,
+          "num_layers": 2,
+          "layer_dim": 32,
+          "depth": 4
+        }
+      },
+      "view": "strict",
+      "adaptation": "公式実装を小型化。モデル幅・層数の上限はconfig_caps参照。依存関係を隔離、40epoch上限、outer学習集合内の検証のみ。"
+    },
+    "cv": {
+      "accuracy": 0.4489795918367347
+    },
+    "elapsed_seconds": 22.563526917016134
+  },
+  "SL251": {
+    "status": "ok",
+    "model": {
+      "id": "SL251",
+      "name": "TabICL／TabICLv2",
+      "kind": "tabicl",
+      "cls": "",
+      "params": {
+        "device": "cpu",
+        "n_estimators": 4,
+        "model_path": ".benchmark-model-cache/tabicl-classifier-v2-20260212.ckpt",
+        "allow_auto_download": false
+      },
+      "view": "strict",
+      "adaptation": ""
+    },
+    "cv": {
+      "accuracy": 0.6530612244897959
+    },
+    "elapsed_seconds": 14.371709375001956
+  },
+  "SL252": {
+    "status": "ok",
+    "model": {
+      "id": "SL252",
+      "name": "TabDPT",
+      "kind": "foundation_icl",
+      "cls": "tabdpt",
+      "params": {
+        "checkpoint": ".benchmark-model-cache/tabdpt1_3.safetensors",
+        "n_ensembles": 4
+      },
+      "view": "strict",
+      "adaptation": "公式TabDPT v1.3学習済みモデル、CPU・compileなし、4ensemble。学習側のみcontext・標準化。テストは1例ずつ予測。"
+    },
+    "cv": {
+      "accuracy": 0.7346938775510204
+    },
+    "elapsed_seconds": 21.974009458965156
+  },
+  "SL253": {
+    "status": "ok",
+    "model": {
+      "id": "SL253",
+      "name": "TabSTAR",
+      "kind": "tabstar_author",
+      "cls": "",
+      "params": {
+        "max_epochs": 12,
+        "patience": 3,
+        "lora_r": 8,
+        "lora_batch": 16,
+        "global_batch": 16,
+        "inner_validation_fraction": 0.2
+      },
+      "view": "strict",
+      "adaptation": "公式TabSTAR学習済み重み＋e5-small-v2、CPU LoRA rank8、最大12epoch・内側検証patience3。outer学習側の層化20%を検証に使用し、公式paper-version設定でcheckpoint平均なし。16数値特徴を公式verbalizerへ入力、外部へのデータ送信なし。"
+    },
+    "cv": {
+      "accuracy": 0.4489795918367347
+    },
+    "elapsed_seconds": 339.67559758300195
+  },
+  "SL254": {
+    "status": "ok",
+    "model": {
+      "id": "SL254",
+      "name": "Perceptron",
+      "kind": "sklearn",
+      "cls": "sklearn.linear_model.Perceptron",
+      "params": {
+        "max_iter": 1000
+      },
+      "view": "strict",
+      "adaptation": ""
+    },
+    "cv": {
+      "accuracy": 0.5306122448979592
+    },
+    "elapsed_seconds": 0.1335240419721231
+  },
+  "SL255": {
+    "status": "ok",
+    "model": {
+      "id": "SL255",
+      "name": "Passive-Aggressive classifier",
+      "kind": "sklearn",
+      "cls": "sklearn.linear_model.PassiveAggressiveClassifier",
+      "params": {
+        "max_iter": 1000
+      },
+      "view": "strict",
+      "adaptation": ""
+    },
+    "cv": {
+      "accuracy": 0.5306122448979592
+    },
+    "elapsed_seconds": 0.1300060420180671
+  },
+  "SL256": {
+    "status": "ok",
+    "model": {
+      "id": "SL256",
+      "name": "Radius Neighbors classifier",
+      "kind": "sklearn",
+      "cls": "sklearn.neighbors.RadiusNeighborsClassifier",
+      "params": {
+        "radius": 4,
+        "outlier_label": "most_frequent"
+      },
+      "view": "strict",
+      "adaptation": ""
+    },
+    "cv": {
+      "accuracy": 0.3469387755102041
+    },
+    "elapsed_seconds": 0.30192808399442583
+  },
+  "SL257": {
+    "status": "ok",
+    "model": {
+      "id": "SL257",
+      "name": "NCA＋kNN",
+      "kind": "nca",
+      "cls": "",
+      "params": {},
+      "view": "strict",
+      "adaptation": ""
+    },
+    "cv": {
+      "accuracy": 0.5306122448979592
+    },
+    "elapsed_seconds": 0.38771550002275035
+  },
+  "SL258": {
+    "status": "ok",
+    "model": {
+      "id": "SL258",
+      "name": "Kernel Density Bayes classifier",
+      "kind": "kde",
+      "cls": "",
+      "params": {},
+      "view": "strict",
+      "adaptation": ""
+    },
+    "cv": {
+      "accuracy": 0.5306122448979592
+    },
+    "elapsed_seconds": 0.5364808749873191
+  },
+  "SL259": {
+    "status": "ok",
+    "model": {
+      "id": "SL259",
+      "name": "Relevance Vector Machine",
+      "kind": "sklearn",
+      "cls": "sklearn_rvm.EMRVC",
+      "params": {
+        "kernel": "rbf",
+        "gamma": "scale",
+        "max_iter": 200
+      },
+      "view": "strict",
+      "adaptation": ""
+    },
+    "cv": {
+      "accuracy": 0.673469387755102
+    },
+    "elapsed_seconds": 13.738269541994669
+  },
+  "SL260": {
+    "status": "ok",
+    "model": {
+      "id": "SL260",
+      "name": "RBF Network",
+      "kind": "rbfnet",
+      "cls": "",
+      "params": {},
+      "view": "strict",
+      "adaptation": ""
+    },
+    "cv": {
+      "accuracy": 0.4489795918367347
+    },
+    "elapsed_seconds": 0.8845992920105346
+  },
+  "SL261": {
+    "status": "ok",
+    "model": {
+      "id": "SL261",
+      "name": "Extreme Learning Machine",
+      "kind": "elm",
+      "cls": "",
+      "params": {},
+      "view": "strict",
+      "adaptation": ""
+    },
+    "cv": {
+      "accuracy": 0.6938775510204082
+    },
+    "elapsed_seconds": 0.5214066660264507
+  },
+  "SL262": {
+    "status": "ok",
+    "model": {
+      "id": "SL262",
+      "name": "KAN＋分類出力",
+      "kind": "author_tabular",
+      "cls": "kan",
+      "params": {
+        "epochs": 40
+      },
+      "view": "strict",
+      "adaptation": "著者／TALENTの実装による小型構成。40epoch固定。予測は1例ずつ。具体的な幅・層数は保存コード参照。"
+    },
+    "cv": {
+      "accuracy": 0.4489795918367347
+    },
+    "elapsed_seconds": 8.877117833006196
+  },
+  "SL263": {
+    "status": "ok",
+    "model": {
+      "id": "SL263",
+      "name": "Explainable Boosting Machine",
+      "kind": "sklearn",
+      "cls": "interpret.glassbox.ExplainableBoostingClassifier",
+      "params": {
+        "max_rounds": 100,
+        "outer_bags": 4,
+        "interactions": 0
+      },
+      "view": "strict",
+      "adaptation": ""
+    },
+    "cv": {
+      "accuracy": 0.7346938775510204
+    },
+    "elapsed_seconds": 3.366255500004627
+  },
+  "SL264": {
+    "status": "ok",
+    "model": {
+      "id": "SL264",
+      "name": "Bagging classifier",
+      "kind": "sklearn",
+      "cls": "sklearn.ensemble.BaggingClassifier",
+      "params": {
+        "n_estimators": 32
+      },
+      "view": "strict",
+      "adaptation": ""
+    },
+    "cv": {
+      "accuracy": 0.7346938775510204
+    },
+    "elapsed_seconds": 1.3166022920049727
+  },
+  "SL265": {
+    "status": "ok",
+    "model": {
+      "id": "SL265",
+      "name": "Soft Voting ensemble",
+      "kind": "voting",
+      "cls": "",
+      "params": {},
+      "view": "strict",
+      "adaptation": ""
+    },
+    "cv": {
+      "accuracy": 0.6122448979591837
+    },
+    "elapsed_seconds": 1.1840879999799654
+  },
+  "SL266": {
+    "status": "ok",
+    "model": {
+      "id": "SL266",
+      "name": "Stacking classifier",
+      "kind": "stacking",
+      "cls": "",
+      "params": {},
+      "view": "strict",
+      "adaptation": ""
+    },
+    "cv": {
+      "accuracy": 0.673469387755102
+    },
+    "elapsed_seconds": 2.6442086250171997
+  },
+  "SL267": {
+    "status": "ok",
+    "model": {
+      "id": "SL267",
+      "name": "Balanced Bagging",
+      "kind": "sklearn",
+      "cls": "imblearn.ensemble.BalancedBaggingClassifier",
+      "params": {
+        "n_estimators": 32
+      },
+      "view": "strict",
+      "adaptation": ""
+    },
+    "cv": {
+      "accuracy": 0.7755102040816326
+    },
+    "elapsed_seconds": 1.865744167007506
+  },
+  "SL268": {
+    "status": "ok",
+    "model": {
+      "id": "SL268",
+      "name": "Balanced Random Forest",
+      "kind": "sklearn",
+      "cls": "imblearn.ensemble.BalancedRandomForestClassifier",
+      "params": {
+        "n_estimators": 64
+      },
+      "view": "strict",
+      "adaptation": ""
+    },
+    "cv": {
+      "accuracy": 0.7346938775510204
+    },
+    "elapsed_seconds": 1.2796830000006594
+  },
+  "SL269": {
+    "status": "ok",
+    "model": {
+      "id": "SL269",
+      "name": "RUSBoost",
+      "kind": "sklearn",
+      "cls": "imblearn.ensemble.RUSBoostClassifier",
+      "params": {
+        "n_estimators": 32
+      },
+      "view": "strict",
+      "adaptation": ""
+    },
+    "cv": {
+      "accuracy": 0.5918367346938775
+    },
+    "elapsed_seconds": 1.4720908330054954
+  },
+  "SL270": {
+    "status": "ok",
+    "model": {
+      "id": "SL270",
+      "name": "EasyEnsemble",
+      "kind": "sklearn",
+      "cls": "imblearn.ensemble.EasyEnsembleClassifier",
+      "params": {
+        "n_estimators": 10
+      },
+      "view": "strict",
+      "adaptation": ""
+    },
+    "cv": {
+      "accuracy": 0.7142857142857143
+    },
+    "elapsed_seconds": 7.207903750007972
+  },
+  "SL271": {
+    "status": "ok",
+    "model": {
+      "id": "SL271",
+      "name": "Label Propagation",
+      "kind": "sklearn",
+      "cls": "sklearn.semi_supervised.LabelPropagation",
+      "params": {
+        "kernel": "rbf",
+        "gamma": 0.1,
+        "max_iter": 1000
+      },
+      "view": "strict",
+      "adaptation": ""
+    },
+    "cv": {
+      "accuracy": 0.5102040816326531
+    },
+    "elapsed_seconds": 0.27568691701162606
+  },
+  "SL272": {
+    "status": "ok",
+    "model": {
+      "id": "SL272",
+      "name": "Label Spreading",
+      "kind": "sklearn",
+      "cls": "sklearn.semi_supervised.LabelSpreading",
+      "params": {
+        "kernel": "rbf",
+        "gamma": 0.1,
+        "max_iter": 1000
+      },
+      "view": "strict",
+      "adaptation": ""
+    },
+    "cv": {
+      "accuracy": 0.4897959183673469
+    },
+    "elapsed_seconds": 0.295283124956768
+  },
+  "SL273": {
+    "status": "ok",
+    "model": {
+      "id": "SL273",
+      "name": "Self-training＋基底分類器",
+      "kind": "selftraining",
+      "cls": "",
+      "params": {},
+      "view": "strict",
+      "adaptation": ""
+    },
+    "cv": {
+      "accuracy": 0.6326530612244898
+    },
+    "elapsed_seconds": 0.5428932089707814
+  }
+}

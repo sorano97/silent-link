@@ -1,0 +1,45 @@
+{
+  "protocol_version": "hiragana-v1.0",
+  "targets": [
+    "あ",
+    "い",
+    "う",
+    "え",
+    "お"
+  ],
+  "classes": [
+    "あ",
+    "い",
+    "う",
+    "え",
+    "お",
+    "REST"
+  ],
+  "blocks": 4,
+  "trials_per_class_per_block": 5,
+  "ready_duration": 1.0,
+  "speak_duration": 2.0,
+  "rest_duration": 2.0,
+  "sampling_rate": 1000,
+  "demo_sampling_rate": 200,
+  "calibration_shots": [
+    0,
+    2,
+    5
+  ],
+  "learning_curve_trials": [
+    5,
+    10,
+    15,
+    20
+  ],
+  "random_seed": 42,
+  "rest_selection": "one REST phase per round of five vowel trials; earliest trial in round",
+  "success_criteria": {
+    "stage1": "Report BA versus 1/6 descriptively; statistical success remains inconclusive without independent replication and uncertainty assessment",
+    "stage2": "all vowel recalls >=1/6",
+    "stage3": "held-out block results reported separately",
+    "stage4": "A versus B/C descriptive difference; not causal isolation",
+    "stage5": "fixed 0/2/5-shot comparison on identical final test blocks"
+  }
+}

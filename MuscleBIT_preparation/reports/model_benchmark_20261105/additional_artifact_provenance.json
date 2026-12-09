@@ -1,0 +1,30 @@
+{
+  "TiCT": {
+    "source": "https://sites.google.com/view/tsicl",
+    "source_drive_id": "1nZdWiVwhIlem-ZmgvV-dLINRLu690Ypo",
+    "weight_drive_id": "14t-K1R_WtGcQKwAB8A8GvLX6s0pWU0So",
+    "bytes": 565232458
+  },
+  "TabSTAR": {
+    "repo": "alana89/TabSTAR",
+    "revision": "73560fb23d34307f4b6fa849f38f8299a8980a4a"
+  },
+  "e5-small": {
+    "repo": "intfloat/e5-small-v2",
+    "revision": "ffb93f3bd4047442299a41ebb6fa998a38507c52"
+  },
+  "Xception": {
+    "url": "https://storage.googleapis.com/tensorflow/keras-applications/xception/xception_weights_tf_dim_ordering_tf_kernels.h5",
+    "official_keras_md5": "0a58e3b7378bc2990ea3b43d5981f1f6",
+    "downloaded_md5": "0a58e3b7378bc2990ea3b43d5981f1f6"
+  },
+  "suprahyoid2018": {
+    "source": "https://www.jstage.jst.go.jp/article/ieejeiss/138/7/138_828/_pdf/-char/ja",
+    "architecture": "Table 1; pp. 830–831"
+  },
+  "KDE-SSI": {
+    "source": "https://arxiv.org/html/2308.06533v1",
+    "architecture_image": "https://arxiv.org/html/2308.06533v1/KDE.png",
+    "implementation": "own small adaptation from Fig. 4 and Eq. 4"
+  }
+}

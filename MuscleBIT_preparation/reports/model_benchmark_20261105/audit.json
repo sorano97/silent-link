@@ -1,0 +1,12 @@
+{
+  "source_unchanged": true,
+  "audited_successful_tasks": 450,
+  "registry_matched_successful_tasks": 450,
+  "errors": [],
+  "cue_order_only_control": {
+    "correct": 49,
+    "n": 49,
+    "uses_emg": false,
+    "formula": "(trial_index - 1) % 5"
+  }
+}

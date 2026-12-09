@@ -1,0 +1,4979 @@
+{
+  "title": "Silent Link 関連モデル・構成カタログ",
+  "date": "2026-11-05",
+  "count": 286,
+  "additional_count": 206,
+  "counting_unit": "名称付きモデル・変種・論文システム・分類器との構成。独立した原理や実証済み筋電モデルの種類数ではない。",
+  "family_counts": {
+    "特徴量・古典分類・半教師あり学習": 46,
+    "時系列の距離・辞書・区間・特徴分類": 53,
+    "ニューラル時系列・時間周波数画像": 40,
+    "筋電専用システム・系列認識・音声生成": 45,
+    "自己教師あり・時系列基盤・少数例学習": 22,
+    "共分散・Riemannian幾何": 8,
+    "複合センサ・耳周囲信号": 7,
+    "状態空間・連続時間・reservoir": 13,
+    "グラフ・spiking": 5,
+    "表形式ニューラル・表形式基盤": 37,
+    "音声認識アーキテクチャの転用": 10
+  },
+  "evidence_tier_counts": {
+    "Silent Link実測": 1,
+    "汎用・転用": 220,
+    "筋電研究": 58,
+    "複合センサ等": 7
+  },
+  "unique_catalog_source_urls": 154,
+  "models": [
+    {
+      "id": "SL001",
+      "previous_id": "01",
+      "added_this_expansion": false,
+      "name": "縮小推定LDA（現行）",
+      "family": "特徴量・古典分類・半教師あり学習",
+      "category": "前回一覧から継承",
+      "evidence": "実測",
+      "evidence_tier": "Silent Link実測",
+      "input": "集約特徴",
+      "task": "分類",
+      "note": "比較の基準。共分散の推定を安定させる",
+      "source_urls": [
+        "https://scikit-learn.org/stable/modules/lda_qda.html"
+      ],
+      "verification": "前回調査の出典を継承（全文精読を一律には意味しない）",
+      "previous_stage": "A"
+    },
+    {
+      "id": "SL002",
+      "previous_id": "02",
+      "added_this_expansion": false,
+      "name": "OAS共分散推定を使うLDA",
+      "family": "特徴量・古典分類・半教師あり学習",
+      "category": "前回一覧から継承",
+      "evidence": "一般",
+      "evidence_tier": "汎用・転用",
+      "input": "集約特徴",
+      "task": "分類",
+      "note": "01と同系統。共分散推定法の感度確認",
+      "source_urls": [
+        "https://scikit-learn.org/stable/modules/lda_qda.html"
+      ],
+      "verification": "前回調査の出典を継承（全文精読を一律には意味しない）",
+      "previous_stage": "A"
+    },
+    {
+      "id": "SL003",
+      "previous_id": "03",
+      "added_this_expansion": false,
+      "name": "通常LDA（縮小なし）",
+      "family": "特徴量・古典分類・半教師あり学習",
+      "category": "前回一覧から継承",
+      "evidence": "一般",
+      "evidence_tier": "汎用・転用",
+      "input": "集約特徴",
+      "task": "分類",
+      "note": "縮小の効果を確認する対照。相関の強い特徴に注意",
+      "source_urls": [
+        "https://scikit-learn.org/stable/modules/lda_qda.html"
+      ],
+      "verification": "前回調査の出典を継承（全文精読を一律には意味しない）",
+      "previous_stage": "A"
+    },
+    {
+      "id": "SL004",
+      "previous_id": "04",
+      "added_this_expansion": false,
+      "name": "正則化QDA",
+      "family": "特徴量・古典分類・半教師あり学習",
+      "category": "前回一覧から継承",
+      "evidence": "一般",
+      "evidence_tier": "汎用・転用",
+      "input": "集約特徴",
+      "task": "分類",
+      "note": "クラスごとに共分散を変える。各母音約10例では不安定になりやすい",
+      "source_urls": [
+        "https://scikit-learn.org/stable/modules/lda_qda.html"
+      ],
+      "verification": "前回調査の出典を継承（全文精読を一律には意味しない）",
+      "previous_stage": "A"
+    },
+    {
+      "id": "SL005",
+      "previous_id": "05",
+      "added_this_expansion": false,
+      "name": "L2ロジスティック回帰",
+      "family": "特徴量・古典分類・半教師あり学習",
+      "category": "前回一覧から継承",
+      "evidence": "一般",
+      "evidence_tier": "汎用・転用",
+      "input": "集約特徴",
+      "task": "分類",
+      "note": "優先候補。正則化した線形分類",
+      "source_urls": [
+        "https://scikit-learn.org/stable/modules/linear_model.html"
+      ],
+      "verification": "前回調査の出典を継承（全文精読を一律には意味しない）",
+      "previous_stage": "A"
+    },
+    {
+      "id": "SL006",
+      "previous_id": "06",
+      "added_this_expansion": false,
+      "name": "Ridge Classifier",
+      "family": "特徴量・古典分類・半教師あり学習",
+      "category": "前回一覧から継承",
+      "evidence": "一般",
+      "evidence_tier": "汎用・転用",
+      "input": "集約特徴",
+      "task": "分類",
+      "note": "優先候補。軽量な線形比較モデル",
+      "source_urls": [
+        "https://scikit-learn.org/stable/modules/linear_model.html"
+      ],
+      "verification": "前回調査の出典を継承（全文精読を一律には意味しない）",
+      "previous_stage": "A"
+    },
+    {
+      "id": "SL007",
+      "previous_id": "07",
+      "added_this_expansion": false,
+      "name": "線形SVM",
+      "family": "特徴量・古典分類・半教師あり学習",
+      "category": "前回一覧から継承",
+      "evidence": "一般",
+      "evidence_tier": "汎用・転用",
+      "input": "集約特徴",
+      "task": "分類",
+      "note": "優先候補。線形境界での比較。確率が必要なら別途校正",
+      "source_urls": [
+        "https://scikit-learn.org/stable/modules/svm.html"
+      ],
+      "verification": "前回調査の出典を継承（全文精読を一律には意味しない）",
+      "previous_stage": "A"
+    },
+    {
+      "id": "SL008",
+      "previous_id": "08",
+      "added_this_expansion": false,
+      "name": "RBFカーネルSVM",
+      "family": "特徴量・古典分類・半教師あり学習",
+      "category": "前回一覧から継承",
+      "evidence": "筋電論文はSVM系",
+      "evidence_tier": "筋電研究",
+      "input": "集約特徴",
+      "task": "分類",
+      "note": "優先候補。非線形境界。C・gammaの選択は内側の検証で行う",
+      "source_urls": [
+        "https://scikit-learn.org/stable/modules/svm.html",
+        "https://www.sciencedirect.com/science/article/pii/S0010482522010447"
+      ],
+      "verification": "前回調査の出典を継承（全文精読を一律には意味しない）",
+      "previous_stage": "A"
+    },
+    {
+      "id": "SL009",
+      "previous_id": "09",
+      "added_this_expansion": false,
+      "name": "多項式カーネルSVM",
+      "family": "特徴量・古典分類・半教師あり学習",
+      "category": "前回一覧から継承",
+      "evidence": "一般",
+      "evidence_tier": "汎用・転用",
+      "input": "集約特徴",
+      "task": "分類",
+      "note": "08とのカーネル比較。高次数は探索を広げすぎる",
+      "source_urls": [
+        "https://scikit-learn.org/stable/modules/svm.html"
+      ],
+      "verification": "前回調査の出典を継承（全文精読を一律には意味しない）",
+      "previous_stage": "A"
+    },
+    {
+      "id": "SL010",
+      "previous_id": "10",
+      "added_this_expansion": false,
+      "name": "k近傍法（kNN）",
+      "family": "特徴量・古典分類・半教師あり学習",
+      "category": "前回一覧から継承",
+      "evidence": "一般",
+      "evidence_tier": "汎用・転用",
+      "input": "集約特徴",
+      "task": "分類",
+      "note": "優先候補。標準化後の特徴の近さを利用",
+      "source_urls": [
+        "https://scikit-learn.org/stable/modules/neighbors.html"
+      ],
+      "verification": "前回調査の出典を継承（全文精読を一律には意味しない）",
+      "previous_stage": "A"
+    },
+    {
+      "id": "SL011",
+      "previous_id": "11",
+      "added_this_expansion": false,
+      "name": "距離重み付きkNN",
+      "family": "特徴量・古典分類・半教師あり学習",
+      "category": "前回一覧から継承",
+      "evidence": "一般",
+      "evidence_tier": "汎用・転用",
+      "input": "集約特徴",
+      "task": "分類",
+      "note": "10の変種。近い学習例を強く重視する",
+      "source_urls": [
+        "https://scikit-learn.org/stable/modules/neighbors.html"
+      ],
+      "verification": "前回調査の出典を継承（全文精読を一律には意味しない）",
+      "previous_stage": "A"
+    },
+    {
+      "id": "SL012",
+      "previous_id": "12",
+      "added_this_expansion": false,
+      "name": "Nearest Centroid",
+      "family": "特徴量・古典分類・半教師あり学習",
+      "category": "前回一覧から継承",
+      "evidence": "一般",
+      "evidence_tier": "汎用・転用",
+      "input": "集約特徴",
+      "task": "分類",
+      "note": "各クラスの代表点との距離。単純な比較基準",
+      "source_urls": [
+        "https://scikit-learn.org/stable/modules/generated/sklearn.neighbors.NearestCentroid.html"
+      ],
+      "verification": "前回調査の出典を継承（全文精読を一律には意味しない）",
+      "previous_stage": "A"
+    },
+    {
+      "id": "SL013",
+      "previous_id": "13",
+      "added_this_expansion": false,
+      "name": "Gaussian Naive Bayes",
+      "family": "特徴量・古典分類・半教師あり学習",
+      "category": "前回一覧から継承",
+      "evidence": "一般",
+      "evidence_tier": "汎用・転用",
+      "input": "集約特徴",
+      "task": "分類",
+      "note": "軽量。RMS・MAV・SD間の依存を扱いにくい",
+      "source_urls": [
+        "https://scikit-learn.org/stable/modules/naive_bayes.html"
+      ],
+      "verification": "前回調査の出典を継承（全文精読を一律には意味しない）",
+      "previous_stage": "A"
+    },
+    {
+      "id": "SL014",
+      "previous_id": "14",
+      "added_this_expansion": false,
+      "name": "Gaussian Process Classifier",
+      "family": "特徴量・古典分類・半教師あり学習",
+      "category": "前回一覧から継承",
+      "evidence": "一般",
+      "evidence_tier": "汎用・転用",
+      "input": "集約特徴",
+      "task": "分類",
+      "note": "小規模データ向けの非線形比較候補。カーネルに依存",
+      "source_urls": [
+        "https://scikit-learn.org/stable/modules/gaussian_process.html"
+      ],
+      "verification": "前回調査の出典を継承（全文精読を一律には意味しない）",
+      "previous_stage": "A"
+    },
+    {
+      "id": "SL015",
+      "previous_id": "15",
+      "added_this_expansion": false,
+      "name": "クラス別Gaussian Mixture Model",
+      "family": "特徴量・古典分類・半教師あり学習",
+      "category": "前回一覧から継承",
+      "evidence": "一般",
+      "evidence_tier": "汎用・転用",
+      "input": "集約特徴",
+      "task": "分類",
+      "note": "クラスごとの分布を学習し尤度で比較する構成。混合数を小さくする",
+      "source_urls": [
+        "https://scikit-learn.org/stable/modules/mixture.html"
+      ],
+      "verification": "前回調査の出典を継承（全文精読を一律には意味しない）",
+      "previous_stage": "A"
+    },
+    {
+      "id": "SL016",
+      "previous_id": "16",
+      "added_this_expansion": false,
+      "name": "決定木（CART）",
+      "family": "特徴量・古典分類・半教師あり学習",
+      "category": "前回一覧から継承",
+      "evidence": "一般",
+      "evidence_tier": "汎用・転用",
+      "input": "集約特徴",
+      "task": "分類",
+      "note": "分岐を解釈しやすい。深さ制限が必要",
+      "source_urls": [
+        "https://scikit-learn.org/stable/modules/tree.html"
+      ],
+      "verification": "前回調査の出典を継承（全文精読を一律には意味しない）",
+      "previous_stage": "A"
+    },
+    {
+      "id": "SL017",
+      "previous_id": "17",
+      "added_this_expansion": false,
+      "name": "Random Forest",
+      "family": "特徴量・古典分類・半教師あり学習",
+      "category": "前回一覧から継承",
+      "evidence": "一般",
+      "evidence_tier": "汎用・転用",
+      "input": "集約特徴",
+      "task": "分類",
+      "note": "非線形比較候補。試行数が少ない状況での過適合に注意",
+      "source_urls": [
+        "https://scikit-learn.org/stable/modules/ensemble.html"
+      ],
+      "verification": "前回調査の出典を継承（全文精読を一律には意味しない）",
+      "previous_stage": "A"
+    },
+    {
+      "id": "SL018",
+      "previous_id": "18",
+      "added_this_expansion": false,
+      "name": "Extra Trees",
+      "family": "特徴量・古典分類・半教師あり学習",
+      "category": "前回一覧から継承",
+      "evidence": "一般",
+      "evidence_tier": "汎用・転用",
+      "input": "集約特徴",
+      "task": "分類",
+      "note": "分割に強いランダム性を加える木の集約",
+      "source_urls": [
+        "https://scikit-learn.org/stable/modules/ensemble.html"
+      ],
+      "verification": "前回調査の出典を継承（全文精読を一律には意味しない）",
+      "previous_stage": "A"
+    },
+    {
+      "id": "SL019",
+      "previous_id": "19",
+      "added_this_expansion": false,
+      "name": "AdaBoost",
+      "family": "特徴量・古典分類・半教師あり学習",
+      "category": "前回一覧から継承",
+      "evidence": "一般",
+      "evidence_tier": "汎用・転用",
+      "input": "集約特徴",
+      "task": "分類",
+      "note": "弱い分類器を逐次集約。ノイズの強い例に注意",
+      "source_urls": [
+        "https://scikit-learn.org/stable/modules/ensemble.html"
+      ],
+      "verification": "前回調査の出典を継承（全文精読を一律には意味しない）",
+      "previous_stage": "A"
+    },
+    {
+      "id": "SL020",
+      "previous_id": "20",
+      "added_this_expansion": false,
+      "name": "Gradient Boosting",
+      "family": "特徴量・古典分類・半教師あり学習",
+      "category": "前回一覧から継承",
+      "evidence": "一般",
+      "evidence_tier": "汎用・転用",
+      "input": "集約特徴",
+      "task": "分類",
+      "note": "浅い木の組合せ。学習率・木数の自由度を抑える",
+      "source_urls": [
+        "https://scikit-learn.org/stable/modules/ensemble.html"
+      ],
+      "verification": "前回調査の出典を継承（全文精読を一律には意味しない）",
+      "previous_stage": "A"
+    },
+    {
+      "id": "SL021",
+      "previous_id": "21",
+      "added_this_expansion": false,
+      "name": "HistGradientBoosting",
+      "family": "特徴量・古典分類・半教師あり学習",
+      "category": "前回一覧から継承",
+      "evidence": "一般",
+      "evidence_tier": "汎用・転用",
+      "input": "集約特徴",
+      "task": "分類",
+      "note": "20と同系統の別実装。現規模で速度上の利点は小さい",
+      "source_urls": [
+        "https://scikit-learn.org/stable/modules/ensemble.html"
+      ],
+      "verification": "前回調査の出典を継承（全文精読を一律には意味しない）",
+      "previous_stage": "A"
+    },
+    {
+      "id": "SL022",
+      "previous_id": "22",
+      "added_this_expansion": false,
+      "name": "XGBoost",
+      "family": "特徴量・古典分類・半教師あり学習",
+      "category": "前回一覧から継承",
+      "evidence": "一般",
+      "evidence_tier": "汎用・転用",
+      "input": "集約特徴",
+      "task": "分類",
+      "note": "正則化付き木ブースティング。追加依存が必要",
+      "source_urls": [
+        "https://xgboost.readthedocs.io/en/stable/"
+      ],
+      "verification": "前回調査の出典を継承（全文精読を一律には意味しない）",
+      "previous_stage": "A"
+    },
+    {
+      "id": "SL023",
+      "previous_id": "23",
+      "added_this_expansion": false,
+      "name": "LightGBM",
+      "family": "特徴量・古典分類・半教師あり学習",
+      "category": "前回一覧から継承",
+      "evidence": "一般",
+      "evidence_tier": "汎用・転用",
+      "input": "集約特徴",
+      "task": "分類",
+      "note": "木ブースティング。最小葉サイズなどの少量データ向け設定が必要",
+      "source_urls": [
+        "https://lightgbm.readthedocs.io/en/stable/"
+      ],
+      "verification": "前回調査の出典を継承（全文精読を一律には意味しない）",
+      "previous_stage": "A"
+    },
+    {
+      "id": "SL024",
+      "previous_id": "24",
+      "added_this_expansion": false,
+      "name": "CatBoost",
+      "family": "特徴量・古典分類・半教師あり学習",
+      "category": "前回一覧から継承",
+      "evidence": "一般",
+      "evidence_tier": "汎用・転用",
+      "input": "集約特徴",
+      "task": "分類",
+      "note": "数値特徴にも使用可能。今の特徴にカテゴリ処理の強みは直接関係しない",
+      "source_urls": [
+        "https://catboost.ai/docs/en/"
+      ],
+      "verification": "前回調査の出典を継承（全文精読を一律には意味しない）",
+      "previous_stage": "A"
+    },
+    {
+      "id": "SL025",
+      "previous_id": "25",
+      "added_this_expansion": false,
+      "name": "小型MLP",
+      "family": "特徴量・古典分類・半教師あり学習",
+      "category": "前回一覧から継承",
+      "evidence": "一般",
+      "evidence_tier": "汎用・転用",
+      "input": "集約特徴",
+      "task": "分類",
+      "note": "16特徴を入力する全結合NN。隠れ層とパラメータ数を抑える",
+      "source_urls": [
+        "https://scikit-learn.org/stable/modules/neural_networks_supervised.html"
+      ],
+      "verification": "前回調査の出典を継承（全文精読を一律には意味しない）",
+      "previous_stage": "A"
+    },
+    {
+      "id": "SL026",
+      "previous_id": "26",
+      "added_this_expansion": false,
+      "name": "TabPFN",
+      "family": "特徴量・古典分類・半教師あり学習",
+      "category": "前回一覧から継承",
+      "evidence": "一般",
+      "evidence_tier": "汎用・転用",
+      "input": "集約特徴",
+      "task": "分類",
+      "note": "表形式の事前学習モデル。16特徴を入力する候補。顔筋電での優位は未確認",
+      "source_urls": [
+        "https://doi.org/10.1038/s41586-024-08328-6"
+      ],
+      "verification": "前回調査の出典を継承（全文精読を一律には意味しない）",
+      "previous_stage": "A"
+    },
+    {
+      "id": "SL027",
+      "previous_id": "27",
+      "added_this_expansion": false,
+      "name": "多変量DTW＋kNN",
+      "family": "時系列の距離・辞書・区間・特徴分類",
+      "category": "前回一覧から継承",
+      "evidence": "一般",
+      "evidence_tier": "汎用・転用",
+      "input": "時系列・特徴表現（構成は注記参照）",
+      "task": "分類",
+      "note": "発話速度の違いを時間整合して比較。包絡系列から試す候補",
+      "source_urls": [
+        "https://tslearn.readthedocs.io/en/stable/auto_examples/neighbors/plot_neighbors.html"
+      ],
+      "verification": "前回調査の出典を継承（全文精読を一律には意味しない）",
+      "previous_stage": "B"
+    },
+    {
+      "id": "SL028",
+      "previous_id": "28",
+      "added_this_expansion": false,
+      "name": "Derivative DTW＋kNN",
+      "family": "時系列の距離・辞書・区間・特徴分類",
+      "category": "前回一覧から継承",
+      "evidence": "一般",
+      "evidence_tier": "汎用・転用",
+      "input": "時系列・特徴表現（構成は注記参照）",
+      "task": "分類",
+      "note": "振幅系列の変化に着目する27の変種。微分はノイズを強める場合がある",
+      "source_urls": [
+        "https://www.aeon-toolkit.org/en/latest/api_reference/auto_generated/aeon.distances.ddtw_distance.html"
+      ],
+      "verification": "前回調査の出典を継承（全文精読を一律には意味しない）",
+      "previous_stage": "B"
+    },
+    {
+      "id": "SL029",
+      "previous_id": "29",
+      "added_this_expansion": false,
+      "name": "Global Alignment Kernel＋SVM",
+      "family": "時系列の距離・辞書・区間・特徴分類",
+      "category": "前回一覧から継承",
+      "evidence": "一般",
+      "evidence_tier": "汎用・転用",
+      "input": "時系列・特徴表現（構成は注記参照）",
+      "task": "分類",
+      "note": "時間整合をカーネルとして利用",
+      "source_urls": [
+        "https://tslearn.readthedocs.io/en/latest/gen_modules/svm/tslearn.svm.TimeSeriesSVC.html"
+      ],
+      "verification": "前回調査の出典を継承（全文精読を一律には意味しない）",
+      "previous_stage": "B"
+    },
+    {
+      "id": "SL030",
+      "previous_id": "30",
+      "added_this_expansion": false,
+      "name": "Learning Shapelets",
+      "family": "時系列の距離・辞書・区間・特徴分類",
+      "category": "前回一覧から継承",
+      "evidence": "一般",
+      "evidence_tier": "汎用・転用",
+      "input": "時系列・特徴表現（構成は注記参照）",
+      "task": "分類",
+      "note": "クラスを区別する短い部分系列を学習",
+      "source_urls": [
+        "https://tslearn.readthedocs.io/en/stable/user_guide/shapelets.html"
+      ],
+      "verification": "前回調査の出典を継承（全文精読を一律には意味しない）",
+      "previous_stage": "B"
+    },
+    {
+      "id": "SL031",
+      "previous_id": "31",
+      "added_this_expansion": false,
+      "name": "ROCKET＋Ridge",
+      "family": "時系列の距離・辞書・区間・特徴分類",
+      "category": "前回一覧から継承",
+      "evidence": "一般",
+      "evidence_tier": "汎用・転用",
+      "input": "時系列・特徴表現（構成は注記参照）",
+      "task": "分類",
+      "note": "ランダムな畳み込み特徴から線形分類",
+      "source_urls": [
+        "https://www.sktime.net/docs/api-reference/sktimeclassificationkernel-basedrocketclassifier/"
+      ],
+      "verification": "前回調査の出典を継承（全文精読を一律には意味しない）",
+      "previous_stage": "B"
+    },
+    {
+      "id": "SL032",
+      "previous_id": "32",
+      "added_this_expansion": false,
+      "name": "MiniRocket＋Ridge",
+      "family": "時系列の距離・辞書・区間・特徴分類",
+      "category": "前回一覧から継承",
+      "evidence": "一般",
+      "evidence_tier": "汎用・転用",
+      "input": "時系列・特徴表現（構成は注記参照）",
+      "task": "分類",
+      "note": "次段階の優先候補。深いNNの全層学習を必要としない",
+      "source_urls": [
+        "https://www.sktime.net/docs/api-reference/sktimeclassificationkernel-basedrocketclassifier/"
+      ],
+      "verification": "前回調査の出典を継承（全文精読を一律には意味しない）",
+      "previous_stage": "B"
+    },
+    {
+      "id": "SL033",
+      "previous_id": "33",
+      "added_this_expansion": false,
+      "name": "MultiRocket＋Ridge",
+      "family": "時系列の距離・辞書・区間・特徴分類",
+      "category": "前回一覧から継承",
+      "evidence": "一般",
+      "evidence_tier": "汎用・転用",
+      "input": "時系列・特徴表現（構成は注記参照）",
+      "task": "分類",
+      "note": "32と同系統。複数の系列表現・集約を利用",
+      "source_urls": [
+        "https://www.sktime.net/docs/api-reference/sktimeclassificationkernel-basedrocketclassifier/"
+      ],
+      "verification": "前回調査の出典を継承（全文精読を一律には意味しない）",
+      "previous_stage": "B"
+    },
+    {
+      "id": "SL034",
+      "previous_id": "34",
+      "added_this_expansion": false,
+      "name": "Hydra＋線形分類器",
+      "family": "時系列の距離・辞書・区間・特徴分類",
+      "category": "前回一覧から継承",
+      "evidence": "一般",
+      "evidence_tier": "汎用・転用",
+      "input": "時系列・特徴表現（構成は注記参照）",
+      "task": "分類",
+      "note": "競合する畳み込みカーネルで特徴を作る",
+      "source_urls": [
+        "https://doi.org/10.1007/s10618-023-00939-3"
+      ],
+      "verification": "前回調査の出典を継承（全文精読を一律には意味しない）",
+      "previous_stage": "B"
+    },
+    {
+      "id": "SL035",
+      "previous_id": "35",
+      "added_this_expansion": false,
+      "name": "Arsenal",
+      "family": "時系列の距離・辞書・区間・特徴分類",
+      "category": "前回一覧から継承",
+      "evidence": "一般",
+      "evidence_tier": "汎用・転用",
+      "input": "時系列・特徴表現（構成は注記参照）",
+      "task": "分類",
+      "note": "ROCKET分類器のアンサンブル。31と重なる",
+      "source_urls": [
+        "https://arxiv.org/abs/2104.07551"
+      ],
+      "verification": "前回調査の出典を継承（全文精読を一律には意味しない）",
+      "previous_stage": "B"
+    },
+    {
+      "id": "SL036",
+      "previous_id": "36",
+      "added_this_expansion": false,
+      "name": "Time Series Forest",
+      "family": "時系列の距離・辞書・区間・特徴分類",
+      "category": "前回一覧から継承",
+      "evidence": "一般",
+      "evidence_tier": "汎用・転用",
+      "input": "時系列・特徴表現（構成は注記参照）",
+      "task": "分類",
+      "note": "ランダムな時間区間の統計量で分類",
+      "source_urls": [
+        "https://aeon-tsml.readthedocs.io/en/latest/api_reference/classification.html"
+      ],
+      "verification": "前回調査の出典を継承（全文精読を一律には意味しない）",
+      "previous_stage": "B"
+    },
+    {
+      "id": "SL037",
+      "previous_id": "37",
+      "added_this_expansion": false,
+      "name": "Canonical Interval Forest（CIF）",
+      "family": "時系列の距離・辞書・区間・特徴分類",
+      "category": "前回一覧から継承",
+      "evidence": "一般",
+      "evidence_tier": "汎用・転用",
+      "input": "時系列・特徴表現（構成は注記参照）",
+      "task": "分類",
+      "note": "区間特徴を使う森林モデル",
+      "source_urls": [
+        "https://aeon-tsml.readthedocs.io/en/latest/api_reference/classification.html"
+      ],
+      "verification": "前回調査の出典を継承（全文精読を一律には意味しない）",
+      "previous_stage": "B"
+    },
+    {
+      "id": "SL038",
+      "previous_id": "38",
+      "added_this_expansion": false,
+      "name": "DrCIF",
+      "family": "時系列の距離・辞書・区間・特徴分類",
+      "category": "前回一覧から継承",
+      "evidence": "一般",
+      "evidence_tier": "汎用・転用",
+      "input": "時系列・特徴表現（構成は注記参照）",
+      "task": "分類",
+      "note": "複数表現の区間特徴を利用。36–37の発展系",
+      "source_urls": [
+        "https://arxiv.org/abs/2104.07551"
+      ],
+      "verification": "前回調査の出典を継承（全文精読を一律には意味しない）",
+      "previous_stage": "B"
+    },
+    {
+      "id": "SL039",
+      "previous_id": "39",
+      "added_this_expansion": false,
+      "name": "BOSS",
+      "family": "時系列の距離・辞書・区間・特徴分類",
+      "category": "前回一覧から継承",
+      "evidence": "一般",
+      "evidence_tier": "汎用・転用",
+      "input": "時系列・特徴表現（構成は注記参照）",
+      "task": "分類",
+      "note": "部分系列を記号化して出現分布を比較。4chへの扱いを決める必要がある",
+      "source_urls": [
+        "https://aeon-tsml.readthedocs.io/en/latest/examples/classification/dictionary_based.html"
+      ],
+      "verification": "前回調査の出典を継承（全文精読を一律には意味しない）",
+      "previous_stage": "B"
+    },
+    {
+      "id": "SL040",
+      "previous_id": "40",
+      "added_this_expansion": false,
+      "name": "WEASEL＋MUSE",
+      "family": "時系列の距離・辞書・区間・特徴分類",
+      "category": "前回一覧から継承",
+      "evidence": "一般",
+      "evidence_tier": "汎用・転用",
+      "input": "時系列・特徴表現（構成は注記参照）",
+      "task": "分類",
+      "note": "多変量系列の局所パターンを記号化",
+      "source_urls": [
+        "https://www.aeon-toolkit.org/en/stable/api_reference/auto_generated/aeon.classification.dictionary_based.MUSE.html"
+      ],
+      "verification": "前回調査の出典を継承（全文精読を一律には意味しない）",
+      "previous_stage": "B"
+    },
+    {
+      "id": "SL041",
+      "previous_id": "41",
+      "added_this_expansion": false,
+      "name": "Temporal Dictionary Ensemble（TDE）",
+      "family": "時系列の距離・辞書・区間・特徴分類",
+      "category": "前回一覧から継承",
+      "evidence": "一般",
+      "evidence_tier": "汎用・転用",
+      "input": "時系列・特徴表現（構成は注記参照）",
+      "task": "分類",
+      "note": "辞書型のアンサンブル。39–40と近い系統",
+      "source_urls": [
+        "https://arxiv.org/abs/2104.07551"
+      ],
+      "verification": "前回調査の出典を継承（全文精読を一律には意味しない）",
+      "previous_stage": "B"
+    },
+    {
+      "id": "SL042",
+      "previous_id": "42",
+      "added_this_expansion": false,
+      "name": "HIVE-COTE 2.0",
+      "family": "時系列の距離・辞書・区間・特徴分類",
+      "category": "前回一覧から継承",
+      "evidence": "一般",
+      "evidence_tier": "汎用・転用",
+      "input": "時系列・特徴表現（構成は注記参照）",
+      "task": "分類",
+      "note": "異なる時系列分類器を集約。計算・探索負担が大きく初手には重い",
+      "source_urls": [
+        "https://arxiv.org/abs/2104.07551"
+      ],
+      "verification": "前回調査の出典を継承（全文精読を一律には意味しない）",
+      "previous_stage": "B"
+    },
+    {
+      "id": "SL043",
+      "previous_id": "43",
+      "added_this_expansion": false,
+      "name": "catch22＋Ridge等",
+      "family": "時系列の距離・辞書・区間・特徴分類",
+      "category": "前回一覧から継承",
+      "evidence": "一般",
+      "evidence_tier": "汎用・転用",
+      "input": "時系列・特徴表現（構成は注記参照）",
+      "task": "分類",
+      "note": "定義済み時系列特徴＋分類器。特徴抽出器単体では分類器ではない",
+      "source_urls": [
+        "https://www.aeon-toolkit.org/en/stable/examples/classification/feature_based.html"
+      ],
+      "verification": "前回調査の出典を継承（全文精読を一律には意味しない）",
+      "previous_stage": "B"
+    },
+    {
+      "id": "SL044",
+      "previous_id": "44",
+      "added_this_expansion": false,
+      "name": "tsfresh＋正則化線形分類器",
+      "family": "時系列の距離・辞書・区間・特徴分類",
+      "category": "前回一覧から継承",
+      "evidence": "一般",
+      "evidence_tier": "汎用・転用",
+      "input": "時系列・特徴表現（構成は注記参照）",
+      "task": "分類",
+      "note": "多数の時系列特徴を抽出。特徴選択も学習分割内で行う",
+      "source_urls": [
+        "https://www.aeon-toolkit.org/en/stable/examples/classification/feature_based.html"
+      ],
+      "verification": "前回調査の出典を継承（全文精読を一律には意味しない）",
+      "previous_stage": "B"
+    },
+    {
+      "id": "SL045",
+      "previous_id": "45",
+      "added_this_expansion": false,
+      "name": "小型1D-CNN",
+      "family": "ニューラル時系列・時間周波数画像",
+      "category": "前回一覧から継承",
+      "evidence": "筋電論文はCNN系",
+      "evidence_tier": "筋電研究",
+      "input": "時系列・特徴表現（構成は注記参照）",
+      "task": "分類",
+      "note": "波形・包絡の局所変化を学習。深層学習では最初の候補",
+      "source_urls": [
+        "https://www.sciencedirect.com/science/article/pii/S0010482522010447"
+      ],
+      "verification": "前回調査の出典を継承（全文精読を一律には意味しない）",
+      "previous_stage": "C"
+    },
+    {
+      "id": "SL046",
+      "previous_id": "46",
+      "added_this_expansion": false,
+      "name": "STFTスペクトログラム＋2D-CNN",
+      "family": "ニューラル時系列・時間周波数画像",
+      "category": "前回一覧から継承",
+      "evidence": "筋電論文",
+      "evidence_tier": "筋電研究",
+      "input": "時系列・特徴表現（構成は注記参照）",
+      "task": "分類",
+      "note": "時間と周波数の変化を入力。STFT自体はモデルではない",
+      "source_urls": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7407985/"
+      ],
+      "verification": "前回調査の出典を継承（全文精読を一律には意味しない）",
+      "previous_stage": "C"
+    },
+    {
+      "id": "SL047",
+      "previous_id": "47",
+      "added_this_expansion": false,
+      "name": "CWTスカログラム＋CNN",
+      "family": "ニューラル時系列・時間周波数画像",
+      "category": "前回一覧から継承",
+      "evidence": "無声筋電",
+      "evidence_tier": "筋電研究",
+      "input": "時系列・特徴表現（構成は注記参照）",
+      "task": "分類",
+      "note": "2019年の非可聴発話研究でCWT＋CNNを実証。前回の「転用」評価を訂正。4ch日本語での有効性は未検証。",
+      "source_urls": [
+        "https://cse.lmu.edu/media/lmucse/departments/electricalengineering/CPaper11.pdf"
+      ],
+      "verification": "研究機関公開の原著本文で確認",
+      "previous_stage": "C"
+    },
+    {
+      "id": "SL048",
+      "previous_id": "48",
+      "added_this_expansion": false,
+      "name": "Fully Convolutional Network（FCN）",
+      "family": "ニューラル時系列・時間周波数画像",
+      "category": "前回一覧から継承",
+      "evidence": "一般",
+      "evidence_tier": "汎用・転用",
+      "input": "時系列・特徴表現（構成は注記参照）",
+      "task": "分類",
+      "note": "畳み込みと全体集約で分類",
+      "source_urls": [
+        "https://arxiv.org/abs/1611.06455"
+      ],
+      "verification": "前回調査の出典を継承（全文精読を一律には意味しない）",
+      "previous_stage": "C"
+    },
+    {
+      "id": "SL049",
+      "previous_id": "49",
+      "added_this_expansion": false,
+      "name": "1D-ResNet",
+      "family": "ニューラル時系列・時間周波数画像",
+      "category": "前回一覧から継承",
+      "evidence": "一般",
+      "evidence_tier": "汎用・転用",
+      "input": "時系列・特徴表現（構成は注記参照）",
+      "task": "分類",
+      "note": "残差接続を使うCNN",
+      "source_urls": [
+        "https://arxiv.org/abs/1611.06455"
+      ],
+      "verification": "前回調査の出典を継承（全文精読を一律には意味しない）",
+      "previous_stage": "C"
+    },
+    {
+      "id": "SL050",
+      "previous_id": "50",
+      "added_this_expansion": false,
+      "name": "InceptionTime",
+      "family": "ニューラル時系列・時間周波数画像",
+      "category": "前回一覧から継承",
+      "evidence": "一般",
+      "evidence_tier": "汎用・転用",
+      "input": "時系列・特徴表現（構成は注記参照）",
+      "task": "分類",
+      "note": "異なる時間スケールの畳み込みを組み合わせる",
+      "source_urls": [
+        "https://arxiv.org/abs/1909.04939"
+      ],
+      "verification": "前回調査の出典を継承（全文精読を一律には意味しない）",
+      "previous_stage": "C"
+    },
+    {
+      "id": "SL051",
+      "previous_id": "51",
+      "added_this_expansion": false,
+      "name": "Temporal Convolutional Network（TCN）",
+      "family": "ニューラル時系列・時間周波数画像",
+      "category": "前回一覧から継承",
+      "evidence": "筋電論文",
+      "evidence_tier": "筋電研究",
+      "input": "時系列・特徴表現（構成は注記参照）",
+      "task": "分類",
+      "note": "拡張畳み込みで時間依存を学習。因果構成は逐次推論の候補",
+      "source_urls": [
+        "https://arxiv.org/abs/1803.01271",
+        "https://www.sciencedirect.com/science/article/pii/S0010482522010447"
+      ],
+      "verification": "前回調査の出典を継承（全文精読を一律には意味しない）",
+      "previous_stage": "C"
+    },
+    {
+      "id": "SL052",
+      "previous_id": "52",
+      "added_this_expansion": false,
+      "name": "LSTM",
+      "family": "ニューラル時系列・時間周波数画像",
+      "category": "前回一覧から継承",
+      "evidence": "一般",
+      "evidence_tier": "汎用・転用",
+      "input": "時系列・特徴表現（構成は注記参照）",
+      "task": "分類",
+      "note": "短時間特徴列の順序を学習する候補",
+      "source_urls": [
+        "https://arxiv.org/abs/1803.01271"
+      ],
+      "verification": "前回調査の出典を継承（全文精読を一律には意味しない）",
+      "previous_stage": "C"
+    },
+    {
+      "id": "SL053",
+      "previous_id": "53",
+      "added_this_expansion": false,
+      "name": "BiLSTM",
+      "family": "ニューラル時系列・時間周波数画像",
+      "category": "前回一覧から継承",
+      "evidence": "筋電論文",
+      "evidence_tier": "筋電研究",
+      "input": "時系列・特徴表現（構成は注記参照）",
+      "task": "分類",
+      "note": "両方向の文脈を利用。未来フレームを必要とする",
+      "source_urls": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7407985/"
+      ],
+      "verification": "前回調査の出典を継承（全文精読を一律には意味しない）",
+      "previous_stage": "C"
+    },
+    {
+      "id": "SL054",
+      "previous_id": "54",
+      "added_this_expansion": false,
+      "name": "GRU",
+      "family": "ニューラル時系列・時間周波数画像",
+      "category": "前回一覧から継承",
+      "evidence": "筋電論文",
+      "evidence_tier": "筋電研究",
+      "input": "時系列・特徴表現（構成は注記参照）",
+      "task": "分類",
+      "note": "LSTM系と比較する再帰モデル",
+      "source_urls": [
+        "https://www.sciencedirect.com/science/article/pii/S1746809424001101"
+      ],
+      "verification": "前回調査の出典を継承（全文精読を一律には意味しない）",
+      "previous_stage": "C"
+    },
+    {
+      "id": "SL055",
+      "previous_id": "55",
+      "added_this_expansion": false,
+      "name": "BiGRU",
+      "family": "ニューラル時系列・時間周波数画像",
+      "category": "前回一覧から継承",
+      "evidence": "筋電研究発表",
+      "evidence_tier": "筋電研究",
+      "input": "時系列・特徴表現（構成は注記参照）",
+      "task": "分類",
+      "note": "双方向GRU。リアルタイム遅延への扱いが必要",
+      "source_urls": [
+        "https://icct.iacst.org/icct2026/program_paper_view.php?submitno=1733"
+      ],
+      "verification": "会議の公式要旨。1人・10単語の比較で、本文と再現コードは未確認",
+      "previous_stage": "C"
+    },
+    {
+      "id": "SL056",
+      "previous_id": "56",
+      "added_this_expansion": false,
+      "name": "CNN＋LSTM",
+      "family": "ニューラル時系列・時間周波数画像",
+      "category": "前回一覧から継承",
+      "evidence": "転用",
+      "evidence_tier": "汎用・転用",
+      "input": "時系列・特徴表現（構成は注記参照）",
+      "task": "分類",
+      "note": "局所特徴抽出と時間順序学習を組み合わせる",
+      "source_urls": [
+        "https://arxiv.org/abs/1709.05206"
+      ],
+      "verification": "前回調査の出典を継承（全文精読を一律には意味しない）",
+      "previous_stage": "C"
+    },
+    {
+      "id": "SL057",
+      "previous_id": "57",
+      "added_this_expansion": false,
+      "name": "CNN＋GRU",
+      "family": "ニューラル時系列・時間周波数画像",
+      "category": "前回一覧から継承",
+      "evidence": "筋電論文",
+      "evidence_tier": "筋電研究",
+      "input": "時系列・特徴表現（構成は注記参照）",
+      "task": "分類",
+      "note": "56のGRU構成。候補を増やしすぎず比較する",
+      "source_urls": [
+        "https://www.sciencedirect.com/science/article/pii/S1746809424001101"
+      ],
+      "verification": "前回調査の出典を継承（全文精読を一律には意味しない）",
+      "previous_stage": "C"
+    },
+    {
+      "id": "SL058",
+      "previous_id": "58",
+      "added_this_expansion": false,
+      "name": "Transformer Encoder＋分類ヘッド",
+      "family": "ニューラル時系列・時間周波数画像",
+      "category": "前回一覧から継承",
+      "evidence": "筋電論文は系列復号",
+      "evidence_tier": "筋電研究",
+      "input": "時系列・特徴表現（構成は注記参照）",
+      "task": "分類",
+      "note": "時間方向の離れた関係を扱う。母音分類ヘッドへの変更は適用案",
+      "source_urls": [
+        "https://www.sciencedirect.com/science/article/pii/S1746809422007522"
+      ],
+      "verification": "前回調査の出典を継承（全文精読を一律には意味しない）",
+      "previous_stage": "C"
+    },
+    {
+      "id": "SL059",
+      "previous_id": "59",
+      "added_this_expansion": false,
+      "name": "Conformer＋分類ヘッド",
+      "family": "ニューラル時系列・時間周波数画像",
+      "category": "前回一覧から継承",
+      "evidence": "筋電論文",
+      "evidence_tier": "筋電研究",
+      "input": "時系列・特徴表現（構成は注記参照）",
+      "task": "分類",
+      "note": "畳み込みとattentionを統合。小量データで最良とは限らない",
+      "source_urls": [
+        "https://doi.org/10.21437/Interspeech.2020-3015",
+        "https://advanced.onlinelibrary.wiley.com/doi/10.1002/aisy.70440"
+      ],
+      "verification": "前回調査の出典を継承（全文精読を一律には意味しない）",
+      "previous_stage": "C"
+    },
+    {
+      "id": "SL060",
+      "previous_id": "60",
+      "added_this_expansion": false,
+      "name": "EEGNetを筋電向けに変更",
+      "family": "ニューラル時系列・時間周波数画像",
+      "category": "前回一覧から継承",
+      "evidence": "転用",
+      "evidence_tier": "汎用・転用",
+      "input": "時系列・特徴表現（構成は注記参照）",
+      "task": "分類",
+      "note": "軽量な時間・空間畳み込みの設計を参考にする。EEGの学習済み重みがそのまま使える意味ではない",
+      "source_urls": [
+        "https://arxiv.org/abs/1611.08024"
+      ],
+      "verification": "前回調査の出典を継承（全文精読を一律には意味しない）",
+      "previous_stage": "C"
+    },
+    {
+      "id": "SL061",
+      "previous_id": "61",
+      "added_this_expansion": false,
+      "name": "Xception特徴＋BiLSTM",
+      "family": "ニューラル時系列・時間周波数画像",
+      "category": "前回一覧から継承",
+      "evidence": "筋電論文",
+      "evidence_tier": "筋電研究",
+      "input": "時系列・特徴表現（構成は注記参照）",
+      "task": "分類",
+      "note": "画像モデルからスペクトログラム特徴を抽出する転移学習構成",
+      "source_urls": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7407985/"
+      ],
+      "verification": "前回調査の出典を継承（全文精読を一律には意味しない）",
+      "previous_stage": "C"
+    },
+    {
+      "id": "SL062",
+      "previous_id": "62",
+      "added_this_expansion": false,
+      "name": "MFCC＋DNN",
+      "family": "ニューラル時系列・時間周波数画像",
+      "category": "前回一覧から継承",
+      "evidence": "筋電論文",
+      "evidence_tier": "筋電研究",
+      "input": "時系列・特徴表現（構成は注記参照）",
+      "task": "分類",
+      "note": "4ch・1 kHzの研究があり参考になる。装着方式と語彙は異なる",
+      "source_urls": [
+        "https://advanced.onlinelibrary.wiley.com/doi/10.1002/aisy.70440"
+      ],
+      "verification": "前回調査の出典を継承（全文精読を一律には意味しない）",
+      "previous_stage": "C"
+    },
+    {
+      "id": "SL063",
+      "previous_id": "63",
+      "added_this_expansion": false,
+      "name": "GMM-HMM",
+      "family": "筋電専用システム・系列認識・音声生成",
+      "category": "前回一覧から継承",
+      "evidence": "筋電論文",
+      "evidence_tier": "筋電研究",
+      "input": "時系列・特徴表現（構成は注記参照）",
+      "task": "系列認識・音声生成・表現学習（注記参照）",
+      "note": "音素等の状態遷移を扱う古典的連続認識",
+      "source_urls": [
+        "https://www.isca-archive.org/interspeech_2016/wand16_interspeech.html",
+        "https://hmmlearn.readthedocs.io/en/stable/tutorial.html"
+      ],
+      "verification": "前回調査の出典を継承（全文精読を一律には意味しない）",
+      "previous_stage": "D"
+    },
+    {
+      "id": "SL064",
+      "previous_id": "64",
+      "added_this_expansion": false,
+      "name": "DNN-HMM",
+      "family": "筋電専用システム・系列認識・音声生成",
+      "category": "前回一覧から継承",
+      "evidence": "筋電論文",
+      "evidence_tier": "筋電研究",
+      "input": "時系列・特徴表現（構成は注記参照）",
+      "task": "系列認識・音声生成・表現学習（注記参照）",
+      "note": "NNのフレーム出力をHMMで系列化",
+      "source_urls": [
+        "https://www.isca-archive.org/interspeech_2016/wand16_interspeech.html"
+      ],
+      "verification": "前回調査の出典を継承（全文精読を一律には意味しない）",
+      "previous_stage": "D"
+    },
+    {
+      "id": "SL065",
+      "previous_id": "65",
+      "added_this_expansion": false,
+      "name": "CNN＋CTC（AlterEgo連続認識）",
+      "family": "筋電専用システム・系列認識・音声生成",
+      "category": "前回一覧から継承",
+      "evidence": "筋電論文",
+      "evidence_tier": "筋電研究",
+      "input": "時系列・特徴表現（構成は注記参照）",
+      "task": "系列認識・音声生成・表現学習（注記参照）",
+      "note": "個々の発話の境界を完全に付けずに文字列を学習する構成",
+      "source_urls": [
+        "https://dspace.mit.edu/entities/publication/bc5261bf-bd37-48b3-8a4f-461e653e419d"
+      ],
+      "verification": "前回調査の出典を継承（全文精読を一律には意味しない）",
+      "previous_stage": "D"
+    },
+    {
+      "id": "SL066",
+      "previous_id": "66",
+      "added_this_expansion": false,
+      "name": "Digital Voicing 2020",
+      "family": "筋電専用システム・系列認識・音声生成",
+      "category": "前回一覧から継承",
+      "evidence": "筋電論文",
+      "evidence_tier": "筋電研究",
+      "input": "時系列・特徴表現（構成は注記参照）",
+      "task": "系列認識・音声生成・表現学習（注記参照）",
+      "note": "無声・有声の筋電を対応させ、音声目標を移して合成する",
+      "source_urls": [
+        "https://aclanthology.org/2020.emnlp-main.445/"
+      ],
+      "verification": "前回調査の出典を継承（全文精読を一律には意味しない）",
+      "previous_stage": "D"
+    },
+    {
+      "id": "SL067",
+      "previous_id": "67",
+      "added_this_expansion": false,
+      "name": "CNN＋Transformer＋音素補助学習",
+      "family": "筋電専用システム・系列認識・音声生成",
+      "category": "前回一覧から継承",
+      "evidence": "筋電論文",
+      "evidence_tier": "筋電研究",
+      "input": "時系列・特徴表現（構成は注記参照）",
+      "task": "系列認識・音声生成・表現学習（注記参照）",
+      "note": "生筋電から音声特徴を生成する改良モデル",
+      "source_urls": [
+        "https://aclanthology.org/2021.acl-short.23/"
+      ],
+      "verification": "前回調査の出典を継承（全文精読を一律には意味しない）",
+      "previous_stage": "D"
+    },
+    {
+      "id": "SL068",
+      "previous_id": "68",
+      "added_this_expansion": false,
+      "name": "CNN＋Transformer＋CTC",
+      "family": "筋電専用システム・系列認識・音声生成",
+      "category": "前回一覧から継承",
+      "evidence": "筋電論文・著者実装",
+      "evidence_tier": "筋電研究",
+      "input": "時系列・特徴表現（構成は注記参照）",
+      "task": "系列認識・音声生成・表現学習（注記参照）",
+      "note": "筋電から直接テキストへ。将来の文章認識の有力な参照実装",
+      "source_urls": [
+        "https://github.com/dgaddy/silent_speech"
+      ],
+      "verification": "前回調査の出典を継承（全文精読を一律には意味しない）",
+      "previous_stage": "D"
+    },
+    {
+      "id": "SL069",
+      "previous_id": "69",
+      "added_this_expansion": false,
+      "name": "MONA＋LISA",
+      "family": "筋電専用システム・系列認識・音声生成",
+      "category": "前回一覧から継承",
+      "evidence": "筋電論文・プレプリント",
+      "evidence_tier": "筋電研究",
+      "input": "時系列・特徴表現（構成は注記参照）",
+      "task": "系列認識・音声生成・表現学習（注記参照）",
+      "note": "筋電と音声の表現を対応づけ、言語モデルで候補のスコアを補正",
+      "source_urls": [
+        "https://arxiv.org/abs/2403.05583"
+      ],
+      "verification": "前回調査の出典を継承（全文精読を一律には意味しない）",
+      "previous_stage": "D"
+    },
+    {
+      "id": "SL070",
+      "previous_id": "70",
+      "added_this_expansion": false,
+      "name": "SPD表現＋GRU＋CTC",
+      "family": "筋電専用システム・系列認識・音声生成",
+      "category": "前回一覧から継承",
+      "evidence": "筋電論文・プレプリント",
+      "evidence_tier": "筋電研究",
+      "input": "時系列・特徴表現（構成は注記参照）",
+      "task": "系列認識・音声生成・表現学習（注記参照）",
+      "note": "ch間の共分散構造から音素列へ。4chへの有効性は別途検証",
+      "source_urls": [
+        "https://arxiv.org/html/2502.05762v3"
+      ],
+      "verification": "前回調査の出典を継承（全文精読を一律には意味しない）",
+      "previous_stage": "D"
+    },
+    {
+      "id": "SL071",
+      "previous_id": "71",
+      "added_this_expansion": false,
+      "name": "SpeechNet（SilentWear）",
+      "family": "筋電専用システム・系列認識・音声生成",
+      "category": "前回一覧から継承",
+      "evidence": "筋電論文・プレプリント",
+      "evidence_tier": "筋電研究",
+      "input": "時系列・特徴表現（構成は注記参照）",
+      "task": "系列認識・音声生成・表現学習（注記参照）",
+      "note": "小型CNNで8コマンド＋RESTを分類。文章の自由認識ではない",
+      "source_urls": [
+        "https://arxiv.org/html/2603.02847v2",
+        "https://github.com/pulp-bio/SilentWear"
+      ],
+      "verification": "前回調査の出典を継承（全文精読を一律には意味しない）",
+      "previous_stage": "C"
+    },
+    {
+      "id": "SL072",
+      "previous_id": "72",
+      "added_this_expansion": false,
+      "name": "emg2speech",
+      "family": "筋電専用システム・系列認識・音声生成",
+      "category": "前回一覧から継承",
+      "evidence": "筋電論文・プレプリント",
+      "evidence_tier": "筋電研究",
+      "input": "時系列・特徴表現（構成は注記参照）",
+      "task": "系列認識・音声生成・表現学習（注記参照）",
+      "note": "筋電を自己教師あり音声表現へ写像して音声生成",
+      "source_urls": [
+        "https://arxiv.org/abs/2510.23969"
+      ],
+      "verification": "前回調査の出典を継承（全文精読を一律には意味しない）",
+      "previous_stage": "D"
+    },
+    {
+      "id": "SL073",
+      "previous_id": "73",
+      "added_this_expansion": false,
+      "name": "TS2Vec＋線形分類器",
+      "family": "自己教師あり・時系列基盤・少数例学習",
+      "category": "前回一覧から継承",
+      "evidence": "一般",
+      "evidence_tier": "汎用・転用",
+      "input": "時系列・特徴表現（構成は注記参照）",
+      "task": "系列認識・音声生成・表現学習（注記参照）",
+      "note": "ラベルなし時系列から表現学習。後段で母音分類",
+      "source_urls": [
+        "https://arxiv.org/abs/2106.10466",
+        "https://github.com/zhihanyue/ts2vec"
+      ],
+      "verification": "前回調査の出典を継承（全文精読を一律には意味しない）",
+      "previous_stage": "C"
+    },
+    {
+      "id": "SL074",
+      "previous_id": "74",
+      "added_this_expansion": false,
+      "name": "emg2vecで事前学習したencoder＋認識ヘッド",
+      "family": "筋電専用システム・系列認識・音声生成",
+      "category": "前回一覧から継承",
+      "evidence": "筋電論文",
+      "evidence_tier": "筋電研究",
+      "input": "時系列・特徴表現（構成は注記参照）",
+      "task": "系列認識・音声生成・表現学習（注記参照）",
+      "note": "無声発話筋電に直接関係する自己事前学習。後段の課題を設計する",
+      "source_urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/40039986/"
+      ],
+      "verification": "前回調査の出典を継承（全文精読を一律には意味しない）",
+      "previous_stage": "C"
+    },
+    {
+      "id": "SL075",
+      "previous_id": "75",
+      "added_this_expansion": false,
+      "name": "MOMENT＋線形分類器",
+      "family": "自己教師あり・時系列基盤・少数例学習",
+      "category": "前回一覧から継承",
+      "evidence": "一般",
+      "evidence_tier": "汎用・転用",
+      "input": "時系列・特徴表現（構成は注記参照）",
+      "task": "系列認識・音声生成・表現学習（注記参照）",
+      "note": "汎用時系列基盤モデルの表現を利用。1 kHzの顔筋電への適合は未確認",
+      "source_urls": [
+        "https://arxiv.org/abs/2402.03885"
+      ],
+      "verification": "前回調査の出典を継承（全文精読を一律には意味しない）",
+      "previous_stage": "C"
+    },
+    {
+      "id": "SL076",
+      "previous_id": "76",
+      "added_this_expansion": false,
+      "name": "共分散＋Riemannian MDM",
+      "family": "共分散・Riemannian幾何",
+      "category": "前回一覧から継承",
+      "evidence": "転用",
+      "evidence_tier": "汎用・転用",
+      "input": "時系列・特徴表現（構成は注記参照）",
+      "task": "系列認識・音声生成・表現学習（注記参照）",
+      "note": "4×4共分散行列をクラス代表行列と比較する案",
+      "source_urls": [
+        "https://pyriemann.readthedocs.io/en/latest/generated/pyriemann.classification.MDM.html"
+      ],
+      "verification": "前回調査の出典を継承（全文精読を一律には意味しない）",
+      "previous_stage": "B"
+    },
+    {
+      "id": "SL077",
+      "previous_id": "77",
+      "added_this_expansion": false,
+      "name": "共分散のTangent Space＋線形SVM",
+      "family": "共分散・Riemannian幾何",
+      "category": "前回一覧から継承",
+      "evidence": "転用",
+      "evidence_tier": "汎用・転用",
+      "input": "時系列・特徴表現（構成は注記参照）",
+      "task": "系列認識・音声生成・表現学習（注記参照）",
+      "note": "ch間の関係を特徴化。76との比較候補",
+      "source_urls": [
+        "https://github.com/pyRiemann/pyRiemann/blob/master/doc/api.rst",
+        "https://pyriemann.readthedocs.io/en/v0.4/generated/pyriemann.classification.TSclassifier.html"
+      ],
+      "verification": "前回調査の出典を継承（全文精読を一律には意味しない）",
+      "previous_stage": "B"
+    },
+    {
+      "id": "SL078",
+      "previous_id": "78",
+      "added_this_expansion": false,
+      "name": "Siamese Networkによる少数例認識",
+      "family": "複合センサ・耳周囲信号",
+      "category": "前回一覧から継承",
+      "evidence": "筋電＋EEG論文",
+      "evidence_tier": "複合センサ等",
+      "input": "時系列・特徴表現（構成は注記参照）",
+      "task": "系列認識・音声生成・表現学習（注記参照）",
+      "note": "参照例との類似度で認識。確認論文は複合センサ・限定語彙",
+      "source_urls": [
+        "https://www.mdpi.com/1424-8220/25/19/6168"
+      ],
+      "verification": "原著の要旨・本文抜粋。筋電とEEGの複合研究",
+      "previous_stage": "C"
+    },
+    {
+      "id": "SL079",
+      "previous_id": "79",
+      "added_this_expansion": false,
+      "name": "Prototypical Network",
+      "family": "自己教師あり・時系列基盤・少数例学習",
+      "category": "前回一覧から継承",
+      "evidence": "転用",
+      "evidence_tier": "汎用・転用",
+      "input": "時系列・特徴表現（構成は注記参照）",
+      "task": "系列認識・音声生成・表現学習（注記参照）",
+      "note": "埋め込み空間のクラス代表点で認識。事前学習・メタ学習用データが要る",
+      "source_urls": [
+        "https://arxiv.org/abs/1703.05175"
+      ],
+      "verification": "前回調査の出典を継承（全文精読を一律には意味しない）",
+      "previous_stage": "C"
+    },
+    {
+      "id": "SL080",
+      "previous_id": "80",
+      "added_this_expansion": false,
+      "name": "NWDによる敵対的被験者間適応ネットワーク",
+      "family": "筋電専用システム・系列認識・音声生成",
+      "category": "前回一覧から継承",
+      "evidence": "筋電論文",
+      "evidence_tier": "筋電研究",
+      "input": "時系列・特徴表現（構成は注記参照）",
+      "task": "系列認識・音声生成・表現学習（注記参照）",
+      "note": "個人差を減らす表現学習。複数人の収録が前提",
+      "source_urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/39178906/"
+      ],
+      "verification": "前回調査の出典を継承（全文精読を一律には意味しない）",
+      "previous_stage": "C"
+    },
+    {
+      "name": "PICNN（Parallel Inception CNN）",
+      "category": "筋電専用研究",
+      "evidence": "無声筋電",
+      "input": "6ch sEMG・MFSC",
+      "task": "固定語彙分類",
+      "note": "ch別Inceptionを並列処理。2021発表と2022論文は同じ研究系列。",
+      "source_urls": [
+        "https://www.frontiersin.org/journals/neurorobotics/articles/10.3389/fnbot.2022.971446/full"
+      ],
+      "verification": "原著本文",
+      "id": "SL081",
+      "previous_id": null,
+      "added_this_expansion": true,
+      "family": "筋電専用システム・系列認識・音声生成",
+      "evidence_tier": "筋電研究"
+    },
+    {
+      "name": "SVIT-SSR",
+      "category": "筋電専用研究",
+      "evidence": "無声筋電",
+      "input": "sEMGを視覚表現へ変換",
+      "task": "分類",
+      "note": "筋電向けVision Transformer。一般のTransformer分類器とは区別して追加。",
+      "source_urls": [
+        "https://ietresearch.onlinelibrary.wiley.com/doi/abs/10.1049/ell2.13285"
+      ],
+      "verification": "原著要旨・本文抜粋",
+      "id": "SL082",
+      "previous_id": null,
+      "added_this_expansion": true,
+      "family": "筋電専用システム・系列認識・音声生成",
+      "evidence_tier": "筋電研究"
+    },
+    {
+      "name": "KDE-SSI",
+      "category": "筋電専用研究",
+      "evidence": "無声筋電",
+      "input": "MuscleBIT・3ch・1000 Hz・包絡",
+      "task": "26 NATO単語分類",
+      "note": "ResNet系教師アンサンブルを学生へ蒸留。Silent Linkと機器が近い。",
+      "source_urls": [
+        "https://laiwenq.github.io/assets/pdf/kde_ssi.pdf"
+      ],
+      "verification": "著者公開論文本文",
+      "id": "SL083",
+      "previous_id": null,
+      "added_this_expansion": true,
+      "family": "筋電専用システム・系列認識・音声生成",
+      "evidence_tier": "筋電研究"
+    },
+    {
+      "name": "Stream-ETS",
+      "category": "筋電専用研究",
+      "evidence": "筋電音声研究",
+      "input": "因果畳み込み＋単方向GRU",
+      "task": "逐次音声合成",
+      "note": "因果HiFi-GANと結合するストリーミング構成。入力窓を含む遅延の検証が必要。",
+      "source_urls": [
+        "https://www.csl.uni-bremen.de/cms/images/documents/publications/ScheckIvucicRenSchultz-ITG23.pdf"
+      ],
+      "verification": "著者公開論文本文",
+      "id": "SL084",
+      "previous_id": null,
+      "added_this_expansion": true,
+      "family": "筋電専用システム・系列認識・音声生成",
+      "evidence_tier": "筋電研究"
+    },
+    {
+      "name": "Diff-ETS",
+      "category": "筋電専用研究",
+      "evidence": "無声筋電",
+      "input": "EMG encoderの音響特徴予測",
+      "task": "音声合成",
+      "note": "拡散モデルで音響特徴を改善。単語分類器ではない。",
+      "source_urls": [
+        "https://arxiv.org/abs/2405.08021"
+      ],
+      "verification": "原著要旨・本文抜粋",
+      "id": "SL085",
+      "previous_id": null,
+      "added_this_expansion": true,
+      "family": "筋電専用システム・系列認識・音声生成",
+      "evidence_tier": "筋電研究"
+    },
+    {
+      "name": "DiffMV-ETS",
+      "category": "筋電専用研究",
+      "evidence": "無声筋電",
+      "input": "8ch筋電・soft units・声の参照",
+      "task": "複数音色の音声合成",
+      "note": "DiTと声条件付きBigVGAN。学習音声の話者独立性も検討。",
+      "source_urls": [
+        "https://www.isca-archive.org/interspeech_2025/scheck25_interspeech.pdf"
+      ],
+      "verification": "原著本文",
+      "id": "SL086",
+      "previous_id": null,
+      "added_this_expansion": true,
+      "family": "筋電専用システム・系列認識・音声生成",
+      "evidence_tier": "筋電研究"
+    },
+    {
+      "name": "SU-E2S",
+      "category": "筋電専用研究",
+      "evidence": "無声筋電",
+      "input": "筋電→HuBERT-soft units",
+      "task": "複数話者音声合成",
+      "note": "soft speech unitsを中間表現とする。",
+      "source_urls": [
+        "https://scheck-k.github.io/su-e2s-demo/"
+      ],
+      "verification": "著者プロジェクト説明",
+      "id": "SL087",
+      "previous_id": null,
+      "added_this_expansion": true,
+      "family": "筋電専用システム・系列認識・音声生成",
+      "evidence_tier": "筋電研究"
+    },
+    {
+      "name": "SSRNet（sEMG2V）",
+      "category": "筋電専用研究",
+      "evidence": "無声筋電",
+      "input": "sEMG特徴系列",
+      "task": "中国語の音声再構成",
+      "note": "長さ調整器・Feed-Forward Transformer・声調補助学習。",
+      "source_urls": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9312762/"
+      ],
+      "verification": "原著本文",
+      "id": "SL088",
+      "previous_id": null,
+      "added_this_expansion": true,
+      "family": "筋電専用システム・系列認識・音声生成",
+      "evidence_tier": "筋電研究"
+    },
+    {
+      "name": "HD-sEMG ConvLSTM＋Autoencoder",
+      "category": "筋電専用研究",
+      "evidence": "無声筋電",
+      "input": "64ch高密度筋電",
+      "task": "単語＋異常動作検出",
+      "note": "33単語と9異常パターンを扱う。単なるCNN-LSTM分類との差分は拒否機能。",
+      "source_urls": [
+        "https://ieeexplore.ieee.org/abstract/document/10006378"
+      ],
+      "verification": "原著要旨・本文抜粋",
+      "id": "SL089",
+      "previous_id": null,
+      "added_this_expansion": true,
+      "family": "筋電専用システム・系列認識・音声生成",
+      "evidence_tier": "筋電研究"
+    },
+    {
+      "name": "HD-sEMG Spatiotemporal Network",
+      "category": "筋電専用研究",
+      "evidence": "無声筋電",
+      "input": "4×64ch高密度筋電の特徴画像列",
+      "task": "音節系列認識",
+      "note": "15人・33フレーズ。4chへの有効性は未検証。",
+      "source_urls": [
+        "https://ieeexplore.ieee.org/ielx7/7333/4359219/10098814.pdf"
+      ],
+      "verification": "原著本文",
+      "id": "SL090",
+      "previous_id": null,
+      "added_this_expansion": true,
+      "family": "筋電専用システム・系列認識・音声生成",
+      "evidence_tier": "筋電研究"
+    },
+    {
+      "name": "ICDAN（CDAN＋MMD）",
+      "category": "筋電専用研究",
+      "evidence": "無声筋電",
+      "input": "1D-CNN時系列特徴",
+      "task": "被験者間分類",
+      "note": "条件付き敵対的適応にMMDを追加。NWD型と異なる適応構成。",
+      "source_urls": [
+        "https://ieeexplore.ieee.org/document/10254583/"
+      ],
+      "verification": "原著要旨・本文抜粋",
+      "id": "SL091",
+      "previous_id": null,
+      "added_this_expansion": true,
+      "family": "筋電専用システム・系列認識・音声生成",
+      "evidence_tier": "筋電研究"
+    },
+    {
+      "name": "DSI-Net",
+      "category": "複合センサ研究",
+      "evidence": "筋電＋他センサ",
+      "input": "sEMG＋PVDF振動",
+      "task": "無声発話分類",
+      "note": "二分岐融合。4ch筋電単独の実績として扱わない。",
+      "source_urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/41126481/"
+      ],
+      "verification": "原著要旨・本文抜粋",
+      "id": "SL092",
+      "previous_id": null,
+      "added_this_expansion": true,
+      "family": "複合センサ・耳周囲信号",
+      "evidence_tier": "複合センサ等"
+    },
+    {
+      "name": "CAT-Net",
+      "category": "複合センサ研究",
+      "evidence": "筋電＋EEG",
+      "input": "20 EEG＋5 EMG ch",
+      "task": "中国語4声調分類",
+      "note": "Cross-attentionと敵対的被験者適応。漢字や自由文の認識ではない。",
+      "source_urls": [
+        "https://ojs.aaai.org/index.php/AAAI/article/download/38870/42832"
+      ],
+      "verification": "原著本文",
+      "id": "SL093",
+      "previous_id": null,
+      "added_this_expansion": true,
+      "family": "複合センサ・耳周囲信号",
+      "evidence_tier": "複合センサ等"
+    },
+    {
+      "name": "AESSI／MCRP encoder",
+      "category": "複合センサ研究",
+      "evidence": "耳周囲電気生理",
+      "input": "耳周囲信号の時間周波数表現",
+      "task": "25定型文の分類",
+      "note": "masked-context教師学生学習。要旨からは信号を純粋な顔筋電と断定しない。",
+      "source_urls": [
+        "https://arxiv.org/abs/2609.21436"
+      ],
+      "verification": "原著要旨・本文抜粋",
+      "id": "SL094",
+      "previous_id": null,
+      "added_this_expansion": true,
+      "family": "複合センサ・耳周囲信号",
+      "evidence_tier": "複合センサ等"
+    },
+    {
+      "name": "GETS",
+      "category": "筋電専用研究",
+      "evidence": "無声筋電",
+      "input": "EMG条件付き拡散＋SSR guidance",
+      "task": "音声合成",
+      "note": "2026 Interspeech。認識からの意味的ガイダンスで生成を制御。",
+      "source_urls": [
+        "https://www.isca-archive.org/interspeech_2026/lee26r_interspeech.html"
+      ],
+      "verification": "原著要旨",
+      "id": "SL095",
+      "previous_id": null,
+      "added_this_expansion": true,
+      "family": "筋電専用システム・系列認識・音声生成",
+      "evidence_tier": "筋電研究"
+    },
+    {
+      "name": "Unified ResNet-Conformer sparse ETS",
+      "category": "筋電専用研究",
+      "evidence": "無声筋電",
+      "input": "32chから選ぶ16ch",
+      "task": "頑健音声復号",
+      "note": "Gumbel-Softmax選択・正規化・ノイズ整合・故障診断を統合。4ch研究ではない。",
+      "source_urls": [
+        "https://www.sciencedirect.com/science/article/abs/pii/S0957417426016337"
+      ],
+      "verification": "原著要旨・本文抜粋",
+      "id": "SL096",
+      "previous_id": null,
+      "added_this_expansion": true,
+      "family": "筋電専用システム・系列認識・音声生成",
+      "evidence_tier": "筋電研究"
+    },
+    {
+      "name": "EfficientNet-B0 scalogram/spectrogram mapping",
+      "category": "筋電専用研究",
+      "evidence": "筋電音声研究",
+      "input": "sEMG・音声の画像表現",
+      "task": "キーワード→テキスト・音声",
+      "note": "2026年11月1日公開。要旨でのモデル・課題確認まで。",
+      "source_urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/42967225/"
+      ],
+      "verification": "原著要旨・本文抜粋",
+      "id": "SL097",
+      "previous_id": null,
+      "added_this_expansion": true,
+      "family": "筋電専用システム・系列認識・音声生成",
+      "evidence_tier": "筋電研究"
+    },
+    {
+      "name": "Attention autoregressive sEMG Seq2Seq（Jain–Pal）",
+      "category": "筋電専用研究",
+      "evidence": "無声筋電",
+      "input": "OpenBCI Cyton・筋電系列",
+      "task": "固定語彙の単語列",
+      "note": "単語列の合成拡張で学習。自由語彙と区別。",
+      "source_urls": [
+        "https://www.cse.iitk.ac.in/users/amitangshu/Silent_Speech_Recognition_using_Electromyography_Signals.pdf"
+      ],
+      "verification": "著者公開論文本文",
+      "id": "SL098",
+      "previous_id": null,
+      "added_this_expansion": true,
+      "family": "筋電専用システム・系列認識・音声生成",
+      "evidence_tier": "筋電研究"
+    },
+    {
+      "name": "Neural Chinese SSR（Transformer＋CTC＋補助課題）",
+      "category": "筋電専用研究",
+      "evidence": "無声筋電",
+      "input": "顔筋電系列",
+      "task": "中国語文字列",
+      "note": "セッション分類・ピンイン生成を補助課題に持つ。",
+      "source_urls": [
+        "https://www.sciencedirect.com/science/article/pii/S0167639325000457"
+      ],
+      "verification": "原著要旨・本文抜粋",
+      "id": "SL099",
+      "previous_id": null,
+      "added_this_expansion": true,
+      "family": "筋電専用システム・系列認識・音声生成",
+      "evidence_tier": "筋電研究"
+    },
+    {
+      "name": "舌骨上筋CNNによる黙声母音推定",
+      "category": "筋電専用研究",
+      "evidence": "無声筋電",
+      "input": "舌骨上筋群sEMG",
+      "task": "母音・舌運動推定",
+      "note": "日本語母音に関係する2018年研究。",
+      "source_urls": [
+        "https://www.jstage.jst.go.jp/article/ieejeiss/138/7/138_828/_article/-char/ja/"
+      ],
+      "verification": "原著要旨",
+      "id": "SL100",
+      "previous_id": null,
+      "added_this_expansion": true,
+      "family": "筋電専用システム・系列認識・音声生成",
+      "evidence_tier": "筋電研究"
+    },
+    {
+      "name": "mRMR＋ANN（Bangla母音）",
+      "category": "筋電専用研究",
+      "evidence": "無声筋電",
+      "input": "時間・周波数・wavelet特徴",
+      "task": "11母音分類",
+      "note": "12選択特徴のANN。母音研究として参照できる。",
+      "source_urls": [
+        "https://link.springer.com/article/10.1186/s40064-016-3170-9"
+      ],
+      "verification": "原著本文",
+      "id": "SL101",
+      "previous_id": null,
+      "added_this_expansion": true,
+      "family": "筋電専用システム・系列認識・音声生成",
+      "evidence_tier": "筋電研究"
+    },
+    {
+      "name": "Global-control-variable HMM",
+      "category": "筋電専用研究",
+      "evidence": "有声を含む筋電",
+      "input": "3筋の多ch観測",
+      "task": "60孤立単語",
+      "note": "ch間依存を共通変数で表現するHMM。",
+      "source_urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/18334384/"
+      ],
+      "verification": "原著要旨",
+      "id": "SL102",
+      "previous_id": null,
+      "added_this_expansion": true,
+      "family": "筋電専用システム・系列認識・音声生成",
+      "evidence_tier": "筋電研究"
+    },
+    {
+      "name": "Bundled Phonetic Features HMM",
+      "category": "筋電専用研究",
+      "evidence": "有声・無声筋電",
+      "input": "EMG音声特徴",
+      "task": "連続語彙認識",
+      "note": "調音共調を音韻特徴束でモデル化。GMM-HMM一般系の専用構成。",
+      "source_urls": [
+        "https://publikationen.bibliothek.kit.edu/1000026321"
+      ],
+      "verification": "著者機関の原著要旨",
+      "id": "SL103",
+      "previous_id": null,
+      "added_this_expansion": true,
+      "family": "筋電専用システム・系列認識・音声生成",
+      "evidence_tier": "筋電研究"
+    },
+    {
+      "name": "Triphone＋SGMM＋MLLR（Meltzner系）",
+      "category": "筋電専用研究",
+      "evidence": "無声筋電",
+      "input": "MFCC・HLDA・顔首筋電",
+      "task": "連続フレーズ認識",
+      "note": "Subspace GMMと話者適応を含む2018年構成。",
+      "source_urls": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6168082/"
+      ],
+      "verification": "原著本文",
+      "id": "SL104",
+      "previous_id": null,
+      "added_this_expansion": true,
+      "family": "筋電専用システム・系列認識・音声生成",
+      "evidence_tier": "筋電研究"
+    },
+    {
+      "name": "GMM mapping＋MLPG＋GV ETS",
+      "category": "筋電専用研究",
+      "evidence": "有声を含む筋電",
+      "input": "EMG特徴→音響特徴",
+      "task": "音声合成",
+      "note": "2009年の声質変換に基づくモデル。分類用GMMとは出力が異なる。",
+      "source_urls": [
+        "https://www.isca-archive.org/interspeech_2009/toth09_interspeech.pdf"
+      ],
+      "verification": "原著本文",
+      "id": "SL105",
+      "previous_id": null,
+      "added_this_expansion": true,
+      "family": "筋電専用システム・系列認識・音声生成",
+      "evidence_tier": "筋電研究"
+    },
+    {
+      "name": "EMG–audio Unit Selection",
+      "category": "筋電専用研究",
+      "evidence": "主に有声筋電",
+      "input": "対応するEMG・音声unit辞書",
+      "task": "音声合成",
+      "note": "2014年。学習済みNNに限らない検索・連結型。",
+      "source_urls": [
+        "https://www.isca-archive.org/interspeech_2014/zahner14_interspeech.pdf"
+      ],
+      "verification": "原著本文",
+      "id": "SL106",
+      "previous_id": null,
+      "added_this_expansion": true,
+      "family": "筋電専用システム・系列認識・音声生成",
+      "evidence_tier": "筋電研究"
+    },
+    {
+      "name": "Clustered Unit Selection ETS",
+      "category": "筋電専用研究",
+      "evidence": "主に有声筋電",
+      "input": "クラスタ化unit辞書",
+      "task": "音声合成",
+      "note": "2015年のunit selection改良。前項の発展型。",
+      "source_urls": [
+        "https://www.isca-archive.org/interspeech_2015/diener15_interspeech.pdf"
+      ],
+      "verification": "原著本文",
+      "id": "SL107",
+      "previous_id": null,
+      "added_this_expansion": true,
+      "family": "筋電専用システム・系列認識・音声生成",
+      "evidence_tier": "筋電研究"
+    },
+    {
+      "name": "Speaking Without Sound（EMG＋顔画像）",
+      "category": "複合センサ研究",
+      "evidence": "筋電＋画像",
+      "input": "silent EMG＋顔画像の話者表現",
+      "task": "音声合成",
+      "note": "内容は筋電、音色は顔画像。画像だけで内容を認識する方式ではない。",
+      "source_urls": [
+        "https://arxiv.org/abs/2602.01879"
+      ],
+      "verification": "原著要旨・本文抜粋",
+      "id": "SL108",
+      "previous_id": null,
+      "added_this_expansion": true,
+      "family": "複合センサ・耳周囲信号",
+      "evidence_tier": "複合センサ等"
+    },
+    {
+      "name": "ConVbi ensemble",
+      "category": "筋電専用研究",
+      "evidence": "無声筋電",
+      "input": "Xception特徴＋CNN/BiLSTM",
+      "task": "Hindi固定単語",
+      "note": "分類後の音声化を含む系。自由文合成と区別。",
+      "source_urls": [
+        "https://www.sciencedirect.com/science/article/abs/pii/S1746809425008973"
+      ],
+      "verification": "原著要旨・本文抜粋",
+      "id": "SL109",
+      "previous_id": null,
+      "added_this_expansion": true,
+      "family": "筋電専用システム・系列認識・音声生成",
+      "evidence_tier": "筋電研究"
+    },
+    {
+      "name": "Conformal prediction＋BiLSTM",
+      "category": "筋電専用研究",
+      "evidence": "筋電音声研究",
+      "input": "筋電スペクトログラム",
+      "task": "分類・予測集合",
+      "note": "2021年。点予測だけでなく不確実性の出力を扱う。",
+      "source_urls": [
+        "https://www.sciencedirect.com/science/article/abs/pii/S092523122100391X"
+      ],
+      "verification": "原著要旨・本文抜粋",
+      "id": "SL110",
+      "previous_id": null,
+      "added_this_expansion": true,
+      "family": "筋電専用システム・系列認識・音声生成",
+      "evidence_tier": "筋電研究"
+    },
+    {
+      "name": "Articulatory-feature CNN–Transformer ETS",
+      "category": "筋電専用研究",
+      "evidence": "有声筋電",
+      "input": "筋電→EMA・F0・loudness",
+      "task": "調音特徴・音声合成",
+      "note": "2025年。中間特徴を調音に対応づける。",
+      "source_urls": [
+        "https://www.isca-archive.org/interspeech_2025/lee25d_interspeech.pdf"
+      ],
+      "verification": "原著本文",
+      "id": "SL111",
+      "previous_id": null,
+      "added_this_expansion": true,
+      "family": "筋電専用システム・系列認識・音声生成",
+      "evidence_tier": "筋電研究"
+    },
+    {
+      "name": "ReSSint multi-speaker Transformer ETS",
+      "category": "筋電専用研究",
+      "evidence": "有声・無声筋電",
+      "input": "スペイン語の複数話者筋電",
+      "task": "音声合成",
+      "note": "話者IDベクトルと単一・複数話者学習の比較。",
+      "source_urls": [
+        "https://www.isca-archive.org/iberspeech_2024/delblanco24_iberspeech.pdf"
+      ],
+      "verification": "原著本文",
+      "id": "SL112",
+      "previous_id": null,
+      "added_this_expansion": true,
+      "family": "筋電専用システム・系列認識・音声生成",
+      "evidence_tier": "筋電研究"
+    },
+    {
+      "name": "Uncertainty-aware transduction＋VI vocoder",
+      "category": "筋電専用研究",
+      "evidence": "無声筋電",
+      "input": "sEMG・音声目標",
+      "task": "音声合成・少数例適応",
+      "note": "変分推論を含む2026年研究。既存encoder変更とvocoder変更を区別。",
+      "source_urls": [
+        "https://www.sciencedirect.com/science/article/abs/pii/S174680942501211X"
+      ],
+      "verification": "原著要旨・本文抜粋",
+      "id": "SL113",
+      "previous_id": null,
+      "added_this_expansion": true,
+      "family": "筋電専用システム・系列認識・音声生成",
+      "evidence_tier": "筋電研究"
+    },
+    {
+      "name": "CS-ETS（Samba encoder）",
+      "category": "筋電専用研究",
+      "evidence": "筋電音声研究",
+      "input": "筋電系列",
+      "task": "音声合成",
+      "note": "状態空間・attention系encoderとchaos着想の損失。2026プレプリント。",
+      "source_urls": [
+        "https://arxiv.org/abs/2607.18629"
+      ],
+      "verification": "原著要旨・本文抜粋",
+      "id": "SL114",
+      "previous_id": null,
+      "added_this_expansion": true,
+      "family": "筋電専用システム・系列認識・音声生成",
+      "evidence_tier": "筋電研究"
+    },
+    {
+      "name": "MUTE HMM system",
+      "category": "筋電専用研究",
+      "evidence": "無声筋電",
+      "input": "無線の顔・首筋電",
+      "task": "定型語彙の連続認識",
+      "note": "2013年Android実装。2017–2018年Meltzner系と研究系列が重なる。",
+      "source_urls": [
+        "https://www.isca-archive.org/interspeech_2013/meltzner13_interspeech.html"
+      ],
+      "verification": "原著要旨",
+      "id": "SL115",
+      "previous_id": null,
+      "added_this_expansion": true,
+      "family": "筋電専用システム・系列認識・音声生成",
+      "evidence_tier": "筋電研究"
+    },
+    {
+      "name": "Hybrid EEG–EMG dual Seq2Seq",
+      "category": "複合センサ研究",
+      "evidence": "筋電＋EEG",
+      "input": "EEG・EMGの別encoder",
+      "task": "音声合成",
+      "note": "2023年。決定段階の融合とmulti-task。",
+      "source_urls": [
+        "https://www.isca-archive.org/interspeech_2023/li23l_interspeech.pdf"
+      ],
+      "verification": "原著本文",
+      "id": "SL116",
+      "previous_id": null,
+      "added_this_expansion": true,
+      "family": "複合センサ・耳周囲信号",
+      "evidence_tier": "複合センサ等"
+    },
+    {
+      "name": "MultiRocket–Hydra",
+      "category": "時系列分類の追加",
+      "evidence": "汎用・筋電未検証",
+      "input": "系列（単変量／多変量の対応は実装ごとに確認が必要）",
+      "task": "系列分類",
+      "note": "2種類の畳み込み変換を統合。既存の単独モデルとは別の複合構成。",
+      "source_urls": [
+        "https://www.aeon-toolkit.org/en/stable/api_reference/classification.html"
+      ],
+      "verification": "公式API・モデル一覧",
+      "id": "SL117",
+      "previous_id": null,
+      "added_this_expansion": true,
+      "family": "時系列の距離・辞書・区間・特徴分類",
+      "evidence_tier": "汎用・転用"
+    },
+    {
+      "name": "cBOSS",
+      "category": "時系列分類の追加",
+      "evidence": "汎用・筋電未検証",
+      "input": "系列（単変量／多変量の対応は実装ごとに確認が必要）",
+      "task": "系列分類",
+      "note": "計算予算を制限したBOSSアンサンブル。BOSS系の変種。",
+      "source_urls": [
+        "https://www.aeon-toolkit.org/en/stable/api_reference/classification.html"
+      ],
+      "verification": "公式API・モデル一覧",
+      "id": "SL118",
+      "previous_id": null,
+      "added_this_expansion": true,
+      "family": "時系列の距離・辞書・区間・特徴分類",
+      "evidence_tier": "汎用・転用"
+    },
+    {
+      "name": "MrSEQL",
+      "category": "時系列分類の追加",
+      "evidence": "汎用・筋電未検証",
+      "input": "系列（単変量／多変量の対応は実装ごとに確認が必要）",
+      "task": "系列分類",
+      "note": "複数の記号表現から系列を学習。",
+      "source_urls": [
+        "https://www.aeon-toolkit.org/en/stable/api_reference/classification.html"
+      ],
+      "verification": "公式API・モデル一覧",
+      "id": "SL119",
+      "previous_id": null,
+      "added_this_expansion": true,
+      "family": "時系列の距離・辞書・区間・特徴分類",
+      "evidence_tier": "汎用・転用"
+    },
+    {
+      "name": "MrSQM",
+      "category": "時系列分類の追加",
+      "evidence": "汎用・筋電未検証",
+      "input": "系列（単変量／多変量の対応は実装ごとに確認が必要）",
+      "task": "系列分類",
+      "note": "複数表現の部分系列を採掘。",
+      "source_urls": [
+        "https://www.aeon-toolkit.org/en/stable/api_reference/classification.html"
+      ],
+      "verification": "公式API・モデル一覧",
+      "id": "SL120",
+      "previous_id": null,
+      "added_this_expansion": true,
+      "family": "時系列の距離・辞書・区間・特徴分類",
+      "evidence_tier": "汎用・転用"
+    },
+    {
+      "name": "REDCOMETS",
+      "category": "時系列分類の追加",
+      "evidence": "汎用・筋電未検証",
+      "input": "系列（単変量／多変量の対応は実装ごとに確認が必要）",
+      "task": "系列分類",
+      "note": "多変量系列の記号・画像表現を利用する系。",
+      "source_urls": [
+        "https://www.aeon-toolkit.org/en/stable/api_reference/classification.html"
+      ],
+      "verification": "公式API・モデル一覧",
+      "id": "SL121",
+      "previous_id": null,
+      "added_this_expansion": true,
+      "family": "時系列の距離・辞書・区間・特徴分類",
+      "evidence_tier": "汎用・転用"
+    },
+    {
+      "name": "WEASEL",
+      "category": "時系列分類の追加",
+      "evidence": "汎用・筋電未検証",
+      "input": "系列（単変量／多変量の対応は実装ごとに確認が必要）",
+      "task": "系列分類",
+      "note": "MUSEの元となる辞書型分類。単変量から4chへの設計が必要。",
+      "source_urls": [
+        "https://www.aeon-toolkit.org/en/stable/api_reference/classification.html"
+      ],
+      "verification": "公式API・モデル一覧",
+      "id": "SL122",
+      "previous_id": null,
+      "added_this_expansion": true,
+      "family": "時系列の距離・辞書・区間・特徴分類",
+      "evidence_tier": "汎用・転用"
+    },
+    {
+      "name": "WEASEL 2.0",
+      "category": "時系列分類の追加",
+      "evidence": "汎用・筋電未検証",
+      "input": "系列（単変量／多変量の対応は実装ごとに確認が必要）",
+      "task": "系列分類",
+      "note": "WEASELの改良版。同じ研究系列として扱う。",
+      "source_urls": [
+        "https://www.aeon-toolkit.org/en/stable/api_reference/classification.html"
+      ],
+      "verification": "公式API・モデル一覧",
+      "id": "SL123",
+      "previous_id": null,
+      "added_this_expansion": true,
+      "family": "時系列の距離・辞書・区間・特徴分類",
+      "evidence_tier": "汎用・転用"
+    },
+    {
+      "name": "Elastic Ensemble",
+      "category": "時系列分類の追加",
+      "evidence": "汎用・筋電未検証",
+      "input": "系列（単変量／多変量の対応は実装ごとに確認が必要）",
+      "task": "系列分類",
+      "note": "異なるelastic distance分類器を集約。",
+      "source_urls": [
+        "https://www.aeon-toolkit.org/en/stable/api_reference/classification.html"
+      ],
+      "verification": "公式API・モデル一覧",
+      "id": "SL124",
+      "previous_id": null,
+      "added_this_expansion": true,
+      "family": "時系列の距離・辞書・区間・特徴分類",
+      "evidence_tier": "汎用・転用"
+    },
+    {
+      "name": "Proximity Forest",
+      "category": "時系列分類の追加",
+      "evidence": "汎用・筋電未検証",
+      "input": "系列（単変量／多変量の対応は実装ごとに確認が必要）",
+      "task": "系列分類",
+      "note": "系列間距離を使う森林。",
+      "source_urls": [
+        "https://www.aeon-toolkit.org/en/stable/api_reference/classification.html"
+      ],
+      "verification": "公式API・モデル一覧",
+      "id": "SL125",
+      "previous_id": null,
+      "added_this_expansion": true,
+      "family": "時系列の距離・辞書・区間・特徴分類",
+      "evidence_tier": "汎用・転用"
+    },
+    {
+      "name": "Proximity Tree",
+      "category": "時系列分類の追加",
+      "evidence": "汎用・筋電未検証",
+      "input": "系列（単変量／多変量の対応は実装ごとに確認が必要）",
+      "task": "系列分類",
+      "note": "距離に基づく木。森林の構成要素でもある。",
+      "source_urls": [
+        "https://www.aeon-toolkit.org/en/stable/api_reference/classification.html"
+      ],
+      "verification": "公式API・モデル一覧",
+      "id": "SL126",
+      "previous_id": null,
+      "added_this_expansion": true,
+      "family": "時系列の距離・辞書・区間・特徴分類",
+      "evidence_tier": "汎用・転用"
+    },
+    {
+      "name": "FreshPRINCE",
+      "category": "時系列分類の追加",
+      "evidence": "汎用・筋電未検証",
+      "input": "系列（単変量／多変量の対応は実装ごとに確認が必要）",
+      "task": "系列分類",
+      "note": "自動特徴抽出とRotation Forestを結合。",
+      "source_urls": [
+        "https://www.aeon-toolkit.org/en/stable/api_reference/classification.html"
+      ],
+      "verification": "公式API・モデル一覧",
+      "id": "SL127",
+      "previous_id": null,
+      "added_this_expansion": true,
+      "family": "時系列の距離・辞書・区間・特徴分類",
+      "evidence_tier": "汎用・転用"
+    },
+    {
+      "name": "Signature Classifier",
+      "category": "時系列分類の追加",
+      "evidence": "汎用・筋電未検証",
+      "input": "系列（単変量／多変量の対応は実装ごとに確認が必要）",
+      "task": "系列分類",
+      "note": "系列のsignature特徴を分類器に渡す。特徴＋モデルの構成。",
+      "source_urls": [
+        "https://www.aeon-toolkit.org/en/stable/api_reference/classification.html"
+      ],
+      "verification": "公式API・モデル一覧",
+      "id": "SL128",
+      "previous_id": null,
+      "added_this_expansion": true,
+      "family": "時系列の距離・辞書・区間・特徴分類",
+      "evidence_tier": "汎用・転用"
+    },
+    {
+      "name": "TDMVDC Classifier",
+      "category": "時系列分類の追加",
+      "evidence": "汎用・筋電未検証",
+      "input": "系列（単変量／多変量の対応は実装ごとに確認が必要）",
+      "task": "系列分類",
+      "note": "tracking differentiator由来の多視点特徴を利用。公式一覧の確認まで。",
+      "source_urls": [
+        "https://www.aeon-toolkit.org/en/stable/api_reference/classification.html"
+      ],
+      "verification": "公式API・モデル一覧",
+      "id": "SL129",
+      "previous_id": null,
+      "added_this_expansion": true,
+      "family": "時系列の距離・辞書・区間・特徴分類",
+      "evidence_tier": "汎用・転用"
+    },
+    {
+      "name": "HIVE-COTE 1",
+      "category": "時系列分類の追加",
+      "evidence": "汎用・筋電未検証",
+      "input": "系列（単変量／多変量の対応は実装ごとに確認が必要）",
+      "task": "系列分類",
+      "note": "既存HC2の前世代。バージョン系列を明示して保持。",
+      "source_urls": [
+        "https://www.aeon-toolkit.org/en/stable/api_reference/classification.html"
+      ],
+      "verification": "公式API・モデル一覧",
+      "id": "SL130",
+      "previous_id": null,
+      "added_this_expansion": true,
+      "family": "時系列の距離・辞書・区間・特徴分類",
+      "evidence_tier": "汎用・転用"
+    },
+    {
+      "name": "RIST",
+      "category": "時系列分類の追加",
+      "evidence": "汎用・筋電未検証",
+      "input": "系列（単変量／多変量の対応は実装ごとに確認が必要）",
+      "task": "系列分類",
+      "note": "ランダム区間とshapeletの変換を組み合わせる。",
+      "source_urls": [
+        "https://www.aeon-toolkit.org/en/stable/api_reference/classification.html"
+      ],
+      "verification": "公式API・モデル一覧",
+      "id": "SL131",
+      "previous_id": null,
+      "added_this_expansion": true,
+      "family": "時系列の距離・辞書・区間・特徴分類",
+      "evidence_tier": "汎用・転用"
+    },
+    {
+      "name": "QUANT",
+      "category": "時系列分類の追加",
+      "evidence": "汎用・筋電未検証",
+      "input": "系列（単変量／多変量の対応は実装ごとに確認が必要）",
+      "task": "系列分類",
+      "note": "区間分位点を利用する分類。",
+      "source_urls": [
+        "https://www.aeon-toolkit.org/en/stable/api_reference/classification.html"
+      ],
+      "verification": "公式API・モデル一覧",
+      "id": "SL132",
+      "previous_id": null,
+      "added_this_expansion": true,
+      "family": "時系列の距離・辞書・区間・特徴分類",
+      "evidence_tier": "汎用・転用"
+    },
+    {
+      "name": "RISE",
+      "category": "時系列分類の追加",
+      "evidence": "汎用・筋電未検証",
+      "input": "系列（単変量／多変量の対応は実装ごとに確認が必要）",
+      "task": "系列分類",
+      "note": "ランダム区間のスペクトル特徴を集約。",
+      "source_urls": [
+        "https://www.aeon-toolkit.org/en/stable/api_reference/classification.html"
+      ],
+      "verification": "公式API・モデル一覧",
+      "id": "SL133",
+      "previous_id": null,
+      "added_this_expansion": true,
+      "family": "時系列の距離・辞書・区間・特徴分類",
+      "evidence_tier": "汎用・転用"
+    },
+    {
+      "name": "RSTSF",
+      "category": "時系列分類の追加",
+      "evidence": "汎用・筋電未検証",
+      "input": "系列（単変量／多変量の対応は実装ごとに確認が必要）",
+      "task": "系列分類",
+      "note": "ランダム化した教師あり区間森林。",
+      "source_urls": [
+        "https://www.aeon-toolkit.org/en/stable/api_reference/classification.html"
+      ],
+      "verification": "公式API・モデル一覧",
+      "id": "SL134",
+      "previous_id": null,
+      "added_this_expansion": true,
+      "family": "時系列の距離・辞書・区間・特徴分類",
+      "evidence_tier": "汎用・転用"
+    },
+    {
+      "name": "STSF",
+      "category": "時系列分類の追加",
+      "evidence": "汎用・筋電未検証",
+      "input": "系列（単変量／多変量の対応は実装ごとに確認が必要）",
+      "task": "系列分類",
+      "note": "教師あり時間区間選択を使う森林。",
+      "source_urls": [
+        "https://www.aeon-toolkit.org/en/stable/api_reference/classification.html"
+      ],
+      "verification": "公式API・モデル一覧",
+      "id": "SL135",
+      "previous_id": null,
+      "added_this_expansion": true,
+      "family": "時系列の距離・辞書・区間・特徴分類",
+      "evidence_tier": "汎用・転用"
+    },
+    {
+      "name": "RDST",
+      "category": "時系列分類の追加",
+      "evidence": "汎用・筋電未検証",
+      "input": "系列（単変量／多変量の対応は実装ごとに確認が必要）",
+      "task": "系列分類",
+      "note": "ランダムなdilated shapelet変換。",
+      "source_urls": [
+        "https://www.aeon-toolkit.org/en/stable/api_reference/classification.html"
+      ],
+      "verification": "公式API・モデル一覧",
+      "id": "SL136",
+      "previous_id": null,
+      "added_this_expansion": true,
+      "family": "時系列の距離・辞書・区間・特徴分類",
+      "evidence_tier": "汎用・転用"
+    },
+    {
+      "name": "SAST",
+      "category": "時系列分類の追加",
+      "evidence": "汎用・筋電未検証",
+      "input": "系列（単変量／多変量の対応は実装ごとに確認が必要）",
+      "task": "系列分類",
+      "note": "scalableなshapelet変換と分類器。",
+      "source_urls": [
+        "https://www.aeon-toolkit.org/en/stable/api_reference/classification.html"
+      ],
+      "verification": "公式API・モデル一覧",
+      "id": "SL137",
+      "previous_id": null,
+      "added_this_expansion": true,
+      "family": "時系列の距離・辞書・区間・特徴分類",
+      "evidence_tier": "汎用・転用"
+    },
+    {
+      "name": "RSAST",
+      "category": "時系列分類の追加",
+      "evidence": "汎用・筋電未検証",
+      "input": "系列（単変量／多変量の対応は実装ごとに確認が必要）",
+      "task": "系列分類",
+      "note": "SASTをランダム化した系列。",
+      "source_urls": [
+        "https://www.aeon-toolkit.org/en/stable/api_reference/classification.html"
+      ],
+      "verification": "公式API・モデル一覧",
+      "id": "SL138",
+      "previous_id": null,
+      "added_this_expansion": true,
+      "family": "時系列の距離・辞書・区間・特徴分類",
+      "evidence_tier": "汎用・転用"
+    },
+    {
+      "name": "Shapelet Transform Classifier",
+      "category": "時系列分類の追加",
+      "evidence": "汎用・筋電未検証",
+      "input": "系列（単変量／多変量の対応は実装ごとに確認が必要）",
+      "task": "系列分類",
+      "note": "距離特徴へ変換して分類。既存Learning Shapeletsとは探索方法が異なる。",
+      "source_urls": [
+        "https://www.aeon-toolkit.org/en/stable/api_reference/classification.html"
+      ],
+      "verification": "公式API・モデル一覧",
+      "id": "SL139",
+      "previous_id": null,
+      "added_this_expansion": true,
+      "family": "時系列の距離・辞書・区間・特徴分類",
+      "evidence_tier": "汎用・転用"
+    },
+    {
+      "name": "Rotation Forest",
+      "category": "時系列分類の追加",
+      "evidence": "汎用・筋電未検証",
+      "input": "時系列から抽出した特徴ベクトル",
+      "task": "系列分類",
+      "note": "特徴の回転と木の集約。特徴ベクトルにも適用可能。",
+      "source_urls": [
+        "https://www.aeon-toolkit.org/en/stable/api_reference/classification.html"
+      ],
+      "verification": "公式API・モデル一覧",
+      "id": "SL140",
+      "previous_id": null,
+      "added_this_expansion": true,
+      "family": "時系列の距離・辞書・区間・特徴分類",
+      "evidence_tier": "汎用・転用"
+    },
+    {
+      "name": "TEASER",
+      "category": "時系列分類の追加",
+      "evidence": "汎用・筋電未検証",
+      "input": "系列（単変量／多変量の対応は実装ごとに確認が必要）",
+      "task": "系列分類",
+      "note": "部分系列から早期判断する二段階構成。全窓分類と遅延を比較できる。",
+      "source_urls": [
+        "https://www.aeon-toolkit.org/en/stable/api_reference/classification.html"
+      ],
+      "verification": "公式API・モデル一覧",
+      "id": "SL141",
+      "previous_id": null,
+      "added_this_expansion": true,
+      "family": "時系列の距離・辞書・区間・特徴分類",
+      "evidence_tier": "汎用・転用"
+    },
+    {
+      "name": "ADTW＋kNN",
+      "category": "時系列距離＋近傍分類",
+      "evidence": "汎用・筋電未検証",
+      "input": "筋電の包絡・短時間特徴の系列",
+      "task": "系列分類",
+      "note": "時間の伸縮に罰則を設ける。",
+      "source_urls": [
+        "https://www.aeon-toolkit.org/en/stable/api_reference/distances.html"
+      ],
+      "verification": "公式API・モデル一覧",
+      "id": "SL142",
+      "previous_id": null,
+      "added_this_expansion": true,
+      "family": "時系列の距離・辞書・区間・特徴分類",
+      "evidence_tier": "汎用・転用"
+    },
+    {
+      "name": "ERP＋kNN",
+      "category": "時系列距離＋近傍分類",
+      "evidence": "汎用・筋電未検証",
+      "input": "筋電の包絡・短時間特徴の系列",
+      "task": "系列分類",
+      "note": "gapとの編集距離を用いる。",
+      "source_urls": [
+        "https://www.aeon-toolkit.org/en/stable/api_reference/distances.html"
+      ],
+      "verification": "公式API・モデル一覧",
+      "id": "SL143",
+      "previous_id": null,
+      "added_this_expansion": true,
+      "family": "時系列の距離・辞書・区間・特徴分類",
+      "evidence_tier": "汎用・転用"
+    },
+    {
+      "name": "EDR＋kNN",
+      "category": "時系列距離＋近傍分類",
+      "evidence": "汎用・筋電未検証",
+      "input": "筋電の包絡・短時間特徴の系列",
+      "task": "系列分類",
+      "note": "実数系列の編集距離。",
+      "source_urls": [
+        "https://www.aeon-toolkit.org/en/stable/api_reference/distances.html"
+      ],
+      "verification": "公式API・モデル一覧",
+      "id": "SL144",
+      "previous_id": null,
+      "added_this_expansion": true,
+      "family": "時系列の距離・辞書・区間・特徴分類",
+      "evidence_tier": "汎用・転用"
+    },
+    {
+      "name": "LCSS＋kNN",
+      "category": "時系列距離＋近傍分類",
+      "evidence": "汎用・筋電未検証",
+      "input": "筋電の包絡・短時間特徴の系列",
+      "task": "系列分類",
+      "note": "共通部分系列に基づく類似度。",
+      "source_urls": [
+        "https://www.aeon-toolkit.org/en/stable/api_reference/distances.html"
+      ],
+      "verification": "公式API・モデル一覧",
+      "id": "SL145",
+      "previous_id": null,
+      "added_this_expansion": true,
+      "family": "時系列の距離・辞書・区間・特徴分類",
+      "evidence_tier": "汎用・転用"
+    },
+    {
+      "name": "MSM＋kNN",
+      "category": "時系列距離＋近傍分類",
+      "evidence": "汎用・筋電未検証",
+      "input": "筋電の包絡・短時間特徴の系列",
+      "task": "系列分類",
+      "note": "move・split・mergeの編集操作。",
+      "source_urls": [
+        "https://www.aeon-toolkit.org/en/stable/api_reference/distances.html"
+      ],
+      "verification": "公式API・モデル一覧",
+      "id": "SL146",
+      "previous_id": null,
+      "added_this_expansion": true,
+      "family": "時系列の距離・辞書・区間・特徴分類",
+      "evidence_tier": "汎用・転用"
+    },
+    {
+      "name": "SBD＋kNN",
+      "category": "時系列距離＋近傍分類",
+      "evidence": "汎用・筋電未検証",
+      "input": "筋電の包絡・短時間特徴の系列",
+      "task": "系列分類",
+      "note": "形に基づく距離。",
+      "source_urls": [
+        "https://www.aeon-toolkit.org/en/stable/api_reference/distances.html"
+      ],
+      "verification": "公式API・モデル一覧",
+      "id": "SL147",
+      "previous_id": null,
+      "added_this_expansion": true,
+      "family": "時系列の距離・辞書・区間・特徴分類",
+      "evidence_tier": "汎用・転用"
+    },
+    {
+      "name": "ShapeDTW＋kNN",
+      "category": "時系列距離＋近傍分類",
+      "evidence": "汎用・筋電未検証",
+      "input": "筋電の包絡・短時間特徴の系列",
+      "task": "系列分類",
+      "note": "局所形状の記述を使うDTW。",
+      "source_urls": [
+        "https://www.aeon-toolkit.org/en/stable/api_reference/distances.html"
+      ],
+      "verification": "公式API・モデル一覧",
+      "id": "SL148",
+      "previous_id": null,
+      "added_this_expansion": true,
+      "family": "時系列の距離・辞書・区間・特徴分類",
+      "evidence_tier": "汎用・転用"
+    },
+    {
+      "name": "TWE＋kNN",
+      "category": "時系列距離＋近傍分類",
+      "evidence": "汎用・筋電未検証",
+      "input": "筋電の包絡・短時間特徴の系列",
+      "task": "系列分類",
+      "note": "time warp edit距離。",
+      "source_urls": [
+        "https://www.aeon-toolkit.org/en/stable/api_reference/distances.html"
+      ],
+      "verification": "公式API・モデル一覧",
+      "id": "SL149",
+      "previous_id": null,
+      "added_this_expansion": true,
+      "family": "時系列の距離・辞書・区間・特徴分類",
+      "evidence_tier": "汎用・転用"
+    },
+    {
+      "name": "WDTW＋kNN",
+      "category": "時系列距離＋近傍分類",
+      "evidence": "汎用・筋電未検証",
+      "input": "筋電の包絡・短時間特徴の系列",
+      "task": "系列分類",
+      "note": "時間の対応差に重みを加えるDTW。",
+      "source_urls": [
+        "https://www.aeon-toolkit.org/en/stable/api_reference/distances.html"
+      ],
+      "verification": "公式API・モデル一覧",
+      "id": "SL150",
+      "previous_id": null,
+      "added_this_expansion": true,
+      "family": "時系列の距離・辞書・区間・特徴分類",
+      "evidence_tier": "汎用・転用"
+    },
+    {
+      "name": "WDDTW＋kNN",
+      "category": "時系列距離＋近傍分類",
+      "evidence": "汎用・筋電未検証",
+      "input": "筋電の包絡・短時間特徴の系列",
+      "task": "系列分類",
+      "note": "微分系列への重み付きDTW。",
+      "source_urls": [
+        "https://www.aeon-toolkit.org/en/stable/api_reference/distances.html"
+      ],
+      "verification": "公式API・モデル一覧",
+      "id": "SL151",
+      "previous_id": null,
+      "added_this_expansion": true,
+      "family": "時系列の距離・辞書・区間・特徴分類",
+      "evidence_tier": "汎用・転用"
+    },
+    {
+      "name": "FgMDM",
+      "category": "共分散・幾何学",
+      "evidence": "転用・顔筋電未検証",
+      "input": "正定値共分散行列",
+      "task": "分類",
+      "note": "geodesic filtering付きMDM。",
+      "source_urls": [
+        "https://pyriemann.readthedocs.io/en/latest/api.html"
+      ],
+      "verification": "公式API一覧",
+      "id": "SL152",
+      "previous_id": null,
+      "added_this_expansion": true,
+      "family": "共分散・Riemannian幾何",
+      "evidence_tier": "汎用・転用"
+    },
+    {
+      "name": "Riemannian kNN",
+      "category": "共分散・幾何学",
+      "evidence": "転用・顔筋電未検証",
+      "input": "正定値共分散行列",
+      "task": "分類",
+      "note": "行列間の距離で近傍分類。",
+      "source_urls": [
+        "https://pyriemann.readthedocs.io/en/latest/api.html"
+      ],
+      "verification": "公式API一覧",
+      "id": "SL153",
+      "previous_id": null,
+      "added_this_expansion": true,
+      "family": "共分散・Riemannian幾何",
+      "evidence_tier": "汎用・転用"
+    },
+    {
+      "name": "Riemannian kernel SVC",
+      "category": "共分散・幾何学",
+      "evidence": "転用・顔筋電未検証",
+      "input": "正定値共分散行列",
+      "task": "分類",
+      "note": "行列カーネルをSVMに利用。既存tangent-space SVMと異なる。",
+      "source_urls": [
+        "https://pyriemann.readthedocs.io/en/latest/api.html"
+      ],
+      "verification": "公式API一覧",
+      "id": "SL154",
+      "previous_id": null,
+      "added_this_expansion": true,
+      "family": "共分散・Riemannian幾何",
+      "evidence_tier": "汎用・転用"
+    },
+    {
+      "name": "Mean Field Classifier",
+      "category": "共分散・幾何学",
+      "evidence": "転用・顔筋電未検証",
+      "input": "正定値共分散行列",
+      "task": "分類",
+      "note": "複数の行列平均を使う分類。",
+      "source_urls": [
+        "https://pyriemann.readthedocs.io/en/latest/api.html"
+      ],
+      "verification": "公式API一覧",
+      "id": "SL155",
+      "previous_id": null,
+      "added_this_expansion": true,
+      "family": "共分散・Riemannian幾何",
+      "evidence_tier": "汎用・転用"
+    },
+    {
+      "name": "Nearest Convex Hull on SPD",
+      "category": "共分散・幾何学",
+      "evidence": "転用・顔筋電未検証",
+      "input": "正定値共分散行列",
+      "task": "分類",
+      "note": "クラスの凸包までの距離で分類。",
+      "source_urls": [
+        "https://pyriemann.readthedocs.io/en/latest/api.html"
+      ],
+      "verification": "公式API一覧",
+      "id": "SL156",
+      "previous_id": null,
+      "added_this_expansion": true,
+      "family": "共分散・Riemannian幾何",
+      "evidence_tier": "汎用・転用"
+    },
+    {
+      "name": "MDWM transfer classifier",
+      "category": "共分散・幾何学",
+      "evidence": "転用・顔筋電未検証",
+      "input": "正定値共分散行列",
+      "task": "分類",
+      "note": "複数ドメインを利用した行列平均の適応。",
+      "source_urls": [
+        "https://pyriemann.readthedocs.io/en/latest/api.html"
+      ],
+      "verification": "公式API一覧",
+      "id": "SL157",
+      "previous_id": null,
+      "added_this_expansion": true,
+      "family": "共分散・Riemannian幾何",
+      "evidence_tier": "汎用・転用"
+    },
+    {
+      "name": "LSTM-FCN",
+      "category": "ニューラル時系列の追加",
+      "evidence": "汎用・筋電未検証",
+      "input": "多ch時系列",
+      "task": "系列分類",
+      "note": "並列FCNとLSTMの定義済み構成。一般の直列CNN-LSTMと区別。",
+      "source_urls": [
+        "https://github.com/timeseriesAI/tsai"
+      ],
+      "verification": "公式モデル一覧",
+      "id": "SL158",
+      "previous_id": null,
+      "added_this_expansion": true,
+      "family": "ニューラル時系列・時間周波数画像",
+      "evidence_tier": "汎用・転用"
+    },
+    {
+      "name": "GRU-FCN",
+      "category": "ニューラル時系列の追加",
+      "evidence": "汎用・筋電未検証",
+      "input": "多ch時系列",
+      "task": "系列分類",
+      "note": "LSTM-FCNのGRU構成。",
+      "source_urls": [
+        "https://github.com/timeseriesAI/tsai"
+      ],
+      "verification": "公式モデル一覧",
+      "id": "SL159",
+      "previous_id": null,
+      "added_this_expansion": true,
+      "family": "ニューラル時系列・時間周波数画像",
+      "evidence_tier": "汎用・転用"
+    },
+    {
+      "name": "MLSTM-FCN",
+      "category": "ニューラル時系列の追加",
+      "evidence": "汎用・筋電未検証",
+      "input": "多ch時系列",
+      "task": "系列分類",
+      "note": "多変量LSTM-FCN。",
+      "source_urls": [
+        "https://github.com/timeseriesAI/tsai"
+      ],
+      "verification": "公式モデル一覧",
+      "id": "SL160",
+      "previous_id": null,
+      "added_this_expansion": true,
+      "family": "ニューラル時系列・時間周波数画像",
+      "evidence_tier": "汎用・転用"
+    },
+    {
+      "name": "mWDN",
+      "category": "ニューラル時系列の追加",
+      "evidence": "汎用・筋電未検証",
+      "input": "多ch時系列",
+      "task": "系列分類",
+      "note": "多段wavelet分解を組み込むネット。",
+      "source_urls": [
+        "https://github.com/timeseriesAI/tsai"
+      ],
+      "verification": "公式モデル一覧",
+      "id": "SL161",
+      "previous_id": null,
+      "added_this_expansion": true,
+      "family": "ニューラル時系列・時間周波数画像",
+      "evidence_tier": "汎用・転用"
+    },
+    {
+      "name": "XceptionTime",
+      "category": "ニューラル時系列の追加",
+      "evidence": "汎用・筋電未検証",
+      "input": "多ch時系列",
+      "task": "系列分類",
+      "note": "時系列向けXception型畳み込み。",
+      "source_urls": [
+        "https://github.com/timeseriesAI/tsai"
+      ],
+      "verification": "公式モデル一覧",
+      "id": "SL162",
+      "previous_id": null,
+      "added_this_expansion": true,
+      "family": "ニューラル時系列・時間周波数画像",
+      "evidence_tier": "汎用・転用"
+    },
+    {
+      "name": "ResCNN",
+      "category": "ニューラル時系列の追加",
+      "evidence": "汎用・筋電未検証",
+      "input": "多ch時系列",
+      "task": "系列分類",
+      "note": "時系列向け残差CNNの定義済み構成。",
+      "source_urls": [
+        "https://github.com/timeseriesAI/tsai"
+      ],
+      "verification": "公式モデル一覧",
+      "id": "SL163",
+      "previous_id": null,
+      "added_this_expansion": true,
+      "family": "ニューラル時系列・時間周波数画像",
+      "evidence_tier": "汎用・転用"
+    },
+    {
+      "name": "Omni-Scale CNN",
+      "category": "ニューラル時系列の追加",
+      "evidence": "汎用・筋電未検証",
+      "input": "多ch時系列",
+      "task": "系列分類",
+      "note": "複数時間スケールの受容野を扱う。",
+      "source_urls": [
+        "https://github.com/timeseriesAI/tsai"
+      ],
+      "verification": "公式モデル一覧",
+      "id": "SL164",
+      "previous_id": null,
+      "added_this_expansion": true,
+      "family": "ニューラル時系列・時間周波数画像",
+      "evidence_tier": "汎用・転用"
+    },
+    {
+      "name": "TST（Zerveas）",
+      "category": "ニューラル時系列の追加",
+      "evidence": "汎用・筋電未検証",
+      "input": "多ch時系列",
+      "task": "系列分類",
+      "note": "多変量時系列向けTransformer。既存の一般Transformerヘッド案より具体的。",
+      "source_urls": [
+        "https://github.com/timeseriesAI/tsai"
+      ],
+      "verification": "公式モデル一覧",
+      "id": "SL165",
+      "previous_id": null,
+      "added_this_expansion": true,
+      "family": "ニューラル時系列・時間周波数画像",
+      "evidence_tier": "汎用・転用"
+    },
+    {
+      "name": "TSiT",
+      "category": "ニューラル時系列の追加",
+      "evidence": "汎用・筋電未検証",
+      "input": "多ch時系列",
+      "task": "系列分類",
+      "note": "Vision Transformerを時系列へ適用。",
+      "source_urls": [
+        "https://github.com/timeseriesAI/tsai"
+      ],
+      "verification": "公式モデル一覧",
+      "id": "SL166",
+      "previous_id": null,
+      "added_this_expansion": true,
+      "family": "ニューラル時系列・時間周波数画像",
+      "evidence_tier": "汎用・転用"
+    },
+    {
+      "name": "XCM",
+      "category": "ニューラル時系列の追加",
+      "evidence": "汎用・筋電未検証",
+      "input": "多ch時系列",
+      "task": "系列分類",
+      "note": "説明可能性を意識した多変量CNN。",
+      "source_urls": [
+        "https://github.com/timeseriesAI/tsai"
+      ],
+      "verification": "公式モデル一覧",
+      "id": "SL167",
+      "previous_id": null,
+      "added_this_expansion": true,
+      "family": "ニューラル時系列・時間周波数画像",
+      "evidence_tier": "汎用・転用"
+    },
+    {
+      "name": "gMLP",
+      "category": "ニューラル時系列の追加",
+      "evidence": "汎用・筋電未検証",
+      "input": "多ch時系列",
+      "task": "系列分類",
+      "note": "gatingを持つMLPの系列への適用。",
+      "source_urls": [
+        "https://github.com/timeseriesAI/tsai"
+      ],
+      "verification": "公式モデル一覧",
+      "id": "SL168",
+      "previous_id": null,
+      "added_this_expansion": true,
+      "family": "ニューラル時系列・時間周波数画像",
+      "evidence_tier": "汎用・転用"
+    },
+    {
+      "name": "TSPerceiver",
+      "category": "ニューラル時系列の追加",
+      "evidence": "汎用・筋電未検証",
+      "input": "多ch時系列",
+      "task": "系列分類",
+      "note": "Perceiver IOを時系列へ適用。",
+      "source_urls": [
+        "https://github.com/timeseriesAI/tsai"
+      ],
+      "verification": "公式モデル一覧",
+      "id": "SL169",
+      "previous_id": null,
+      "added_this_expansion": true,
+      "family": "ニューラル時系列・時間周波数画像",
+      "evidence_tier": "汎用・転用"
+    },
+    {
+      "name": "TSSequencerPlus",
+      "category": "ニューラル時系列の追加",
+      "evidence": "汎用・筋電未検証",
+      "input": "多ch時系列",
+      "task": "系列分類",
+      "note": "Sequencer系の時系列適用。",
+      "source_urls": [
+        "https://github.com/timeseriesAI/tsai"
+      ],
+      "verification": "公式モデル一覧",
+      "id": "SL170",
+      "previous_id": null,
+      "added_this_expansion": true,
+      "family": "ニューラル時系列・時間周波数画像",
+      "evidence_tier": "汎用・転用"
+    },
+    {
+      "name": "PatchTST＋分類ヘッド",
+      "category": "ニューラル時系列の追加",
+      "evidence": "汎用・筋電未検証",
+      "input": "多ch時系列",
+      "task": "系列分類",
+      "note": "patch化モデルの転用。元の予測課題と分類課題を区別。",
+      "source_urls": [
+        "https://github.com/timeseriesAI/tsai"
+      ],
+      "verification": "公式モデル一覧",
+      "id": "SL171",
+      "previous_id": null,
+      "added_this_expansion": true,
+      "family": "ニューラル時系列・時間周波数画像",
+      "evidence_tier": "汎用・転用"
+    },
+    {
+      "name": "LSTM＋Attention",
+      "category": "ニューラル時系列の追加",
+      "evidence": "汎用・筋電未検証",
+      "input": "多ch時系列",
+      "task": "系列分類",
+      "note": "attention付き再帰構成。LSTM単独と同系統。",
+      "source_urls": [
+        "https://github.com/timeseriesAI/tsai"
+      ],
+      "verification": "公式モデル一覧",
+      "id": "SL172",
+      "previous_id": null,
+      "added_this_expansion": true,
+      "family": "ニューラル時系列・時間周波数画像",
+      "evidence_tier": "汎用・転用"
+    },
+    {
+      "name": "GRU＋Attention",
+      "category": "ニューラル時系列の追加",
+      "evidence": "汎用・筋電未検証",
+      "input": "多ch時系列",
+      "task": "系列分類",
+      "note": "attention付きGRU。",
+      "source_urls": [
+        "https://github.com/timeseriesAI/tsai"
+      ],
+      "verification": "公式モデル一覧",
+      "id": "SL173",
+      "previous_id": null,
+      "added_this_expansion": true,
+      "family": "ニューラル時系列・時間周波数画像",
+      "evidence_tier": "汎用・転用"
+    },
+    {
+      "name": "LITE／LITETime",
+      "category": "ニューラル時系列の追加",
+      "evidence": "汎用・筋電未検証",
+      "input": "多ch時系列",
+      "task": "系列分類",
+      "note": "軽量な時系列畳み込みとそのアンサンブル。1系列としてまとめる。",
+      "source_urls": [
+        "https://www.aeon-toolkit.org/en/stable/api_reference/classification.html"
+      ],
+      "verification": "公式モデル一覧",
+      "id": "SL174",
+      "previous_id": null,
+      "added_this_expansion": true,
+      "family": "ニューラル時系列・時間周波数画像",
+      "evidence_tier": "汎用・転用"
+    },
+    {
+      "name": "LITEMV／LITEMVTime",
+      "category": "ニューラル時系列の追加",
+      "evidence": "汎用・筋電未検証",
+      "input": "多ch時系列",
+      "task": "系列分類",
+      "note": "LITE系の多変量構成。同じ研究系列。",
+      "source_urls": [
+        "https://www.aeon-toolkit.org/en/stable/api_reference/classification.html"
+      ],
+      "verification": "公式モデル一覧",
+      "id": "SL175",
+      "previous_id": null,
+      "added_this_expansion": true,
+      "family": "ニューラル時系列・時間周波数画像",
+      "evidence_tier": "汎用・転用"
+    },
+    {
+      "name": "Disjoint CNN",
+      "category": "ニューラル時系列の追加",
+      "evidence": "汎用・筋電未検証",
+      "input": "多ch時系列",
+      "task": "系列分類",
+      "note": "分離した畳み込み構成。",
+      "source_urls": [
+        "https://www.aeon-toolkit.org/en/stable/api_reference/classification.html"
+      ],
+      "verification": "公式モデル一覧",
+      "id": "SL176",
+      "previous_id": null,
+      "added_this_expansion": true,
+      "family": "ニューラル時系列・時間周波数画像",
+      "evidence_tier": "汎用・転用"
+    },
+    {
+      "name": "ConvTran",
+      "category": "ニューラル時系列の追加",
+      "evidence": "汎用・筋電未検証",
+      "input": "多ch時系列",
+      "task": "系列分類",
+      "note": "位置符号化を含む畳み込みTransformer。",
+      "source_urls": [
+        "https://github.com/Navidfoumani/ConvTran"
+      ],
+      "verification": "著者公開コード",
+      "id": "SL177",
+      "previous_id": null,
+      "added_this_expansion": true,
+      "family": "ニューラル時系列・時間周波数画像",
+      "evidence_tier": "汎用・転用"
+    },
+    {
+      "name": "PatchMTSC",
+      "category": "ニューラル時系列の追加",
+      "evidence": "汎用・筋電未検証",
+      "input": "patch化した多変量時系列",
+      "task": "系列分類",
+      "note": "多変量時系列分類用patchモデル。",
+      "source_urls": [
+        "https://github.com/YanxuanWei/PatchMTSC"
+      ],
+      "verification": "著者公開コード",
+      "id": "SL178",
+      "previous_id": null,
+      "added_this_expansion": true,
+      "family": "ニューラル時系列・時間周波数画像",
+      "evidence_tier": "汎用・転用"
+    },
+    {
+      "name": "TimesNet",
+      "category": "ニューラル時系列の追加",
+      "evidence": "汎用・筋電未検証",
+      "input": "多ch時系列",
+      "task": "系列分類",
+      "note": "時間変化を2D表現へ変換。公式コードに分類課題あり。",
+      "source_urls": [
+        "https://github.com/thuml/Time-Series-Library"
+      ],
+      "verification": "公式分類スクリプト",
+      "id": "SL179",
+      "previous_id": null,
+      "added_this_expansion": true,
+      "family": "ニューラル時系列・時間周波数画像",
+      "evidence_tier": "汎用・転用"
+    },
+    {
+      "name": "S4",
+      "category": "状態空間・連続時間",
+      "evidence": "転用・顔筋電未検証",
+      "input": "多ch時系列。入力投影とheadが必要",
+      "task": "系列分類のencoder",
+      "note": "構造化状態空間モデル。",
+      "source_urls": [
+        "https://github.com/state-spaces/s4"
+      ],
+      "verification": "著者公開コード一覧",
+      "id": "SL180",
+      "previous_id": null,
+      "added_this_expansion": true,
+      "family": "状態空間・連続時間・reservoir",
+      "evidence_tier": "汎用・転用"
+    },
+    {
+      "name": "S4D",
+      "category": "状態空間・連続時間",
+      "evidence": "転用・顔筋電未検証",
+      "input": "多ch時系列。入力投影とheadが必要",
+      "task": "系列分類のencoder",
+      "note": "対角状態空間構成。",
+      "source_urls": [
+        "https://github.com/state-spaces/s4"
+      ],
+      "verification": "著者公開コード一覧",
+      "id": "SL181",
+      "previous_id": null,
+      "added_this_expansion": true,
+      "family": "状態空間・連続時間・reservoir",
+      "evidence_tier": "汎用・転用"
+    },
+    {
+      "name": "DSS",
+      "category": "状態空間・連続時間",
+      "evidence": "転用・顔筋電未検証",
+      "input": "多ch時系列。入力投影とheadが必要",
+      "task": "系列分類のencoder",
+      "note": "diagonal state space系の別構成。",
+      "source_urls": [
+        "https://github.com/state-spaces/s4"
+      ],
+      "verification": "著者公開コード一覧",
+      "id": "SL182",
+      "previous_id": null,
+      "added_this_expansion": true,
+      "family": "状態空間・連続時間・reservoir",
+      "evidence_tier": "汎用・転用"
+    },
+    {
+      "name": "LSSL",
+      "category": "状態空間・連続時間",
+      "evidence": "転用・顔筋電未検証",
+      "input": "多ch時系列。入力投影とheadが必要",
+      "task": "系列分類のencoder",
+      "note": "linear state-space layer。後段分類器と組み合わせる。",
+      "source_urls": [
+        "https://github.com/state-spaces/s4"
+      ],
+      "verification": "著者公開コード一覧",
+      "id": "SL183",
+      "previous_id": null,
+      "added_this_expansion": true,
+      "family": "状態空間・連続時間・reservoir",
+      "evidence_tier": "汎用・転用"
+    },
+    {
+      "name": "S5",
+      "category": "状態空間・連続時間",
+      "evidence": "転用・顔筋電未検証",
+      "input": "多ch時系列",
+      "task": "系列分類のencoder",
+      "note": "多入力・多出力の状態空間モデル。",
+      "source_urls": [
+        "https://github.com/lindermanlab/S5"
+      ],
+      "verification": "著者公開コード",
+      "id": "SL184",
+      "previous_id": null,
+      "added_this_expansion": true,
+      "family": "状態空間・連続時間・reservoir",
+      "evidence_tier": "汎用・転用"
+    },
+    {
+      "name": "Mamba",
+      "category": "状態空間・連続時間",
+      "evidence": "転用・顔筋電未検証",
+      "input": "多ch時系列。入力投影とheadが必要",
+      "task": "系列分類のencoder",
+      "note": "入力依存の状態空間モデル。",
+      "source_urls": [
+        "https://github.com/state-spaces/mamba"
+      ],
+      "verification": "著者公開コード",
+      "id": "SL185",
+      "previous_id": null,
+      "added_this_expansion": true,
+      "family": "状態空間・連続時間・reservoir",
+      "evidence_tier": "汎用・転用"
+    },
+    {
+      "name": "Mamba-2",
+      "category": "状態空間・連続時間",
+      "evidence": "転用・顔筋電未検証",
+      "input": "多ch時系列。入力投影とheadが必要",
+      "task": "系列分類のencoder",
+      "note": "state-space dualityに基づく改良。同一研究系列を明示。",
+      "source_urls": [
+        "https://github.com/state-spaces/mamba"
+      ],
+      "verification": "著者公開コード",
+      "id": "SL186",
+      "previous_id": null,
+      "added_this_expansion": true,
+      "family": "状態空間・連続時間・reservoir",
+      "evidence_tier": "汎用・転用"
+    },
+    {
+      "name": "MS4",
+      "category": "状態空間・連続時間",
+      "evidence": "汎用・筋電未検証",
+      "input": "多変量時系列",
+      "task": "系列分類",
+      "note": "S4Dに入力投影とch混合を加える。",
+      "source_urls": [
+        "https://arxiv.org/abs/2605.27406"
+      ],
+      "verification": "原著要旨",
+      "id": "SL187",
+      "previous_id": null,
+      "added_this_expansion": true,
+      "family": "状態空間・連続時間・reservoir",
+      "evidence_tier": "汎用・転用"
+    },
+    {
+      "name": "MS4N",
+      "category": "状態空間・連続時間",
+      "evidence": "汎用・筋電未検証",
+      "input": "多変量時系列",
+      "task": "系列分類",
+      "note": "MS4に状態正規化を加える変種。",
+      "source_urls": [
+        "https://arxiv.org/abs/2605.27406"
+      ],
+      "verification": "原著要旨",
+      "id": "SL188",
+      "previous_id": null,
+      "added_this_expansion": true,
+      "family": "状態空間・連続時間・reservoir",
+      "evidence_tier": "汎用・転用"
+    },
+    {
+      "name": "Echo State Network＋readout",
+      "category": "状態空間・連続時間",
+      "evidence": "転用・顔筋電未検証",
+      "input": "時系列",
+      "task": "系列分類の構成",
+      "note": "固定reservoirと学習するreadout。",
+      "source_urls": [
+        "https://reservoirpy.readthedocs.io/en/latest/user_guide/quickstart.html"
+      ],
+      "verification": "公式実装説明",
+      "id": "SL189",
+      "previous_id": null,
+      "added_this_expansion": true,
+      "family": "状態空間・連続時間・reservoir",
+      "evidence_tier": "汎用・転用"
+    },
+    {
+      "name": "ODE-RNN",
+      "category": "状態空間・連続時間",
+      "evidence": "転用・顔筋電未検証",
+      "input": "時刻付き系列",
+      "task": "系列分類の構成",
+      "note": "連続時間の状態遷移とRNN観測更新。",
+      "source_urls": [
+        "https://github.com/YuliaRubanova/latent_ode"
+      ],
+      "verification": "著者公開コード",
+      "id": "SL190",
+      "previous_id": null,
+      "added_this_expansion": true,
+      "family": "状態空間・連続時間・reservoir",
+      "evidence_tier": "汎用・転用"
+    },
+    {
+      "name": "Latent ODE＋分類ヘッド",
+      "category": "状態空間・連続時間",
+      "evidence": "転用・顔筋電未検証",
+      "input": "時刻付き系列",
+      "task": "系列分類の構成",
+      "note": "潜在状態の連続時間モデル。規則的な1 kHz筋電での利点は未確認。",
+      "source_urls": [
+        "https://github.com/YuliaRubanova/latent_ode"
+      ],
+      "verification": "著者公開コード",
+      "id": "SL191",
+      "previous_id": null,
+      "added_this_expansion": true,
+      "family": "状態空間・連続時間・reservoir",
+      "evidence_tier": "汎用・転用"
+    },
+    {
+      "name": "Neural CDE＋分類ヘッド",
+      "category": "状態空間・連続時間",
+      "evidence": "転用・顔筋電未検証",
+      "input": "補間された時系列",
+      "task": "系列分類の構成",
+      "note": "観測系列を制御入力とする微分方程式。",
+      "source_urls": [
+        "https://github.com/patrick-kidger/NeuralCDE"
+      ],
+      "verification": "著者公開コード",
+      "id": "SL192",
+      "previous_id": null,
+      "added_this_expansion": true,
+      "family": "状態空間・連続時間・reservoir",
+      "evidence_tier": "汎用・転用"
+    },
+    {
+      "name": "GCN＋時間encoder",
+      "category": "グラフ・スパイク",
+      "evidence": "転用・顔筋電未検証",
+      "input": "chを頂点とするグラフ＋時間encoder",
+      "task": "分類の構成",
+      "note": "ch間関係をグラフ畳み込みで扱う適用案。",
+      "source_urls": [
+        "https://pytorch-geometric.readthedocs.io/en/latest/modules/nn.html"
+      ],
+      "verification": "公式API一覧",
+      "id": "SL193",
+      "previous_id": null,
+      "added_this_expansion": true,
+      "family": "グラフ・spiking",
+      "evidence_tier": "汎用・転用"
+    },
+    {
+      "name": "GAT＋時間encoder",
+      "category": "グラフ・スパイク",
+      "evidence": "転用・顔筋電未検証",
+      "input": "chを頂点とするグラフ＋時間encoder",
+      "task": "分類の構成",
+      "note": "グラフのattentionを使う適用案。",
+      "source_urls": [
+        "https://pytorch-geometric.readthedocs.io/en/latest/modules/nn.html"
+      ],
+      "verification": "公式API一覧",
+      "id": "SL194",
+      "previous_id": null,
+      "added_this_expansion": true,
+      "family": "グラフ・spiking",
+      "evidence_tier": "汎用・転用"
+    },
+    {
+      "name": "GraphSAGE＋時間encoder",
+      "category": "グラフ・スパイク",
+      "evidence": "転用・顔筋電未検証",
+      "input": "chを頂点とするグラフ＋時間encoder",
+      "task": "分類の構成",
+      "note": "近傍集約でch関係を扱う適用案。",
+      "source_urls": [
+        "https://pytorch-geometric.readthedocs.io/en/latest/modules/nn.html"
+      ],
+      "verification": "公式API一覧",
+      "id": "SL195",
+      "previous_id": null,
+      "added_this_expansion": true,
+      "family": "グラフ・spiking",
+      "evidence_tier": "汎用・転用"
+    },
+    {
+      "name": "GIN＋時間encoder",
+      "category": "グラフ・スパイク",
+      "evidence": "転用・顔筋電未検証",
+      "input": "chを頂点とするグラフ＋時間encoder",
+      "task": "分類の構成",
+      "note": "graph isomorphism系の集約を使う適用案。",
+      "source_urls": [
+        "https://pytorch-geometric.readthedocs.io/en/latest/modules/nn.html"
+      ],
+      "verification": "公式API一覧",
+      "id": "SL196",
+      "previous_id": null,
+      "added_this_expansion": true,
+      "family": "グラフ・spiking",
+      "evidence_tier": "汎用・転用"
+    },
+    {
+      "name": "畳み込みSpiking Neural Network",
+      "category": "グラフ・スパイク",
+      "evidence": "転用・顔筋電未検証",
+      "input": "筋電からspikeへの符号化が必要",
+      "task": "分類",
+      "note": "surrogate gradient学習。一般のSELU型SNNとは別概念。",
+      "source_urls": [
+        "https://snntorch.readthedocs.io/en/latest/tutorials/tutorial_6.html"
+      ],
+      "verification": "公式チュートリアル",
+      "id": "SL197",
+      "previous_id": null,
+      "added_this_expansion": true,
+      "family": "グラフ・spiking",
+      "evidence_tier": "汎用・転用"
+    },
+    {
+      "name": "T-Loss encoder＋分類器",
+      "category": "自己教師あり・事前学習",
+      "evidence": "汎用・筋電未検証",
+      "input": "多変量系列",
+      "task": "表現学習→分類",
+      "note": "triplet損失で系列表現を学習。",
+      "source_urls": [
+        "https://github.com/White-Link/UnsupervisedScalableRepresentationLearningTimeSeries"
+      ],
+      "verification": "著者公開コード",
+      "id": "SL198",
+      "previous_id": null,
+      "added_this_expansion": true,
+      "family": "自己教師あり・時系列基盤・少数例学習",
+      "evidence_tier": "汎用・転用"
+    },
+    {
+      "name": "TNC＋分類器",
+      "category": "自己教師あり・事前学習",
+      "evidence": "汎用・筋電未検証",
+      "input": "時系列",
+      "task": "表現学習→分類",
+      "note": "時間的な近傍の対比から表現を学習。",
+      "source_urls": [
+        "https://github.com/sanatonek/TNC_representation_learning"
+      ],
+      "verification": "著者公開コード",
+      "id": "SL199",
+      "previous_id": null,
+      "added_this_expansion": true,
+      "family": "自己教師あり・時系列基盤・少数例学習",
+      "evidence_tier": "汎用・転用"
+    },
+    {
+      "name": "TS-TCC＋分類器",
+      "category": "自己教師あり・事前学習",
+      "evidence": "汎用・筋電未検証",
+      "input": "時系列の拡張ペア",
+      "task": "表現学習→分類",
+      "note": "時間・文脈のcontrastive学習。",
+      "source_urls": [
+        "https://github.com/emadeldeen24/TS-TCC"
+      ],
+      "verification": "著者公開コード",
+      "id": "SL200",
+      "previous_id": null,
+      "added_this_expansion": true,
+      "family": "自己教師あり・時系列基盤・少数例学習",
+      "evidence_tier": "汎用・転用"
+    },
+    {
+      "name": "CA-TCC＋分類器",
+      "category": "自己教師あり・事前学習",
+      "evidence": "汎用・筋電未検証",
+      "input": "ラベル付き・なし系列",
+      "task": "表現学習→分類",
+      "note": "TS-TCC系の半教師あり構成。",
+      "source_urls": [
+        "https://github.com/emadeldeen24/CA-TCC"
+      ],
+      "verification": "著者公開コード",
+      "id": "SL201",
+      "previous_id": null,
+      "added_this_expansion": true,
+      "family": "自己教師あり・時系列基盤・少数例学習",
+      "evidence_tier": "汎用・転用"
+    },
+    {
+      "name": "TF-C＋分類器",
+      "category": "自己教師あり・事前学習",
+      "evidence": "汎用・筋電未検証",
+      "input": "時間・周波数の2表現",
+      "task": "表現学習→分類",
+      "note": "time-frequency consistencyを利用。",
+      "source_urls": [
+        "https://github.com/mims-harvard/TFC-pretraining"
+      ],
+      "verification": "著者公開コード",
+      "id": "SL202",
+      "previous_id": null,
+      "added_this_expansion": true,
+      "family": "自己教師あり・時系列基盤・少数例学習",
+      "evidence_tier": "汎用・転用"
+    },
+    {
+      "name": "TimeMAE＋分類器",
+      "category": "自己教師あり・事前学習",
+      "evidence": "汎用・筋電未検証",
+      "input": "patch化時系列",
+      "task": "表現学習→分類",
+      "note": "maskした部分の表現を学習。",
+      "source_urls": [
+        "https://github.com/ustc-time-series/TimeMAE"
+      ],
+      "verification": "著者公開コード",
+      "id": "SL203",
+      "previous_id": null,
+      "added_this_expansion": true,
+      "family": "自己教師あり・時系列基盤・少数例学習",
+      "evidence_tier": "汎用・転用"
+    },
+    {
+      "name": "Ti-MAE＋分類器",
+      "category": "自己教師あり・事前学習",
+      "evidence": "汎用・筋電未検証",
+      "input": "時系列",
+      "task": "表現学習→分類",
+      "note": "point-level masked autoencoding。",
+      "source_urls": [
+        "https://arxiv.org/abs/2301.08871"
+      ],
+      "verification": "原著要旨",
+      "id": "SL204",
+      "previous_id": null,
+      "added_this_expansion": true,
+      "family": "自己教師あり・時系列基盤・少数例学習",
+      "evidence_tier": "汎用・転用"
+    },
+    {
+      "name": "SimMTM＋分類器",
+      "category": "自己教師あり・事前学習",
+      "evidence": "汎用・筋電未検証",
+      "input": "時系列",
+      "task": "表現学習→分類",
+      "note": "maskされた系列の再構成による事前学習。",
+      "source_urls": [
+        "https://github.com/thuml/SimMTM"
+      ],
+      "verification": "著者公開コード",
+      "id": "SL205",
+      "previous_id": null,
+      "added_this_expansion": true,
+      "family": "自己教師あり・時系列基盤・少数例学習",
+      "evidence_tier": "汎用・転用"
+    },
+    {
+      "name": "TimeSiam＋分類器",
+      "category": "自己教師あり・事前学習",
+      "evidence": "汎用・筋電未検証",
+      "input": "時系列ペア",
+      "task": "表現学習→分類",
+      "note": "Siamese型事前学習。",
+      "source_urls": [
+        "https://github.com/thuml/TimeSiam"
+      ],
+      "verification": "著者公開コード",
+      "id": "SL206",
+      "previous_id": null,
+      "added_this_expansion": true,
+      "family": "自己教師あり・時系列基盤・少数例学習",
+      "evidence_tier": "汎用・転用"
+    },
+    {
+      "name": "TimesURL＋分類器",
+      "category": "自己教師あり・事前学習",
+      "evidence": "汎用・筋電未検証",
+      "input": "時系列",
+      "task": "表現学習→分類",
+      "note": "contrastiveと再構成を組み合わせた系列表現。",
+      "source_urls": [
+        "https://github.com/Alrash/TimesURL"
+      ],
+      "verification": "著者公開コード",
+      "id": "SL207",
+      "previous_id": null,
+      "added_this_expansion": true,
+      "family": "自己教師あり・時系列基盤・少数例学習",
+      "evidence_tier": "汎用・転用"
+    },
+    {
+      "name": "TimeDRL＋分類器",
+      "category": "自己教師あり・事前学習",
+      "evidence": "汎用・筋電未検証",
+      "input": "多変量時系列",
+      "task": "表現学習→分類",
+      "note": "時点と系列の表現を分けて学習。",
+      "source_urls": [
+        "https://github.com/blacksnail789521/timedrl"
+      ],
+      "verification": "著者公開コード",
+      "id": "SL208",
+      "previous_id": null,
+      "added_this_expansion": true,
+      "family": "自己教師あり・時系列基盤・少数例学習",
+      "evidence_tier": "汎用・転用"
+    },
+    {
+      "name": "Mantis＋probe",
+      "category": "分類向け基盤モデル",
+      "evidence": "汎用・筋電未検証",
+      "input": "時系列",
+      "task": "系列分類",
+      "note": "凍結encoderの表現と分類器。公開論文の版で学習法に変更がある。",
+      "source_urls": [
+        "https://arxiv.org/abs/2502.15637"
+      ],
+      "verification": "原著要旨",
+      "id": "SL209",
+      "previous_id": null,
+      "added_this_expansion": true,
+      "family": "自己教師あり・時系列基盤・少数例学習",
+      "evidence_tier": "汎用・転用"
+    },
+    {
+      "name": "MantisV2＋probe",
+      "category": "分類向け基盤モデル",
+      "evidence": "汎用・筋電未検証",
+      "input": "時系列",
+      "task": "系列分類",
+      "note": "Mantis系の軽量改良encoder。Mantis+は同研究の学習変種として併記。",
+      "source_urls": [
+        "https://arxiv.org/abs/2602.17868"
+      ],
+      "verification": "原著要旨",
+      "id": "SL210",
+      "previous_id": null,
+      "added_this_expansion": true,
+      "family": "自己教師あり・時系列基盤・少数例学習",
+      "evidence_tier": "汎用・転用"
+    },
+    {
+      "name": "TS2Vec-FM＋probe",
+      "category": "分類向け基盤モデル",
+      "evidence": "汎用・筋電未検証",
+      "input": "可変長時系列",
+      "task": "系列分類",
+      "note": "2026年10月公開。TS2Vecの再利用型事前学習モデル。",
+      "source_urls": [
+        "https://arxiv.org/abs/2610.28602"
+      ],
+      "verification": "原著要旨",
+      "id": "SL211",
+      "previous_id": null,
+      "added_this_expansion": true,
+      "family": "自己教師あり・時系列基盤・少数例学習",
+      "evidence_tier": "汎用・転用"
+    },
+    {
+      "name": "RocketPFN",
+      "category": "分類向け基盤モデル",
+      "evidence": "汎用・筋電未検証",
+      "input": "ROCKET特徴＋ラベル付き参照",
+      "task": "系列分類",
+      "note": "ROCKETとTabPFNを結ぶpipeline。単独の新encoderではない。",
+      "source_urls": [
+        "https://arxiv.org/abs/2606.21786"
+      ],
+      "verification": "原著要旨",
+      "id": "SL212",
+      "previous_id": null,
+      "added_this_expansion": true,
+      "family": "自己教師あり・時系列基盤・少数例学習",
+      "evidence_tier": "汎用・転用"
+    },
+    {
+      "name": "TiCT",
+      "category": "分類向け基盤モデル",
+      "evidence": "汎用・筋電未検証",
+      "input": "主に単変量系列＋参照例",
+      "task": "系列分類",
+      "note": "合成データで事前学習したin-context分類。4chへの扱いは要設計。",
+      "source_urls": [
+        "https://arxiv.org/abs/2511.19694"
+      ],
+      "verification": "原著要旨",
+      "id": "SL213",
+      "previous_id": null,
+      "added_this_expansion": true,
+      "family": "自己教師あり・時系列基盤・少数例学習",
+      "evidence_tier": "汎用・転用"
+    },
+    {
+      "name": "TIC-FM",
+      "category": "分類向け基盤モデル",
+      "evidence": "汎用・筋電未検証",
+      "input": "系列encoder表現＋参照例",
+      "task": "系列分類",
+      "note": "adapterとlatent-memory Transformerのin-context推論。",
+      "source_urls": [
+        "https://arxiv.org/abs/2602.00620"
+      ],
+      "verification": "原著要旨",
+      "id": "SL214",
+      "previous_id": null,
+      "added_this_expansion": true,
+      "family": "自己教師あり・時系列基盤・少数例学習",
+      "evidence_tier": "汎用・転用"
+    },
+    {
+      "name": "TimEE",
+      "category": "分類向け基盤モデル",
+      "evidence": "汎用・筋電未検証",
+      "input": "系列＋ラベル付き参照",
+      "task": "系列分類",
+      "note": "end-to-endのin-context分類。",
+      "source_urls": [
+        "https://arxiv.org/abs/2607.07500"
+      ],
+      "verification": "原著要旨",
+      "id": "SL215",
+      "previous_id": null,
+      "added_this_expansion": true,
+      "family": "自己教師あり・時系列基盤・少数例学習",
+      "evidence_tier": "汎用・転用"
+    },
+    {
+      "name": "ChorusTIC",
+      "category": "分類向け基盤モデル",
+      "evidence": "汎用・筋電未検証",
+      "input": "異なるch数の多変量系列＋参照例",
+      "task": "系列分類",
+      "note": "時間・chの両方向を扱うin-contextモデル。",
+      "source_urls": [
+        "https://arxiv.org/abs/2608.24033"
+      ],
+      "verification": "原著要旨",
+      "id": "SL216",
+      "previous_id": null,
+      "added_this_expansion": true,
+      "family": "自己教師あり・時系列基盤・少数例学習",
+      "evidence_tier": "汎用・転用"
+    },
+    {
+      "name": "Tabular ResNet",
+      "category": "表形式ニューラル・基盤",
+      "evidence": "汎用・筋電未検証",
+      "input": "筋電から抽出した特徴ベクトル",
+      "task": "特徴分類",
+      "note": "残差MLP。時系列ResNetとは入力・役割が異なる。",
+      "source_urls": [
+        "https://github.com/LAMDA-Tabular/TALENT"
+      ],
+      "verification": "公式ベンチマークの実装一覧",
+      "id": "SL217",
+      "previous_id": null,
+      "added_this_expansion": true,
+      "family": "表形式ニューラル・表形式基盤",
+      "evidence_tier": "汎用・転用"
+    },
+    {
+      "name": "SELU SNN",
+      "category": "表形式ニューラル・基盤",
+      "evidence": "汎用・筋電未検証",
+      "input": "筋電から抽出した特徴ベクトル",
+      "task": "特徴分類",
+      "note": "self-normalizing NN。spiking NNではない。",
+      "source_urls": [
+        "https://github.com/LAMDA-Tabular/TALENT"
+      ],
+      "verification": "公式ベンチマークの実装一覧",
+      "id": "SL218",
+      "previous_id": null,
+      "added_this_expansion": true,
+      "family": "表形式ニューラル・表形式基盤",
+      "evidence_tier": "汎用・転用"
+    },
+    {
+      "name": "DANets",
+      "category": "表形式ニューラル・基盤",
+      "evidence": "汎用・筋電未検証",
+      "input": "筋電から抽出した特徴ベクトル",
+      "task": "特徴分類",
+      "note": "特徴をまとめるtabular構成。",
+      "source_urls": [
+        "https://github.com/LAMDA-Tabular/TALENT"
+      ],
+      "verification": "公式ベンチマークの実装一覧",
+      "id": "SL219",
+      "previous_id": null,
+      "added_this_expansion": true,
+      "family": "表形式ニューラル・表形式基盤",
+      "evidence_tier": "汎用・転用"
+    },
+    {
+      "name": "TabCaps",
+      "category": "表形式ニューラル・基盤",
+      "evidence": "汎用・筋電未検証",
+      "input": "筋電から抽出した特徴ベクトル",
+      "task": "特徴分類",
+      "note": "特徴ベクトルをcapsuleで扱う。",
+      "source_urls": [
+        "https://github.com/LAMDA-Tabular/TALENT"
+      ],
+      "verification": "公式ベンチマークの実装一覧",
+      "id": "SL220",
+      "previous_id": null,
+      "added_this_expansion": true,
+      "family": "表形式ニューラル・表形式基盤",
+      "evidence_tier": "汎用・転用"
+    },
+    {
+      "name": "DCNv2",
+      "category": "表形式ニューラル・基盤",
+      "evidence": "汎用・筋電未検証",
+      "input": "筋電から抽出した特徴ベクトル",
+      "task": "特徴分類",
+      "note": "特徴交差を明示的にモデル化。",
+      "source_urls": [
+        "https://github.com/LAMDA-Tabular/TALENT"
+      ],
+      "verification": "公式ベンチマークの実装一覧",
+      "id": "SL221",
+      "previous_id": null,
+      "added_this_expansion": true,
+      "family": "表形式ニューラル・表形式基盤",
+      "evidence_tier": "汎用・転用"
+    },
+    {
+      "name": "NODE",
+      "category": "表形式ニューラル・基盤",
+      "evidence": "汎用・筋電未検証",
+      "input": "筋電から抽出した特徴ベクトル",
+      "task": "特徴分類",
+      "note": "微分可能なoblivious tree ensemble。",
+      "source_urls": [
+        "https://github.com/LAMDA-Tabular/TALENT"
+      ],
+      "verification": "公式ベンチマークの実装一覧",
+      "id": "SL222",
+      "previous_id": null,
+      "added_this_expansion": true,
+      "family": "表形式ニューラル・表形式基盤",
+      "evidence_tier": "汎用・転用"
+    },
+    {
+      "name": "GrowNet",
+      "category": "表形式ニューラル・基盤",
+      "evidence": "汎用・筋電未検証",
+      "input": "筋電から抽出した特徴ベクトル",
+      "task": "特徴分類",
+      "note": "小型NNを逐次集約するboosting。",
+      "source_urls": [
+        "https://github.com/LAMDA-Tabular/TALENT"
+      ],
+      "verification": "公式ベンチマークの実装一覧",
+      "id": "SL223",
+      "previous_id": null,
+      "added_this_expansion": true,
+      "family": "表形式ニューラル・表形式基盤",
+      "evidence_tier": "汎用・転用"
+    },
+    {
+      "name": "TabNet",
+      "category": "表形式ニューラル・基盤",
+      "evidence": "汎用・筋電未検証",
+      "input": "筋電から抽出した特徴ベクトル",
+      "task": "特徴分類",
+      "note": "逐次attentionで特徴選択。",
+      "source_urls": [
+        "https://github.com/LAMDA-Tabular/TALENT"
+      ],
+      "verification": "公式ベンチマークの実装一覧",
+      "id": "SL224",
+      "previous_id": null,
+      "added_this_expansion": true,
+      "family": "表形式ニューラル・表形式基盤",
+      "evidence_tier": "汎用・転用"
+    },
+    {
+      "name": "TabR",
+      "category": "表形式ニューラル・基盤",
+      "evidence": "汎用・筋電未検証",
+      "input": "筋電から抽出した特徴ベクトル",
+      "task": "特徴分類",
+      "note": "学習例の検索を組み込む。",
+      "source_urls": [
+        "https://github.com/LAMDA-Tabular/TALENT"
+      ],
+      "verification": "公式ベンチマークの実装一覧",
+      "id": "SL225",
+      "previous_id": null,
+      "added_this_expansion": true,
+      "family": "表形式ニューラル・表形式基盤",
+      "evidence_tier": "汎用・転用"
+    },
+    {
+      "name": "ModernNCA",
+      "category": "表形式ニューラル・基盤",
+      "evidence": "汎用・筋電未検証",
+      "input": "筋電から抽出した特徴ベクトル",
+      "task": "特徴分類",
+      "note": "学習した距離空間で近傍を利用。",
+      "source_urls": [
+        "https://github.com/LAMDA-Tabular/TALENT"
+      ],
+      "verification": "公式ベンチマークの実装一覧",
+      "id": "SL226",
+      "previous_id": null,
+      "added_this_expansion": true,
+      "family": "表形式ニューラル・表形式基盤",
+      "evidence_tier": "汎用・転用"
+    },
+    {
+      "name": "AutoInt",
+      "category": "表形式ニューラル・基盤",
+      "evidence": "汎用・筋電未検証",
+      "input": "筋電から抽出した特徴ベクトル",
+      "task": "特徴分類",
+      "note": "特徴間attention。",
+      "source_urls": [
+        "https://github.com/LAMDA-Tabular/TALENT"
+      ],
+      "verification": "公式ベンチマークの実装一覧",
+      "id": "SL227",
+      "previous_id": null,
+      "added_this_expansion": true,
+      "family": "表形式ニューラル・表形式基盤",
+      "evidence_tier": "汎用・転用"
+    },
+    {
+      "name": "SAINT",
+      "category": "表形式ニューラル・基盤",
+      "evidence": "汎用・筋電未検証",
+      "input": "筋電から抽出した特徴ベクトル",
+      "task": "特徴分類",
+      "note": "行・列attention。",
+      "source_urls": [
+        "https://github.com/LAMDA-Tabular/TALENT"
+      ],
+      "verification": "公式ベンチマークの実装一覧",
+      "id": "SL228",
+      "previous_id": null,
+      "added_this_expansion": true,
+      "family": "表形式ニューラル・表形式基盤",
+      "evidence_tier": "汎用・転用"
+    },
+    {
+      "name": "TabTransformer",
+      "category": "表形式ニューラル・基盤",
+      "evidence": "汎用・筋電未検証",
+      "input": "筋電から抽出した特徴ベクトル",
+      "task": "特徴分類",
+      "note": "主にカテゴリ特徴の文脈化。数値のみの筋電では設計適合に注意。",
+      "source_urls": [
+        "https://github.com/LAMDA-Tabular/TALENT"
+      ],
+      "verification": "公式ベンチマークの実装一覧",
+      "id": "SL229",
+      "previous_id": null,
+      "added_this_expansion": true,
+      "family": "表形式ニューラル・表形式基盤",
+      "evidence_tier": "汎用・転用"
+    },
+    {
+      "name": "FT-Transformer",
+      "category": "表形式ニューラル・基盤",
+      "evidence": "汎用・筋電未検証",
+      "input": "筋電から抽出した特徴ベクトル",
+      "task": "特徴分類",
+      "note": "数値特徴もtoken化するTransformer。",
+      "source_urls": [
+        "https://github.com/LAMDA-Tabular/TALENT"
+      ],
+      "verification": "公式ベンチマークの実装一覧",
+      "id": "SL230",
+      "previous_id": null,
+      "added_this_expansion": true,
+      "family": "表形式ニューラル・表形式基盤",
+      "evidence_tier": "汎用・転用"
+    },
+    {
+      "name": "MLP＋TANGOS",
+      "category": "表形式ニューラル・基盤",
+      "evidence": "汎用・筋電未検証",
+      "input": "筋電から抽出した特徴ベクトル",
+      "task": "特徴分類",
+      "note": "gradient attributionに関する正則化構成。単独の新骨格ではない。",
+      "source_urls": [
+        "https://github.com/LAMDA-Tabular/TALENT"
+      ],
+      "verification": "公式ベンチマークの実装一覧",
+      "id": "SL231",
+      "previous_id": null,
+      "added_this_expansion": true,
+      "family": "表形式ニューラル・表形式基盤",
+      "evidence_tier": "汎用・転用"
+    },
+    {
+      "name": "SwitchTab",
+      "category": "表形式ニューラル・基盤",
+      "evidence": "汎用・筋電未検証",
+      "input": "筋電から抽出した特徴ベクトル",
+      "task": "特徴分類",
+      "note": "自己教師ありのencoder–decoder。",
+      "source_urls": [
+        "https://github.com/LAMDA-Tabular/TALENT"
+      ],
+      "verification": "公式ベンチマークの実装一覧",
+      "id": "SL232",
+      "previous_id": null,
+      "added_this_expansion": true,
+      "family": "表形式ニューラル・表形式基盤",
+      "evidence_tier": "汎用・転用"
+    },
+    {
+      "name": "PTaRL",
+      "category": "表形式ニューラル・基盤",
+      "evidence": "汎用・筋電未検証",
+      "input": "筋電から抽出した特徴ベクトル",
+      "task": "特徴分類",
+      "note": "prototype空間を使う学習構成。",
+      "source_urls": [
+        "https://github.com/LAMDA-Tabular/TALENT"
+      ],
+      "verification": "公式ベンチマークの実装一覧",
+      "id": "SL233",
+      "previous_id": null,
+      "added_this_expansion": true,
+      "family": "表形式ニューラル・表形式基盤",
+      "evidence_tier": "汎用・転用"
+    },
+    {
+      "name": "HyperFast",
+      "category": "表形式ニューラル・基盤",
+      "evidence": "汎用・筋電未検証",
+      "input": "筋電から抽出した特徴ベクトル",
+      "task": "特徴分類",
+      "note": "taskごとのNNをhypernetworkで生成。",
+      "source_urls": [
+        "https://github.com/LAMDA-Tabular/TALENT"
+      ],
+      "verification": "公式ベンチマークの実装一覧",
+      "id": "SL234",
+      "previous_id": null,
+      "added_this_expansion": true,
+      "family": "表形式ニューラル・表形式基盤",
+      "evidence_tier": "汎用・転用"
+    },
+    {
+      "name": "TabPTM",
+      "category": "表形式ニューラル・基盤",
+      "evidence": "汎用・筋電未検証",
+      "input": "筋電から抽出した特徴ベクトル",
+      "task": "特徴分類",
+      "note": "異なる表をmeta表現で扱う。",
+      "source_urls": [
+        "https://github.com/LAMDA-Tabular/TALENT"
+      ],
+      "verification": "公式ベンチマークの実装一覧",
+      "id": "SL235",
+      "previous_id": null,
+      "added_this_expansion": true,
+      "family": "表形式ニューラル・表形式基盤",
+      "evidence_tier": "汎用・転用"
+    },
+    {
+      "name": "BiSHop",
+      "category": "表形式ニューラル・基盤",
+      "evidence": "汎用・筋電未検証",
+      "input": "筋電から抽出した特徴ベクトル",
+      "task": "特徴分類",
+      "note": "sparse Hopfield型の表形式モデル。",
+      "source_urls": [
+        "https://github.com/LAMDA-Tabular/TALENT"
+      ],
+      "verification": "公式ベンチマークの実装一覧",
+      "id": "SL236",
+      "previous_id": null,
+      "added_this_expansion": true,
+      "family": "表形式ニューラル・表形式基盤",
+      "evidence_tier": "汎用・転用"
+    },
+    {
+      "name": "ProtoGate",
+      "category": "表形式ニューラル・基盤",
+      "evidence": "汎用・筋電未検証",
+      "input": "筋電から抽出した特徴ベクトル",
+      "task": "特徴分類",
+      "note": "高次元少数例での特徴選択・prototype学習。",
+      "source_urls": [
+        "https://github.com/LAMDA-Tabular/TALENT"
+      ],
+      "verification": "公式ベンチマークの実装一覧",
+      "id": "SL237",
+      "previous_id": null,
+      "added_this_expansion": true,
+      "family": "表形式ニューラル・表形式基盤",
+      "evidence_tier": "汎用・転用"
+    },
+    {
+      "name": "RealMLP",
+      "category": "表形式ニューラル・基盤",
+      "evidence": "汎用・筋電未検証",
+      "input": "筋電から抽出した特徴ベクトル",
+      "task": "特徴分類",
+      "note": "表形式向けに設計したMLP。",
+      "source_urls": [
+        "https://github.com/LAMDA-Tabular/TALENT"
+      ],
+      "verification": "公式ベンチマークの実装一覧",
+      "id": "SL238",
+      "previous_id": null,
+      "added_this_expansion": true,
+      "family": "表形式ニューラル・表形式基盤",
+      "evidence_tier": "汎用・転用"
+    },
+    {
+      "name": "MLP-PLR",
+      "category": "表形式ニューラル・基盤",
+      "evidence": "汎用・筋電未検証",
+      "input": "筋電から抽出した特徴ベクトル",
+      "task": "特徴分類",
+      "note": "周期的な数値埋め込みとMLP。",
+      "source_urls": [
+        "https://github.com/LAMDA-Tabular/TALENT"
+      ],
+      "verification": "公式ベンチマークの実装一覧",
+      "id": "SL239",
+      "previous_id": null,
+      "added_this_expansion": true,
+      "family": "表形式ニューラル・表形式基盤",
+      "evidence_tier": "汎用・転用"
+    },
+    {
+      "name": "ExcelFormer",
+      "category": "表形式ニューラル・基盤",
+      "evidence": "汎用・筋電未検証",
+      "input": "筋電から抽出した特徴ベクトル",
+      "task": "特徴分類",
+      "note": "表形式向けattentionの改良。",
+      "source_urls": [
+        "https://github.com/LAMDA-Tabular/TALENT"
+      ],
+      "verification": "公式ベンチマークの実装一覧",
+      "id": "SL240",
+      "previous_id": null,
+      "added_this_expansion": true,
+      "family": "表形式ニューラル・表形式基盤",
+      "evidence_tier": "汎用・転用"
+    },
+    {
+      "name": "GRANDE",
+      "category": "表形式ニューラル・基盤",
+      "evidence": "汎用・筋電未検証",
+      "input": "筋電から抽出した特徴ベクトル",
+      "task": "特徴分類",
+      "note": "軸に沿う木ensembleを勾配で学習。",
+      "source_urls": [
+        "https://github.com/LAMDA-Tabular/TALENT"
+      ],
+      "verification": "公式ベンチマークの実装一覧",
+      "id": "SL241",
+      "previous_id": null,
+      "added_this_expansion": true,
+      "family": "表形式ニューラル・表形式基盤",
+      "evidence_tier": "汎用・転用"
+    },
+    {
+      "name": "AMFormer",
+      "category": "表形式ニューラル・基盤",
+      "evidence": "汎用・筋電未検証",
+      "input": "筋電から抽出した特徴ベクトル",
+      "task": "特徴分類",
+      "note": "加算・乗算attentionを利用。",
+      "source_urls": [
+        "https://github.com/LAMDA-Tabular/TALENT"
+      ],
+      "verification": "公式ベンチマークの実装一覧",
+      "id": "SL242",
+      "previous_id": null,
+      "added_this_expansion": true,
+      "family": "表形式ニューラル・表形式基盤",
+      "evidence_tier": "汎用・転用"
+    },
+    {
+      "name": "Trompt",
+      "category": "表形式ニューラル・基盤",
+      "evidence": "汎用・筋電未検証",
+      "input": "筋電から抽出した特徴ベクトル",
+      "task": "特徴分類",
+      "note": "promptを用いた表形式学習。",
+      "source_urls": [
+        "https://github.com/LAMDA-Tabular/TALENT"
+      ],
+      "verification": "公式ベンチマークの実装一覧",
+      "id": "SL243",
+      "previous_id": null,
+      "added_this_expansion": true,
+      "family": "表形式ニューラル・表形式基盤",
+      "evidence_tier": "汎用・転用"
+    },
+    {
+      "name": "TabM",
+      "category": "表形式ニューラル・基盤",
+      "evidence": "汎用・筋電未検証",
+      "input": "筋電から抽出した特徴ベクトル",
+      "task": "特徴分類",
+      "note": "パラメータを共有するMLP ensemble。",
+      "source_urls": [
+        "https://github.com/LAMDA-Tabular/TALENT"
+      ],
+      "verification": "公式ベンチマークの実装一覧",
+      "id": "SL244",
+      "previous_id": null,
+      "added_this_expansion": true,
+      "family": "表形式ニューラル・表形式基盤",
+      "evidence_tier": "汎用・転用"
+    },
+    {
+      "name": "Mambular",
+      "category": "表形式ニューラル・基盤",
+      "evidence": "汎用・筋電未検証",
+      "input": "特徴ベクトル",
+      "task": "特徴分類",
+      "note": "表の特徴を状態空間モデルで扱う。",
+      "source_urls": [
+        "https://deeptab.readthedocs.io/en/stable/getting_started/overview.html"
+      ],
+      "verification": "公式実装一覧",
+      "id": "SL245",
+      "previous_id": null,
+      "added_this_expansion": true,
+      "family": "表形式ニューラル・表形式基盤",
+      "evidence_tier": "汎用・転用"
+    },
+    {
+      "name": "MambaTab",
+      "category": "表形式ニューラル・基盤",
+      "evidence": "汎用・筋電未検証",
+      "input": "特徴ベクトル",
+      "task": "特徴分類",
+      "note": "表形式向けMamba構成。",
+      "source_urls": [
+        "https://deeptab.readthedocs.io/en/stable/getting_started/overview.html"
+      ],
+      "verification": "公式実装一覧",
+      "id": "SL246",
+      "previous_id": null,
+      "added_this_expansion": true,
+      "family": "表形式ニューラル・表形式基盤",
+      "evidence_tier": "汎用・転用"
+    },
+    {
+      "name": "MambAttention",
+      "category": "表形式ニューラル・基盤",
+      "evidence": "汎用・筋電未検証",
+      "input": "特徴ベクトル",
+      "task": "特徴分類",
+      "note": "状態空間とattentionの複合。",
+      "source_urls": [
+        "https://deeptab.readthedocs.io/en/stable/getting_started/overview.html"
+      ],
+      "verification": "公式実装一覧",
+      "id": "SL247",
+      "previous_id": null,
+      "added_this_expansion": true,
+      "family": "表形式ニューラル・表形式基盤",
+      "evidence_tier": "汎用・転用"
+    },
+    {
+      "name": "ENODE",
+      "category": "表形式ニューラル・基盤",
+      "evidence": "汎用・筋電未検証",
+      "input": "特徴ベクトル",
+      "task": "特徴分類",
+      "note": "NODE系のensemble構成。",
+      "source_urls": [
+        "https://deeptab.readthedocs.io/en/stable/getting_started/overview.html"
+      ],
+      "verification": "公式実装一覧",
+      "id": "SL248",
+      "previous_id": null,
+      "added_this_expansion": true,
+      "family": "表形式ニューラル・表形式基盤",
+      "evidence_tier": "汎用・転用"
+    },
+    {
+      "name": "NDTF",
+      "category": "表形式ニューラル・基盤",
+      "evidence": "汎用・筋電未検証",
+      "input": "特徴ベクトル",
+      "task": "特徴分類",
+      "note": "ニューラルな木の森林。",
+      "source_urls": [
+        "https://deeptab.readthedocs.io/en/stable/getting_started/overview.html"
+      ],
+      "verification": "公式実装一覧",
+      "id": "SL249",
+      "previous_id": null,
+      "added_this_expansion": true,
+      "family": "表形式ニューラル・表形式基盤",
+      "evidence_tier": "汎用・転用"
+    },
+    {
+      "name": "TabulaRNN",
+      "category": "表形式ニューラル・基盤",
+      "evidence": "汎用・筋電未検証",
+      "input": "特徴ベクトル",
+      "task": "特徴分類",
+      "note": "特徴を再帰的に処理する表形式構成。",
+      "source_urls": [
+        "https://deeptab.readthedocs.io/en/stable/getting_started/overview.html"
+      ],
+      "verification": "公式実装一覧",
+      "id": "SL250",
+      "previous_id": null,
+      "added_this_expansion": true,
+      "family": "表形式ニューラル・表形式基盤",
+      "evidence_tier": "汎用・転用"
+    },
+    {
+      "name": "TabICL／TabICLv2",
+      "category": "表形式ニューラル・基盤",
+      "evidence": "汎用・筋電未検証",
+      "input": "特徴表＋ラベル付き参照",
+      "task": "特徴分類",
+      "note": "表形式in-context学習。版の違いは同じ系列にまとめる。",
+      "source_urls": [
+        "https://github.com/soda-inria/tabicl"
+      ],
+      "verification": "著者公開コード",
+      "id": "SL251",
+      "previous_id": null,
+      "added_this_expansion": true,
+      "family": "表形式ニューラル・表形式基盤",
+      "evidence_tier": "汎用・転用"
+    },
+    {
+      "name": "TabDPT",
+      "category": "表形式ニューラル・基盤",
+      "evidence": "汎用・筋電未検証",
+      "input": "特徴表＋参照例",
+      "task": "特徴分類",
+      "note": "実データの自己教師あり学習・検索を使う。",
+      "source_urls": [
+        "https://arxiv.org/abs/2410.18164"
+      ],
+      "verification": "原著要旨",
+      "id": "SL252",
+      "previous_id": null,
+      "added_this_expansion": true,
+      "family": "表形式ニューラル・表形式基盤",
+      "evidence_tier": "汎用・転用"
+    },
+    {
+      "name": "TabSTAR",
+      "category": "表形式ニューラル・基盤",
+      "evidence": "汎用・筋電未検証",
+      "input": "意味付きの列・テキスト特徴",
+      "task": "特徴分類",
+      "note": "テキスト特徴を含む表に重点。16個の数値だけでは強みの適合が低い候補。",
+      "source_urls": [
+        "https://arxiv.org/abs/2505.18125"
+      ],
+      "verification": "原著要旨",
+      "id": "SL253",
+      "previous_id": null,
+      "added_this_expansion": true,
+      "family": "表形式ニューラル・表形式基盤",
+      "evidence_tier": "汎用・転用"
+    },
+    {
+      "name": "Perceptron",
+      "category": "特徴量分類・学習方式の追加",
+      "evidence": "一般",
+      "input": "現行16特徴、または追加の集約特徴",
+      "task": "母音・単語の分類",
+      "note": "オンライン更新できる線形比較基準。多層MLPとは別。",
+      "source_urls": [
+        "https://scikit-learn.org/stable/modules/linear_model.html"
+      ],
+      "verification": "公式資料で構成・実装を確認。顔筋電での成績は未検証",
+      "id": "SL254",
+      "previous_id": null,
+      "added_this_expansion": true,
+      "family": "特徴量・古典分類・半教師あり学習",
+      "evidence_tier": "汎用・転用"
+    },
+    {
+      "name": "Passive-Aggressive classifier",
+      "category": "特徴量分類・学習方式の追加",
+      "evidence": "一般",
+      "input": "現行16特徴、または追加の集約特徴",
+      "task": "母音・単語の分類",
+      "note": "誤りに応じて更新する線形オンライン学習。",
+      "source_urls": [
+        "https://jmlr.org/beta/papers/v7/crammer06a.html"
+      ],
+      "verification": "原論文の書誌・要旨を確認。顔筋電は未検証",
+      "id": "SL255",
+      "previous_id": null,
+      "added_this_expansion": true,
+      "family": "特徴量・古典分類・半教師あり学習",
+      "evidence_tier": "汎用・転用"
+    },
+    {
+      "name": "Radius Neighbors classifier",
+      "category": "特徴量分類・学習方式の追加",
+      "evidence": "一般",
+      "input": "現行16特徴、または追加の集約特徴",
+      "task": "母音・単語の分類",
+      "note": "近傍の個数ではなく半径を指定。近傍なしの場合の処理が必要。",
+      "source_urls": [
+        "https://scikit-learn.org/stable/modules/neighbors.html"
+      ],
+      "verification": "公式資料で構成・実装を確認。顔筋電での成績は未検証",
+      "id": "SL256",
+      "previous_id": null,
+      "added_this_expansion": true,
+      "family": "特徴量・古典分類・半教師あり学習",
+      "evidence_tier": "汎用・転用"
+    },
+    {
+      "name": "NCA＋kNN",
+      "category": "特徴量分類・学習方式の追加",
+      "evidence": "一般",
+      "input": "現行16特徴、または追加の集約特徴",
+      "task": "母音・単語の分類",
+      "note": "距離を学習してからkNN。NCA単体を認識器とは数えない。",
+      "source_urls": [
+        "https://scikit-learn.org/stable/modules/neighbors.html"
+      ],
+      "verification": "公式資料で構成・実装を確認。顔筋電での成績は未検証",
+      "id": "SL257",
+      "previous_id": null,
+      "added_this_expansion": true,
+      "family": "特徴量・古典分類・半教師あり学習",
+      "evidence_tier": "汎用・転用"
+    },
+    {
+      "name": "Kernel Density Bayes classifier",
+      "category": "特徴量分類・学習方式の追加",
+      "evidence": "転用",
+      "input": "現行16特徴、または追加の集約特徴",
+      "task": "母音・単語の分類",
+      "note": "クラス別KDEと事前確率から判定する構成案。KDE単体は密度推定器。",
+      "source_urls": [
+        "https://scikit-learn.org/stable/modules/density.html"
+      ],
+      "verification": "公式資料で構成・実装を確認。顔筋電での成績は未検証",
+      "id": "SL258",
+      "previous_id": null,
+      "added_this_expansion": true,
+      "family": "特徴量・古典分類・半教師あり学習",
+      "evidence_tier": "汎用・転用"
+    },
+    {
+      "name": "Relevance Vector Machine",
+      "category": "特徴量分類・学習方式の追加",
+      "evidence": "一般",
+      "input": "現行16特徴、または追加の集約特徴",
+      "task": "母音・単語の分類",
+      "note": "疎なベイズ基底関数モデル。SVMと同一ではない。",
+      "source_urls": [
+        "https://www.jmlr.org/papers/volume1/tipping01a/tipping01a.pdf"
+      ],
+      "verification": "原論文の分類モデルを確認。顔筋電は未検証",
+      "id": "SL259",
+      "previous_id": null,
+      "added_this_expansion": true,
+      "family": "特徴量・古典分類・半教師あり学習",
+      "evidence_tier": "汎用・転用"
+    },
+    {
+      "name": "RBF Network",
+      "category": "特徴量分類・学習方式の追加",
+      "evidence": "一般",
+      "input": "現行16特徴、または追加の集約特徴",
+      "task": "母音・単語の分類",
+      "note": "RBF隠れ層と出力層。RBFカーネルSVMとは学習方式が異なる。",
+      "source_urls": [
+        "https://sci2s.ugr.es/keel/pdf/algorithm/articulo/1988-Broomhead-CS.pdf"
+      ],
+      "verification": "原論文の研究機関公開版を確認。顔筋電は未検証",
+      "id": "SL260",
+      "previous_id": null,
+      "added_this_expansion": true,
+      "family": "特徴量・古典分類・半教師あり学習",
+      "evidence_tier": "汎用・転用"
+    },
+    {
+      "name": "Extreme Learning Machine",
+      "category": "特徴量分類・学習方式の追加",
+      "evidence": "一般",
+      "input": "現行16特徴、または追加の集約特徴",
+      "task": "母音・単語の分類",
+      "note": "固定ランダム隠れ層と出力重みの推定。ランダム種の影響も評価する。",
+      "source_urls": [
+        "https://extreme-learning-machines.org/pdf/ELM-NC-2006.pdf"
+      ],
+      "verification": "原論文本文を確認。顔筋電は未検証",
+      "id": "SL261",
+      "previous_id": null,
+      "added_this_expansion": true,
+      "family": "特徴量・古典分類・半教師あり学習",
+      "evidence_tier": "汎用・転用"
+    },
+    {
+      "name": "KAN＋分類出力",
+      "category": "特徴量分類・学習方式の追加",
+      "evidence": "転用",
+      "input": "現行16特徴、または追加の集約特徴",
+      "task": "母音・単語の分類",
+      "note": "学習可能な一変数関数を辺に置くネットワーク。少数データで優位とは未確認。",
+      "source_urls": [
+        "https://arxiv.org/abs/2404.19756"
+      ],
+      "verification": "原論文を確認。分類出力と筋電への適用は設計が必要",
+      "id": "SL262",
+      "previous_id": null,
+      "added_this_expansion": true,
+      "family": "特徴量・古典分類・半教師あり学習",
+      "evidence_tier": "汎用・転用"
+    },
+    {
+      "name": "Explainable Boosting Machine",
+      "category": "特徴量分類・学習方式の追加",
+      "evidence": "一般",
+      "input": "現行16特徴、または追加の集約特徴",
+      "task": "母音・単語の分類",
+      "note": "特徴ごとの寄与を調べる比較候補。解釈しやすさと未知セッション性能は別。",
+      "source_urls": [
+        "https://interpret.ml/docs/ebm.html"
+      ],
+      "verification": "公式資料で構成・実装を確認。顔筋電での成績は未検証",
+      "id": "SL263",
+      "previous_id": null,
+      "added_this_expansion": true,
+      "family": "特徴量・古典分類・半教師あり学習",
+      "evidence_tier": "汎用・転用"
+    },
+    {
+      "name": "Bagging classifier",
+      "category": "特徴量分類・学習方式の追加",
+      "evidence": "一般",
+      "input": "現行16特徴、または追加の集約特徴",
+      "task": "母音・単語の分類",
+      "note": "基底分類器を再標本化して集約する構成。Random Forestと同義ではない。",
+      "source_urls": [
+        "https://scikit-learn.org/stable/modules/ensemble.html"
+      ],
+      "verification": "公式資料で構成・実装を確認。顔筋電での成績は未検証",
+      "id": "SL264",
+      "previous_id": null,
+      "added_this_expansion": true,
+      "family": "特徴量・古典分類・半教師あり学習",
+      "evidence_tier": "汎用・転用"
+    },
+    {
+      "name": "Soft Voting ensemble",
+      "category": "特徴量分類・学習方式の追加",
+      "evidence": "一般",
+      "input": "現行16特徴、または追加の集約特徴",
+      "task": "母音・単語の分類",
+      "note": "異なる分類器の校正済み確率を集約。個別モデルを新規原理と数え直さない。",
+      "source_urls": [
+        "https://scikit-learn.org/stable/modules/ensemble.html"
+      ],
+      "verification": "公式資料で構成・実装を確認。顔筋電での成績は未検証",
+      "id": "SL265",
+      "previous_id": null,
+      "added_this_expansion": true,
+      "family": "特徴量・古典分類・半教師あり学習",
+      "evidence_tier": "汎用・転用"
+    },
+    {
+      "name": "Stacking classifier",
+      "category": "特徴量分類・学習方式の追加",
+      "evidence": "一般",
+      "input": "現行16特徴、または追加の集約特徴",
+      "task": "母音・単語の分類",
+      "note": "検証外予測を使って結合器を学習。内外の分割が必要。",
+      "source_urls": [
+        "https://scikit-learn.org/stable/modules/ensemble.html"
+      ],
+      "verification": "公式資料で構成・実装を確認。顔筋電での成績は未検証",
+      "id": "SL266",
+      "previous_id": null,
+      "added_this_expansion": true,
+      "family": "特徴量・古典分類・半教師あり学習",
+      "evidence_tier": "汎用・転用"
+    },
+    {
+      "name": "Balanced Bagging",
+      "category": "特徴量分類・学習方式の追加",
+      "evidence": "一般",
+      "input": "現行16特徴、または追加の集約特徴",
+      "task": "母音・単語の分類",
+      "note": "不均衡対策を組み込むBagging。母音が均衡なら必須ではない。",
+      "source_urls": [
+        "https://imbalanced-learn.org/stable/ensemble.html"
+      ],
+      "verification": "公式資料で構成・実装を確認。顔筋電での成績は未検証",
+      "id": "SL267",
+      "previous_id": null,
+      "added_this_expansion": true,
+      "family": "特徴量・古典分類・半教師あり学習",
+      "evidence_tier": "汎用・転用"
+    },
+    {
+      "name": "Balanced Random Forest",
+      "category": "特徴量分類・学習方式の追加",
+      "evidence": "一般",
+      "input": "現行16特徴、または追加の集約特徴",
+      "task": "母音・単語の分類",
+      "note": "均衡化した標本で木を学習。通常RFの変種。",
+      "source_urls": [
+        "https://imbalanced-learn.org/stable/ensemble.html"
+      ],
+      "verification": "公式資料で構成・実装を確認。顔筋電での成績は未検証",
+      "id": "SL268",
+      "previous_id": null,
+      "added_this_expansion": true,
+      "family": "特徴量・古典分類・半教師あり学習",
+      "evidence_tier": "汎用・転用"
+    },
+    {
+      "name": "RUSBoost",
+      "category": "特徴量分類・学習方式の追加",
+      "evidence": "一般",
+      "input": "現行16特徴、または追加の集約特徴",
+      "task": "母音・単語の分類",
+      "note": "ランダムな多数クラス削減を組み込むBoosting。",
+      "source_urls": [
+        "https://imbalanced-learn.org/stable/ensemble.html"
+      ],
+      "verification": "公式資料で構成・実装を確認。顔筋電での成績は未検証",
+      "id": "SL269",
+      "previous_id": null,
+      "added_this_expansion": true,
+      "family": "特徴量・古典分類・半教師あり学習",
+      "evidence_tier": "汎用・転用"
+    },
+    {
+      "name": "EasyEnsemble",
+      "category": "特徴量分類・学習方式の追加",
+      "evidence": "一般",
+      "input": "現行16特徴、または追加の集約特徴",
+      "task": "母音・単語の分類",
+      "note": "多数クラスの部分集合から複数の分類器を構成。",
+      "source_urls": [
+        "https://imbalanced-learn.org/stable/ensemble.html"
+      ],
+      "verification": "公式資料で構成・実装を確認。顔筋電での成績は未検証",
+      "id": "SL270",
+      "previous_id": null,
+      "added_this_expansion": true,
+      "family": "特徴量・古典分類・半教師あり学習",
+      "evidence_tier": "汎用・転用"
+    },
+    {
+      "name": "Label Propagation",
+      "category": "特徴量分類・学習方式の追加",
+      "evidence": "一般",
+      "input": "現行16特徴、または追加の集約特徴",
+      "task": "母音・単語の分類",
+      "note": "ラベル付き・未ラベル特徴のグラフを使う。テストデータの扱いを明示する。",
+      "source_urls": [
+        "https://scikit-learn.org/stable/modules/semi_supervised.html"
+      ],
+      "verification": "公式資料で構成・実装を確認。顔筋電での成績は未検証",
+      "id": "SL271",
+      "previous_id": null,
+      "added_this_expansion": true,
+      "family": "特徴量・古典分類・半教師あり学習",
+      "evidence_tier": "汎用・転用"
+    },
+    {
+      "name": "Label Spreading",
+      "category": "特徴量分類・学習方式の追加",
+      "evidence": "一般",
+      "input": "現行16特徴、または追加の集約特徴",
+      "task": "母音・単語の分類",
+      "note": "グラフによる半教師あり学習。Label Propagationと近縁。",
+      "source_urls": [
+        "https://scikit-learn.org/stable/modules/semi_supervised.html"
+      ],
+      "verification": "公式資料で構成・実装を確認。顔筋電での成績は未検証",
+      "id": "SL272",
+      "previous_id": null,
+      "added_this_expansion": true,
+      "family": "特徴量・古典分類・半教師あり学習",
+      "evidence_tier": "汎用・転用"
+    },
+    {
+      "name": "Self-training＋基底分類器",
+      "category": "特徴量分類・学習方式の追加",
+      "evidence": "一般",
+      "input": "現行16特徴、または追加の集約特徴",
+      "task": "母音・単語の分類",
+      "note": "擬似ラベルを追加する学習構成。独立した新アーキテクチャではない。",
+      "source_urls": [
+        "https://scikit-learn.org/stable/modules/semi_supervised.html"
+      ],
+      "verification": "公式資料で構成・実装を確認。顔筋電での成績は未検証",
+      "id": "SL273",
+      "previous_id": null,
+      "added_this_expansion": true,
+      "family": "特徴量・古典分類・半教師あり学習",
+      "evidence_tier": "汎用・転用"
+    },
+    {
+      "name": "Jasper＋CTC",
+      "category": "音声認識アーキテクチャからの転用",
+      "evidence": "転用",
+      "input": "筋電の時系列特徴へ入力部を置換",
+      "task": "連続発話→文字列",
+      "note": "畳み込みの深い音声認識器。入力層とラベルを筋電用に再設計する。",
+      "source_urls": [
+        "https://docs.nvidia.com/nemo-framework/user-guide/latest/nemotoolkit/asr/models.html"
+      ],
+      "verification": "公式ASR資料を確認。顔筋電の実証ではない",
+      "id": "SL274",
+      "previous_id": null,
+      "added_this_expansion": true,
+      "family": "音声認識アーキテクチャの転用",
+      "evidence_tier": "汎用・転用"
+    },
+    {
+      "name": "QuartzNet＋CTC",
+      "category": "音声認識アーキテクチャからの転用",
+      "evidence": "転用",
+      "input": "筋電の時系列特徴へ入力部を置換",
+      "task": "連続発話→文字列",
+      "note": "Jasper系の分離畳み込み。音声の学習済み重みを生筋電へ直接適用できるとはしない。",
+      "source_urls": [
+        "https://docs.nvidia.com/nemo-framework/user-guide/latest/nemotoolkit/asr/models.html"
+      ],
+      "verification": "公式ASR資料を確認。顔筋電の実証ではない",
+      "id": "SL275",
+      "previous_id": null,
+      "added_this_expansion": true,
+      "family": "音声認識アーキテクチャの転用",
+      "evidence_tier": "汎用・転用"
+    },
+    {
+      "name": "Citrinet＋CTC",
+      "category": "音声認識アーキテクチャからの転用",
+      "evidence": "転用",
+      "input": "筋電の時系列特徴へ入力部を置換",
+      "task": "連続発話→文字列",
+      "note": "QuartzNet系、SE機構とサブワード出力。文章の筋電データが必要。",
+      "source_urls": [
+        "https://docs.nvidia.com/nemo-framework/user-guide/latest/nemotoolkit/asr/models.html"
+      ],
+      "verification": "公式ASR資料を確認。顔筋電の実証ではない",
+      "id": "SL276",
+      "previous_id": null,
+      "added_this_expansion": true,
+      "family": "音声認識アーキテクチャの転用",
+      "evidence_tier": "汎用・転用"
+    },
+    {
+      "name": "ContextNet＋Transducer",
+      "category": "音声認識アーキテクチャからの転用",
+      "evidence": "転用",
+      "input": "筋電の時系列特徴へ入力部を置換",
+      "task": "連続発話→文字列",
+      "note": "畳み込みencoderとTransducer。語彙・系列ラベルと筋電向け入力が必要。",
+      "source_urls": [
+        "https://docs.nvidia.com/nemo-framework/user-guide/latest/nemotoolkit/asr/models.html"
+      ],
+      "verification": "公式ASR資料を確認。顔筋電の実証ではない",
+      "id": "SL277",
+      "previous_id": null,
+      "added_this_expansion": true,
+      "family": "音声認識アーキテクチャの転用",
+      "evidence_tier": "汎用・転用"
+    },
+    {
+      "name": "FastConformer＋CTC／RNNT",
+      "category": "音声認識アーキテクチャからの転用",
+      "evidence": "転用",
+      "input": "筋電の時系列特徴へ入力部を置換",
+      "task": "連続発話→文字列",
+      "note": "効率化したConformer。複数デコーダを別モデルとして水増ししない。",
+      "source_urls": [
+        "https://docs.nvidia.com/nemo-framework/user-guide/latest/nemotoolkit/asr/models.html"
+      ],
+      "verification": "公式ASR資料を確認。顔筋電の実証ではない",
+      "id": "SL278",
+      "previous_id": null,
+      "added_this_expansion": true,
+      "family": "音声認識アーキテクチャの転用",
+      "evidence_tier": "汎用・転用"
+    },
+    {
+      "name": "RNN-Transducer",
+      "category": "音声認識アーキテクチャからの転用",
+      "evidence": "転用",
+      "input": "筋電の時系列特徴へ入力部を置換",
+      "task": "連続発話→文字列",
+      "note": "encoder・予測器・結合器で系列変換。損失だけを独立分類器とは扱わない。",
+      "source_urls": [
+        "https://arxiv.org/abs/1211.3711"
+      ],
+      "verification": "音声認識の原論文を確認。顔筋電は未検証",
+      "id": "SL279",
+      "previous_id": null,
+      "added_this_expansion": true,
+      "family": "音声認識アーキテクチャの転用",
+      "evidence_tier": "汎用・転用"
+    },
+    {
+      "name": "Branchformer＋系列decoder",
+      "category": "音声認識アーキテクチャからの転用",
+      "evidence": "転用",
+      "input": "筋電の時系列特徴へ入力部を置換",
+      "task": "連続発話→文字列",
+      "note": "注意とcgMLPの並列枝。4ch筋電への効果は未検証。",
+      "source_urls": [
+        "https://arxiv.org/abs/2207.02971"
+      ],
+      "verification": "音声認識の原論文を確認。顔筋電は未検証",
+      "id": "SL280",
+      "previous_id": null,
+      "added_this_expansion": true,
+      "family": "音声認識アーキテクチャの転用",
+      "evidence_tier": "汎用・転用"
+    },
+    {
+      "name": "E-Branchformer＋系列decoder",
+      "category": "音声認識アーキテクチャからの転用",
+      "evidence": "転用",
+      "input": "筋電の時系列特徴へ入力部を置換",
+      "task": "連続発話→文字列",
+      "note": "Branchformerの結合処理を改良した系列encoder。",
+      "source_urls": [
+        "https://arxiv.org/abs/2210.00077"
+      ],
+      "verification": "音声認識の原論文を確認。顔筋電は未検証",
+      "id": "SL281",
+      "previous_id": null,
+      "added_this_expansion": true,
+      "family": "音声認識アーキテクチャの転用",
+      "evidence_tier": "汎用・転用"
+    },
+    {
+      "name": "Squeezeformer＋CTC",
+      "category": "音声認識アーキテクチャからの転用",
+      "evidence": "転用",
+      "input": "筋電の時系列特徴へ入力部を置換",
+      "task": "連続発話→文字列",
+      "note": "効率を重視する音声系列encoder。筋電への転用は再学習が必要。",
+      "source_urls": [
+        "https://arxiv.org/abs/2206.00888",
+        "https://docs.nvidia.com/nemo-framework/user-guide/latest/nemotoolkit/asr/models.html"
+      ],
+      "verification": "音声認識の原論文を確認。顔筋電は未検証",
+      "id": "SL282",
+      "previous_id": null,
+      "added_this_expansion": true,
+      "family": "音声認識アーキテクチャの転用",
+      "evidence_tier": "汎用・転用"
+    },
+    {
+      "name": "Zipformer＋CTC／Transducer",
+      "category": "音声認識アーキテクチャからの転用",
+      "evidence": "転用",
+      "input": "筋電の時系列特徴へ入力部を置換",
+      "task": "連続発話→文字列",
+      "note": "複数の時間解像度で処理する音声encoder。",
+      "source_urls": [
+        "https://arxiv.org/abs/2310.11230"
+      ],
+      "verification": "音声認識の原論文を確認。顔筋電は未検証",
+      "id": "SL283",
+      "previous_id": null,
+      "added_this_expansion": true,
+      "family": "音声認識アーキテクチャの転用",
+      "evidence_tier": "汎用・転用"
+    },
+    {
+      "name": "PhonoBridge",
+      "category": "筋電専用研究",
+      "evidence": "無声筋電",
+      "input": "ch別特徴・ch融合・電極埋込み→音素",
+      "task": "開語彙の文字列認識",
+      "note": "音素をLLMで復元し、前段の誤り傾向に基づくEPGAで学習。2026年10月プレプリント。",
+      "source_urls": [
+        "https://arxiv.org/abs/2610.27678"
+      ],
+      "verification": "原著要旨",
+      "id": "SL284",
+      "previous_id": null,
+      "added_this_expansion": true,
+      "family": "筋電専用システム・系列認識・音声生成",
+      "evidence_tier": "筋電研究"
+    },
+    {
+      "name": "Heterogeneous-electrode multi-task decoder（Inoue系）",
+      "category": "複合センサ研究",
+      "evidence": "筋電＋EEG",
+      "input": "異なる電極配置・参加者・データセット",
+      "task": "日本語単語分類・他言語への転移",
+      "note": "2025年。電極構成の異なるEEG/EMGを共通処理へ結びつける。筋電単独4chとは区別。",
+      "source_urls": [
+        "https://www.isca-archive.org/interspeech_2025/inoue25b_interspeech.pdf"
+      ],
+      "verification": "原著本文",
+      "id": "SL285",
+      "previous_id": null,
+      "added_this_expansion": true,
+      "family": "複合センサ・耳周囲信号",
+      "evidence_tier": "複合センサ等"
+    },
+    {
+      "name": "NASA wavelet＋SCG neural classifier",
+      "category": "筋電専用研究",
+      "evidence": "顎下・喉の筋電",
+      "input": "complex wavelet特徴",
+      "task": "6小語彙の分類",
+      "note": "2003年。trust-region scaled conjugate gradientで学習するNN。小型MLPと同じ大分類だが、歴史的な専用構成として記録。",
+      "source_urls": [
+        "https://ntrs.nasa.gov/citations/20030018896"
+      ],
+      "verification": "研究機関公開の原著要旨",
+      "id": "SL286",
+      "previous_id": null,
+      "added_this_expansion": true,
+      "family": "筋電専用システム・系列認識・音声生成",
+      "evidence_tier": "筋電研究"
+    }
+  ]
+}

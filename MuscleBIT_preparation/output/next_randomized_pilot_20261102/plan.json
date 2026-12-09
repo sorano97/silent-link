@@ -1,0 +1,314 @@
+{
+  "purpose": "next randomized pilot",
+  "evaluation_ready": false,
+  "repetitions": 10,
+  "order": "randomized",
+  "seed": 20261102,
+  "durations_seconds": {
+    "READY": 1,
+    "SPEAK": 2,
+    "REST": 2
+  },
+  "plan": [
+    {
+      "target": "う",
+      "round_index": 1,
+      "trial_index": 1,
+      "rest_example": true
+    },
+    {
+      "target": "え",
+      "round_index": 1,
+      "trial_index": 2,
+      "rest_example": false
+    },
+    {
+      "target": "い",
+      "round_index": 1,
+      "trial_index": 3,
+      "rest_example": false
+    },
+    {
+      "target": "あ",
+      "round_index": 1,
+      "trial_index": 4,
+      "rest_example": false
+    },
+    {
+      "target": "お",
+      "round_index": 1,
+      "trial_index": 5,
+      "rest_example": false
+    },
+    {
+      "target": "い",
+      "round_index": 2,
+      "trial_index": 6,
+      "rest_example": true
+    },
+    {
+      "target": "う",
+      "round_index": 2,
+      "trial_index": 7,
+      "rest_example": false
+    },
+    {
+      "target": "お",
+      "round_index": 2,
+      "trial_index": 8,
+      "rest_example": false
+    },
+    {
+      "target": "え",
+      "round_index": 2,
+      "trial_index": 9,
+      "rest_example": false
+    },
+    {
+      "target": "あ",
+      "round_index": 2,
+      "trial_index": 10,
+      "rest_example": false
+    },
+    {
+      "target": "い",
+      "round_index": 3,
+      "trial_index": 11,
+      "rest_example": true
+    },
+    {
+      "target": "う",
+      "round_index": 3,
+      "trial_index": 12,
+      "rest_example": false
+    },
+    {
+      "target": "あ",
+      "round_index": 3,
+      "trial_index": 13,
+      "rest_example": false
+    },
+    {
+      "target": "お",
+      "round_index": 3,
+      "trial_index": 14,
+      "rest_example": false
+    },
+    {
+      "target": "え",
+      "round_index": 3,
+      "trial_index": 15,
+      "rest_example": false
+    },
+    {
+      "target": "あ",
+      "round_index": 4,
+      "trial_index": 16,
+      "rest_example": true
+    },
+    {
+      "target": "い",
+      "round_index": 4,
+      "trial_index": 17,
+      "rest_example": false
+    },
+    {
+      "target": "う",
+      "round_index": 4,
+      "trial_index": 18,
+      "rest_example": false
+    },
+    {
+      "target": "え",
+      "round_index": 4,
+      "trial_index": 19,
+      "rest_example": false
+    },
+    {
+      "target": "お",
+      "round_index": 4,
+      "trial_index": 20,
+      "rest_example": false
+    },
+    {
+      "target": "い",
+      "round_index": 5,
+      "trial_index": 21,
+      "rest_example": true
+    },
+    {
+      "target": "え",
+      "round_index": 5,
+      "trial_index": 22,
+      "rest_example": false
+    },
+    {
+      "target": "あ",
+      "round_index": 5,
+      "trial_index": 23,
+      "rest_example": false
+    },
+    {
+      "target": "う",
+      "round_index": 5,
+      "trial_index": 24,
+      "rest_example": false
+    },
+    {
+      "target": "お",
+      "round_index": 5,
+      "trial_index": 25,
+      "rest_example": false
+    },
+    {
+      "target": "い",
+      "round_index": 6,
+      "trial_index": 26,
+      "rest_example": true
+    },
+    {
+      "target": "え",
+      "round_index": 6,
+      "trial_index": 27,
+      "rest_example": false
+    },
+    {
+      "target": "う",
+      "round_index": 6,
+      "trial_index": 28,
+      "rest_example": false
+    },
+    {
+      "target": "お",
+      "round_index": 6,
+      "trial_index": 29,
+      "rest_example": false
+    },
+    {
+      "target": "あ",
+      "round_index": 6,
+      "trial_index": 30,
+      "rest_example": false
+    },
+    {
+      "target": "う",
+      "round_index": 7,
+      "trial_index": 31,
+      "rest_example": true
+    },
+    {
+      "target": "い",
+      "round_index": 7,
+      "trial_index": 32,
+      "rest_example": false
+    },
+    {
+      "target": "え",
+      "round_index": 7,
+      "trial_index": 33,
+      "rest_example": false
+    },
+    {
+      "target": "あ",
+      "round_index": 7,
+      "trial_index": 34,
+      "rest_example": false
+    },
+    {
+      "target": "お",
+      "round_index": 7,
+      "trial_index": 35,
+      "rest_example": false
+    },
+    {
+      "target": "お",
+      "round_index": 8,
+      "trial_index": 36,
+      "rest_example": true
+    },
+    {
+      "target": "え",
+      "round_index": 8,
+      "trial_index": 37,
+      "rest_example": false
+    },
+    {
+      "target": "い",
+      "round_index": 8,
+      "trial_index": 38,
+      "rest_example": false
+    },
+    {
+      "target": "あ",
+      "round_index": 8,
+      "trial_index": 39,
+      "rest_example": false
+    },
+    {
+      "target": "う",
+      "round_index": 8,
+      "trial_index": 40,
+      "rest_example": false
+    },
+    {
+      "target": "え",
+      "round_index": 9,
+      "trial_index": 41,
+      "rest_example": true
+    },
+    {
+      "target": "う",
+      "round_index": 9,
+      "trial_index": 42,
+      "rest_example": false
+    },
+    {
+      "target": "お",
+      "round_index": 9,
+      "trial_index": 43,
+      "rest_example": false
+    },
+    {
+      "target": "あ",
+      "round_index": 9,
+      "trial_index": 44,
+      "rest_example": false
+    },
+    {
+      "target": "い",
+      "round_index": 9,
+      "trial_index": 45,
+      "rest_example": false
+    },
+    {
+      "target": "い",
+      "round_index": 10,
+      "trial_index": 46,
+      "rest_example": true
+    },
+    {
+      "target": "お",
+      "round_index": 10,
+      "trial_index": 47,
+      "rest_example": false
+    },
+    {
+      "target": "え",
+      "round_index": 10,
+      "trial_index": 48,
+      "rest_example": false
+    },
+    {
+      "target": "う",
+      "round_index": 10,
+      "trial_index": 49,
+      "rest_example": false
+    },
+    {
+      "target": "あ",
+      "round_index": 10,
+      "trial_index": 50,
+      "rest_example": false
+    }
+  ]
+}

@@ -1,0 +1,2474 @@
+[
+  {
+    "name": "PICNN（Parallel Inception CNN）",
+    "category": "筋電専用研究",
+    "evidence": "無声筋電",
+    "input": "6ch sEMG・MFSC",
+    "task": "固定語彙分類",
+    "note": "ch別Inceptionを並列処理。2021発表と2022論文は同じ研究系列。",
+    "source_urls": [
+      "https://www.frontiersin.org/journals/neurorobotics/articles/10.3389/fnbot.2022.971446/full"
+    ],
+    "verification": "原著本文"
+  },
+  {
+    "name": "SVIT-SSR",
+    "category": "筋電専用研究",
+    "evidence": "無声筋電",
+    "input": "sEMGを視覚表現へ変換",
+    "task": "分類",
+    "note": "筋電向けVision Transformer。一般のTransformer分類器とは区別して追加。",
+    "source_urls": [
+      "https://ietresearch.onlinelibrary.wiley.com/doi/abs/10.1049/ell2.13285"
+    ],
+    "verification": "原著要旨・本文抜粋"
+  },
+  {
+    "name": "KDE-SSI",
+    "category": "筋電専用研究",
+    "evidence": "無声筋電",
+    "input": "MuscleBIT・3ch・1000 Hz・包絡",
+    "task": "26 NATO単語分類",
+    "note": "ResNet系教師アンサンブルを学生へ蒸留。Silent Linkと機器が近い。",
+    "source_urls": [
+      "https://laiwenq.github.io/assets/pdf/kde_ssi.pdf"
+    ],
+    "verification": "著者公開論文本文"
+  },
+  {
+    "name": "Stream-ETS",
+    "category": "筋電専用研究",
+    "evidence": "筋電音声研究",
+    "input": "因果畳み込み＋単方向GRU",
+    "task": "逐次音声合成",
+    "note": "因果HiFi-GANと結合するストリーミング構成。入力窓を含む遅延の検証が必要。",
+    "source_urls": [
+      "https://www.csl.uni-bremen.de/cms/images/documents/publications/ScheckIvucicRenSchultz-ITG23.pdf"
+    ],
+    "verification": "著者公開論文本文"
+  },
+  {
+    "name": "Diff-ETS",
+    "category": "筋電専用研究",
+    "evidence": "無声筋電",
+    "input": "EMG encoderの音響特徴予測",
+    "task": "音声合成",
+    "note": "拡散モデルで音響特徴を改善。単語分類器ではない。",
+    "source_urls": [
+      "https://arxiv.org/abs/2405.08021"
+    ],
+    "verification": "原著要旨・本文抜粋"
+  },
+  {
+    "name": "DiffMV-ETS",
+    "category": "筋電専用研究",
+    "evidence": "無声筋電",
+    "input": "8ch筋電・soft units・声の参照",
+    "task": "複数音色の音声合成",
+    "note": "DiTと声条件付きBigVGAN。学習音声の話者独立性も検討。",
+    "source_urls": [
+      "https://www.isca-archive.org/interspeech_2025/scheck25_interspeech.pdf"
+    ],
+    "verification": "原著本文"
+  },
+  {
+    "name": "SU-E2S",
+    "category": "筋電専用研究",
+    "evidence": "無声筋電",
+    "input": "筋電→HuBERT-soft units",
+    "task": "複数話者音声合成",
+    "note": "soft speech unitsを中間表現とする。",
+    "source_urls": [
+      "https://scheck-k.github.io/su-e2s-demo/"
+    ],
+    "verification": "著者プロジェクト説明"
+  },
+  {
+    "name": "SSRNet（sEMG2V）",
+    "category": "筋電専用研究",
+    "evidence": "無声筋電",
+    "input": "sEMG特徴系列",
+    "task": "中国語の音声再構成",
+    "note": "長さ調整器・Feed-Forward Transformer・声調補助学習。",
+    "source_urls": [
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC9312762/"
+    ],
+    "verification": "原著本文"
+  },
+  {
+    "name": "HD-sEMG ConvLSTM＋Autoencoder",
+    "category": "筋電専用研究",
+    "evidence": "無声筋電",
+    "input": "64ch高密度筋電",
+    "task": "単語＋異常動作検出",
+    "note": "33単語と9異常パターンを扱う。単なるCNN-LSTM分類との差分は拒否機能。",
+    "source_urls": [
+      "https://ieeexplore.ieee.org/abstract/document/10006378"
+    ],
+    "verification": "原著要旨・本文抜粋"
+  },
+  {
+    "name": "HD-sEMG Spatiotemporal Network",
+    "category": "筋電専用研究",
+    "evidence": "無声筋電",
+    "input": "4×64ch高密度筋電の特徴画像列",
+    "task": "音節系列認識",
+    "note": "15人・33フレーズ。4chへの有効性は未検証。",
+    "source_urls": [
+      "https://ieeexplore.ieee.org/ielx7/7333/4359219/10098814.pdf"
+    ],
+    "verification": "原著本文"
+  },
+  {
+    "name": "ICDAN（CDAN＋MMD）",
+    "category": "筋電専用研究",
+    "evidence": "無声筋電",
+    "input": "1D-CNN時系列特徴",
+    "task": "被験者間分類",
+    "note": "条件付き敵対的適応にMMDを追加。NWD型と異なる適応構成。",
+    "source_urls": [
+      "https://ieeexplore.ieee.org/document/10254583/"
+    ],
+    "verification": "原著要旨・本文抜粋"
+  },
+  {
+    "name": "DSI-Net",
+    "category": "複合センサ研究",
+    "evidence": "筋電＋他センサ",
+    "input": "sEMG＋PVDF振動",
+    "task": "無声発話分類",
+    "note": "二分岐融合。4ch筋電単独の実績として扱わない。",
+    "source_urls": [
+      "https://pubmed.ncbi.nlm.nih.gov/41126481/"
+    ],
+    "verification": "原著要旨・本文抜粋"
+  },
+  {
+    "name": "CAT-Net",
+    "category": "複合センサ研究",
+    "evidence": "筋電＋EEG",
+    "input": "20 EEG＋5 EMG ch",
+    "task": "中国語4声調分類",
+    "note": "Cross-attentionと敵対的被験者適応。漢字や自由文の認識ではない。",
+    "source_urls": [
+      "https://ojs.aaai.org/index.php/AAAI/article/download/38870/42832"
+    ],
+    "verification": "原著本文"
+  },
+  {
+    "name": "AESSI／MCRP encoder",
+    "category": "複合センサ研究",
+    "evidence": "耳周囲電気生理",
+    "input": "耳周囲信号の時間周波数表現",
+    "task": "25定型文の分類",
+    "note": "masked-context教師学生学習。要旨からは信号を純粋な顔筋電と断定しない。",
+    "source_urls": [
+      "https://arxiv.org/abs/2609.21436"
+    ],
+    "verification": "原著要旨・本文抜粋"
+  },
+  {
+    "name": "GETS",
+    "category": "筋電専用研究",
+    "evidence": "無声筋電",
+    "input": "EMG条件付き拡散＋SSR guidance",
+    "task": "音声合成",
+    "note": "2026 Interspeech。認識からの意味的ガイダンスで生成を制御。",
+    "source_urls": [
+      "https://www.isca-archive.org/interspeech_2026/lee26r_interspeech.html"
+    ],
+    "verification": "原著要旨"
+  },
+  {
+    "name": "Unified ResNet-Conformer sparse ETS",
+    "category": "筋電専用研究",
+    "evidence": "無声筋電",
+    "input": "32chから選ぶ16ch",
+    "task": "頑健音声復号",
+    "note": "Gumbel-Softmax選択・正規化・ノイズ整合・故障診断を統合。4ch研究ではない。",
+    "source_urls": [
+      "https://www.sciencedirect.com/science/article/abs/pii/S0957417426016337"
+    ],
+    "verification": "原著要旨・本文抜粋"
+  },
+  {
+    "name": "EfficientNet-B0 scalogram/spectrogram mapping",
+    "category": "筋電専用研究",
+    "evidence": "筋電音声研究",
+    "input": "sEMG・音声の画像表現",
+    "task": "キーワード→テキスト・音声",
+    "note": "2026年11月1日公開。要旨でのモデル・課題確認まで。",
+    "source_urls": [
+      "https://pubmed.ncbi.nlm.nih.gov/42967225/"
+    ],
+    "verification": "原著要旨・本文抜粋"
+  },
+  {
+    "name": "Attention autoregressive sEMG Seq2Seq（Jain–Pal）",
+    "category": "筋電専用研究",
+    "evidence": "無声筋電",
+    "input": "OpenBCI Cyton・筋電系列",
+    "task": "固定語彙の単語列",
+    "note": "単語列の合成拡張で学習。自由語彙と区別。",
+    "source_urls": [
+      "https://www.cse.iitk.ac.in/users/amitangshu/Silent_Speech_Recognition_using_Electromyography_Signals.pdf"
+    ],
+    "verification": "著者公開論文本文"
+  },
+  {
+    "name": "Neural Chinese SSR（Transformer＋CTC＋補助課題）",
+    "category": "筋電専用研究",
+    "evidence": "無声筋電",
+    "input": "顔筋電系列",
+    "task": "中国語文字列",
+    "note": "セッション分類・ピンイン生成を補助課題に持つ。",
+    "source_urls": [
+      "https://www.sciencedirect.com/science/article/pii/S0167639325000457"
+    ],
+    "verification": "原著要旨・本文抜粋"
+  },
+  {
+    "name": "舌骨上筋CNNによる黙声母音推定",
+    "category": "筋電専用研究",
+    "evidence": "無声筋電",
+    "input": "舌骨上筋群sEMG",
+    "task": "母音・舌運動推定",
+    "note": "日本語母音に関係する2018年研究。",
+    "source_urls": [
+      "https://www.jstage.jst.go.jp/article/ieejeiss/138/7/138_828/_article/-char/ja/"
+    ],
+    "verification": "原著要旨"
+  },
+  {
+    "name": "mRMR＋ANN（Bangla母音）",
+    "category": "筋電専用研究",
+    "evidence": "無声筋電",
+    "input": "時間・周波数・wavelet特徴",
+    "task": "11母音分類",
+    "note": "12選択特徴のANN。母音研究として参照できる。",
+    "source_urls": [
+      "https://link.springer.com/article/10.1186/s40064-016-3170-9"
+    ],
+    "verification": "原著本文"
+  },
+  {
+    "name": "Global-control-variable HMM",
+    "category": "筋電専用研究",
+    "evidence": "有声を含む筋電",
+    "input": "3筋の多ch観測",
+    "task": "60孤立単語",
+    "note": "ch間依存を共通変数で表現するHMM。",
+    "source_urls": [
+      "https://pubmed.ncbi.nlm.nih.gov/18334384/"
+    ],
+    "verification": "原著要旨"
+  },
+  {
+    "name": "Bundled Phonetic Features HMM",
+    "category": "筋電専用研究",
+    "evidence": "有声・無声筋電",
+    "input": "EMG音声特徴",
+    "task": "連続語彙認識",
+    "note": "調音共調を音韻特徴束でモデル化。GMM-HMM一般系の専用構成。",
+    "source_urls": [
+      "https://publikationen.bibliothek.kit.edu/1000026321"
+    ],
+    "verification": "著者機関の原著要旨"
+  },
+  {
+    "name": "Triphone＋SGMM＋MLLR（Meltzner系）",
+    "category": "筋電専用研究",
+    "evidence": "無声筋電",
+    "input": "MFCC・HLDA・顔首筋電",
+    "task": "連続フレーズ認識",
+    "note": "Subspace GMMと話者適応を含む2018年構成。",
+    "source_urls": [
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC6168082/"
+    ],
+    "verification": "原著本文"
+  },
+  {
+    "name": "GMM mapping＋MLPG＋GV ETS",
+    "category": "筋電専用研究",
+    "evidence": "有声を含む筋電",
+    "input": "EMG特徴→音響特徴",
+    "task": "音声合成",
+    "note": "2009年の声質変換に基づくモデル。分類用GMMとは出力が異なる。",
+    "source_urls": [
+      "https://www.isca-archive.org/interspeech_2009/toth09_interspeech.pdf"
+    ],
+    "verification": "原著本文"
+  },
+  {
+    "name": "EMG–audio Unit Selection",
+    "category": "筋電専用研究",
+    "evidence": "主に有声筋電",
+    "input": "対応するEMG・音声unit辞書",
+    "task": "音声合成",
+    "note": "2014年。学習済みNNに限らない検索・連結型。",
+    "source_urls": [
+      "https://www.isca-archive.org/interspeech_2014/zahner14_interspeech.pdf"
+    ],
+    "verification": "原著本文"
+  },
+  {
+    "name": "Clustered Unit Selection ETS",
+    "category": "筋電専用研究",
+    "evidence": "主に有声筋電",
+    "input": "クラスタ化unit辞書",
+    "task": "音声合成",
+    "note": "2015年のunit selection改良。前項の発展型。",
+    "source_urls": [
+      "https://www.isca-archive.org/interspeech_2015/diener15_interspeech.pdf"
+    ],
+    "verification": "原著本文"
+  },
+  {
+    "name": "Speaking Without Sound（EMG＋顔画像）",
+    "category": "複合センサ研究",
+    "evidence": "筋電＋画像",
+    "input": "silent EMG＋顔画像の話者表現",
+    "task": "音声合成",
+    "note": "内容は筋電、音色は顔画像。画像だけで内容を認識する方式ではない。",
+    "source_urls": [
+      "https://arxiv.org/abs/2602.01879"
+    ],
+    "verification": "原著要旨・本文抜粋"
+  },
+  {
+    "name": "ConVbi ensemble",
+    "category": "筋電専用研究",
+    "evidence": "無声筋電",
+    "input": "Xception特徴＋CNN/BiLSTM",
+    "task": "Hindi固定単語",
+    "note": "分類後の音声化を含む系。自由文合成と区別。",
+    "source_urls": [
+      "https://www.sciencedirect.com/science/article/abs/pii/S1746809425008973"
+    ],
+    "verification": "原著要旨・本文抜粋"
+  },
+  {
+    "name": "Conformal prediction＋BiLSTM",
+    "category": "筋電専用研究",
+    "evidence": "筋電音声研究",
+    "input": "筋電スペクトログラム",
+    "task": "分類・予測集合",
+    "note": "2021年。点予測だけでなく不確実性の出力を扱う。",
+    "source_urls": [
+      "https://www.sciencedirect.com/science/article/abs/pii/S092523122100391X"
+    ],
+    "verification": "原著要旨・本文抜粋"
+  },
+  {
+    "name": "Articulatory-feature CNN–Transformer ETS",
+    "category": "筋電専用研究",
+    "evidence": "有声筋電",
+    "input": "筋電→EMA・F0・loudness",
+    "task": "調音特徴・音声合成",
+    "note": "2025年。中間特徴を調音に対応づける。",
+    "source_urls": [
+      "https://www.isca-archive.org/interspeech_2025/lee25d_interspeech.pdf"
+    ],
+    "verification": "原著本文"
+  },
+  {
+    "name": "ReSSint multi-speaker Transformer ETS",
+    "category": "筋電専用研究",
+    "evidence": "有声・無声筋電",
+    "input": "スペイン語の複数話者筋電",
+    "task": "音声合成",
+    "note": "話者IDベクトルと単一・複数話者学習の比較。",
+    "source_urls": [
+      "https://www.isca-archive.org/iberspeech_2024/delblanco24_iberspeech.pdf"
+    ],
+    "verification": "原著本文"
+  },
+  {
+    "name": "Uncertainty-aware transduction＋VI vocoder",
+    "category": "筋電専用研究",
+    "evidence": "無声筋電",
+    "input": "sEMG・音声目標",
+    "task": "音声合成・少数例適応",
+    "note": "変分推論を含む2026年研究。既存encoder変更とvocoder変更を区別。",
+    "source_urls": [
+      "https://www.sciencedirect.com/science/article/abs/pii/S174680942501211X"
+    ],
+    "verification": "原著要旨・本文抜粋"
+  },
+  {
+    "name": "CS-ETS（Samba encoder）",
+    "category": "筋電専用研究",
+    "evidence": "筋電音声研究",
+    "input": "筋電系列",
+    "task": "音声合成",
+    "note": "状態空間・attention系encoderとchaos着想の損失。2026プレプリント。",
+    "source_urls": [
+      "https://arxiv.org/abs/2607.18629"
+    ],
+    "verification": "原著要旨・本文抜粋"
+  },
+  {
+    "name": "MUTE HMM system",
+    "category": "筋電専用研究",
+    "evidence": "無声筋電",
+    "input": "無線の顔・首筋電",
+    "task": "定型語彙の連続認識",
+    "note": "2013年Android実装。2017–2018年Meltzner系と研究系列が重なる。",
+    "source_urls": [
+      "https://www.isca-archive.org/interspeech_2013/meltzner13_interspeech.html"
+    ],
+    "verification": "原著要旨"
+  },
+  {
+    "name": "Hybrid EEG–EMG dual Seq2Seq",
+    "category": "複合センサ研究",
+    "evidence": "筋電＋EEG",
+    "input": "EEG・EMGの別encoder",
+    "task": "音声合成",
+    "note": "2023年。決定段階の融合とmulti-task。",
+    "source_urls": [
+      "https://www.isca-archive.org/interspeech_2023/li23l_interspeech.pdf"
+    ],
+    "verification": "原著本文"
+  },
+  {
+    "name": "MultiRocket–Hydra",
+    "category": "時系列分類の追加",
+    "evidence": "汎用・筋電未検証",
+    "input": "多変量系列。実装ごとのch対応を確認",
+    "task": "系列分類",
+    "note": "2種類の畳み込み変換を統合。既存の単独モデルとは別の複合構成。",
+    "source_urls": [
+      "https://www.aeon-toolkit.org/en/stable/api_reference/classification.html"
+    ],
+    "verification": "公式API・モデル一覧"
+  },
+  {
+    "name": "cBOSS",
+    "category": "時系列分類の追加",
+    "evidence": "汎用・筋電未検証",
+    "input": "多変量系列。実装ごとのch対応を確認",
+    "task": "系列分類",
+    "note": "計算予算を制限したBOSSアンサンブル。BOSS系の変種。",
+    "source_urls": [
+      "https://www.aeon-toolkit.org/en/stable/api_reference/classification.html"
+    ],
+    "verification": "公式API・モデル一覧"
+  },
+  {
+    "name": "MrSEQL",
+    "category": "時系列分類の追加",
+    "evidence": "汎用・筋電未検証",
+    "input": "多変量系列。実装ごとのch対応を確認",
+    "task": "系列分類",
+    "note": "複数の記号表現から系列を学習。",
+    "source_urls": [
+      "https://www.aeon-toolkit.org/en/stable/api_reference/classification.html"
+    ],
+    "verification": "公式API・モデル一覧"
+  },
+  {
+    "name": "MrSQM",
+    "category": "時系列分類の追加",
+    "evidence": "汎用・筋電未検証",
+    "input": "多変量系列。実装ごとのch対応を確認",
+    "task": "系列分類",
+    "note": "複数表現の部分系列を採掘。",
+    "source_urls": [
+      "https://www.aeon-toolkit.org/en/stable/api_reference/classification.html"
+    ],
+    "verification": "公式API・モデル一覧"
+  },
+  {
+    "name": "REDCOMETS",
+    "category": "時系列分類の追加",
+    "evidence": "汎用・筋電未検証",
+    "input": "多変量系列。実装ごとのch対応を確認",
+    "task": "系列分類",
+    "note": "多変量系列の記号・画像表現を利用する系。",
+    "source_urls": [
+      "https://www.aeon-toolkit.org/en/stable/api_reference/classification.html"
+    ],
+    "verification": "公式API・モデル一覧"
+  },
+  {
+    "name": "WEASEL",
+    "category": "時系列分類の追加",
+    "evidence": "汎用・筋電未検証",
+    "input": "多変量系列。実装ごとのch対応を確認",
+    "task": "系列分類",
+    "note": "MUSEの元となる辞書型分類。単変量から4chへの設計が必要。",
+    "source_urls": [
+      "https://www.aeon-toolkit.org/en/stable/api_reference/classification.html"
+    ],
+    "verification": "公式API・モデル一覧"
+  },
+  {
+    "name": "WEASEL 2.0",
+    "category": "時系列分類の追加",
+    "evidence": "汎用・筋電未検証",
+    "input": "多変量系列。実装ごとのch対応を確認",
+    "task": "系列分類",
+    "note": "WEASELの改良版。同じ研究系列として扱う。",
+    "source_urls": [
+      "https://www.aeon-toolkit.org/en/stable/api_reference/classification.html"
+    ],
+    "verification": "公式API・モデル一覧"
+  },
+  {
+    "name": "Elastic Ensemble",
+    "category": "時系列分類の追加",
+    "evidence": "汎用・筋電未検証",
+    "input": "多変量系列。実装ごとのch対応を確認",
+    "task": "系列分類",
+    "note": "異なるelastic distance分類器を集約。",
+    "source_urls": [
+      "https://www.aeon-toolkit.org/en/stable/api_reference/classification.html"
+    ],
+    "verification": "公式API・モデル一覧"
+  },
+  {
+    "name": "Proximity Forest",
+    "category": "時系列分類の追加",
+    "evidence": "汎用・筋電未検証",
+    "input": "多変量系列。実装ごとのch対応を確認",
+    "task": "系列分類",
+    "note": "系列間距離を使う森林。",
+    "source_urls": [
+      "https://www.aeon-toolkit.org/en/stable/api_reference/classification.html"
+    ],
+    "verification": "公式API・モデル一覧"
+  },
+  {
+    "name": "Proximity Tree",
+    "category": "時系列分類の追加",
+    "evidence": "汎用・筋電未検証",
+    "input": "多変量系列。実装ごとのch対応を確認",
+    "task": "系列分類",
+    "note": "距離に基づく木。森林の構成要素でもある。",
+    "source_urls": [
+      "https://www.aeon-toolkit.org/en/stable/api_reference/classification.html"
+    ],
+    "verification": "公式API・モデル一覧"
+  },
+  {
+    "name": "FreshPRINCE",
+    "category": "時系列分類の追加",
+    "evidence": "汎用・筋電未検証",
+    "input": "多変量系列。実装ごとのch対応を確認",
+    "task": "系列分類",
+    "note": "自動特徴抽出とRotation Forestを結合。",
+    "source_urls": [
+      "https://www.aeon-toolkit.org/en/stable/api_reference/classification.html"
+    ],
+    "verification": "公式API・モデル一覧"
+  },
+  {
+    "name": "Signature Classifier",
+    "category": "時系列分類の追加",
+    "evidence": "汎用・筋電未検証",
+    "input": "多変量系列。実装ごとのch対応を確認",
+    "task": "系列分類",
+    "note": "系列のsignature特徴を分類器に渡す。特徴＋モデルの構成。",
+    "source_urls": [
+      "https://www.aeon-toolkit.org/en/stable/api_reference/classification.html"
+    ],
+    "verification": "公式API・モデル一覧"
+  },
+  {
+    "name": "TDMVDC Classifier",
+    "category": "時系列分類の追加",
+    "evidence": "汎用・筋電未検証",
+    "input": "多変量系列。実装ごとのch対応を確認",
+    "task": "系列分類",
+    "note": "tracking differentiator由来の多視点特徴を利用。公式一覧の確認まで。",
+    "source_urls": [
+      "https://www.aeon-toolkit.org/en/stable/api_reference/classification.html"
+    ],
+    "verification": "公式API・モデル一覧"
+  },
+  {
+    "name": "HIVE-COTE 1",
+    "category": "時系列分類の追加",
+    "evidence": "汎用・筋電未検証",
+    "input": "多変量系列。実装ごとのch対応を確認",
+    "task": "系列分類",
+    "note": "既存HC2の前世代。バージョン系列を明示して保持。",
+    "source_urls": [
+      "https://www.aeon-toolkit.org/en/stable/api_reference/classification.html"
+    ],
+    "verification": "公式API・モデル一覧"
+  },
+  {
+    "name": "RIST",
+    "category": "時系列分類の追加",
+    "evidence": "汎用・筋電未検証",
+    "input": "多変量系列。実装ごとのch対応を確認",
+    "task": "系列分類",
+    "note": "ランダム区間とshapeletの変換を組み合わせる。",
+    "source_urls": [
+      "https://www.aeon-toolkit.org/en/stable/api_reference/classification.html"
+    ],
+    "verification": "公式API・モデル一覧"
+  },
+  {
+    "name": "QUANT",
+    "category": "時系列分類の追加",
+    "evidence": "汎用・筋電未検証",
+    "input": "多変量系列。実装ごとのch対応を確認",
+    "task": "系列分類",
+    "note": "区間分位点を利用する分類。",
+    "source_urls": [
+      "https://www.aeon-toolkit.org/en/stable/api_reference/classification.html"
+    ],
+    "verification": "公式API・モデル一覧"
+  },
+  {
+    "name": "RISE",
+    "category": "時系列分類の追加",
+    "evidence": "汎用・筋電未検証",
+    "input": "多変量系列。実装ごとのch対応を確認",
+    "task": "系列分類",
+    "note": "ランダム区間のスペクトル特徴を集約。",
+    "source_urls": [
+      "https://www.aeon-toolkit.org/en/stable/api_reference/classification.html"
+    ],
+    "verification": "公式API・モデル一覧"
+  },
+  {
+    "name": "RSTSF",
+    "category": "時系列分類の追加",
+    "evidence": "汎用・筋電未検証",
+    "input": "多変量系列。実装ごとのch対応を確認",
+    "task": "系列分類",
+    "note": "ランダム化した教師あり区間森林。",
+    "source_urls": [
+      "https://www.aeon-toolkit.org/en/stable/api_reference/classification.html"
+    ],
+    "verification": "公式API・モデル一覧"
+  },
+  {
+    "name": "STSF",
+    "category": "時系列分類の追加",
+    "evidence": "汎用・筋電未検証",
+    "input": "多変量系列。実装ごとのch対応を確認",
+    "task": "系列分類",
+    "note": "教師あり時間区間選択を使う森林。",
+    "source_urls": [
+      "https://www.aeon-toolkit.org/en/stable/api_reference/classification.html"
+    ],
+    "verification": "公式API・モデル一覧"
+  },
+  {
+    "name": "RDST",
+    "category": "時系列分類の追加",
+    "evidence": "汎用・筋電未検証",
+    "input": "多変量系列。実装ごとのch対応を確認",
+    "task": "系列分類",
+    "note": "ランダムなdilated shapelet変換。",
+    "source_urls": [
+      "https://www.aeon-toolkit.org/en/stable/api_reference/classification.html"
+    ],
+    "verification": "公式API・モデル一覧"
+  },
+  {
+    "name": "SAST",
+    "category": "時系列分類の追加",
+    "evidence": "汎用・筋電未検証",
+    "input": "多変量系列。実装ごとのch対応を確認",
+    "task": "系列分類",
+    "note": "scalableなshapelet変換と分類器。",
+    "source_urls": [
+      "https://www.aeon-toolkit.org/en/stable/api_reference/classification.html"
+    ],
+    "verification": "公式API・モデル一覧"
+  },
+  {
+    "name": "RSAST",
+    "category": "時系列分類の追加",
+    "evidence": "汎用・筋電未検証",
+    "input": "多変量系列。実装ごとのch対応を確認",
+    "task": "系列分類",
+    "note": "SASTをランダム化した系列。",
+    "source_urls": [
+      "https://www.aeon-toolkit.org/en/stable/api_reference/classification.html"
+    ],
+    "verification": "公式API・モデル一覧"
+  },
+  {
+    "name": "Shapelet Transform Classifier",
+    "category": "時系列分類の追加",
+    "evidence": "汎用・筋電未検証",
+    "input": "多変量系列。実装ごとのch対応を確認",
+    "task": "系列分類",
+    "note": "距離特徴へ変換して分類。既存Learning Shapeletsとは探索方法が異なる。",
+    "source_urls": [
+      "https://www.aeon-toolkit.org/en/stable/api_reference/classification.html"
+    ],
+    "verification": "公式API・モデル一覧"
+  },
+  {
+    "name": "Rotation Forest",
+    "category": "時系列分類の追加",
+    "evidence": "汎用・筋電未検証",
+    "input": "多変量系列。実装ごとのch対応を確認",
+    "task": "系列分類",
+    "note": "特徴の回転と木の集約。特徴ベクトルにも適用可能。",
+    "source_urls": [
+      "https://www.aeon-toolkit.org/en/stable/api_reference/classification.html"
+    ],
+    "verification": "公式API・モデル一覧"
+  },
+  {
+    "name": "TEASER",
+    "category": "時系列分類の追加",
+    "evidence": "汎用・筋電未検証",
+    "input": "多変量系列。実装ごとのch対応を確認",
+    "task": "系列分類",
+    "note": "部分系列から早期判断する二段階構成。全窓分類と遅延を比較できる。",
+    "source_urls": [
+      "https://www.aeon-toolkit.org/en/stable/api_reference/classification.html"
+    ],
+    "verification": "公式API・モデル一覧"
+  },
+  {
+    "name": "ADTW＋kNN",
+    "category": "時系列距離＋近傍分類",
+    "evidence": "汎用・筋電未検証",
+    "input": "筋電の包絡・短時間特徴の系列",
+    "task": "系列分類",
+    "note": "時間の伸縮に罰則を設ける。",
+    "source_urls": [
+      "https://www.aeon-toolkit.org/en/stable/api_reference/distances.html"
+    ],
+    "verification": "公式API・モデル一覧"
+  },
+  {
+    "name": "ERP＋kNN",
+    "category": "時系列距離＋近傍分類",
+    "evidence": "汎用・筋電未検証",
+    "input": "筋電の包絡・短時間特徴の系列",
+    "task": "系列分類",
+    "note": "gapとの編集距離を用いる。",
+    "source_urls": [
+      "https://www.aeon-toolkit.org/en/stable/api_reference/distances.html"
+    ],
+    "verification": "公式API・モデル一覧"
+  },
+  {
+    "name": "EDR＋kNN",
+    "category": "時系列距離＋近傍分類",
+    "evidence": "汎用・筋電未検証",
+    "input": "筋電の包絡・短時間特徴の系列",
+    "task": "系列分類",
+    "note": "実数系列の編集距離。",
+    "source_urls": [
+      "https://www.aeon-toolkit.org/en/stable/api_reference/distances.html"
+    ],
+    "verification": "公式API・モデル一覧"
+  },
+  {
+    "name": "LCSS＋kNN",
+    "category": "時系列距離＋近傍分類",
+    "evidence": "汎用・筋電未検証",
+    "input": "筋電の包絡・短時間特徴の系列",
+    "task": "系列分類",
+    "note": "共通部分系列に基づく類似度。",
+    "source_urls": [
+      "https://www.aeon-toolkit.org/en/stable/api_reference/distances.html"
+    ],
+    "verification": "公式API・モデル一覧"
+  },
+  {
+    "name": "MSM＋kNN",
+    "category": "時系列距離＋近傍分類",
+    "evidence": "汎用・筋電未検証",
+    "input": "筋電の包絡・短時間特徴の系列",
+    "task": "系列分類",
+    "note": "move・split・mergeの編集操作。",
+    "source_urls": [
+      "https://www.aeon-toolkit.org/en/stable/api_reference/distances.html"
+    ],
+    "verification": "公式API・モデル一覧"
+  },
+  {
+    "name": "SBD＋kNN",
+    "category": "時系列距離＋近傍分類",
+    "evidence": "汎用・筋電未検証",
+    "input": "筋電の包絡・短時間特徴の系列",
+    "task": "系列分類",
+    "note": "形に基づく距離。",
+    "source_urls": [
+      "https://www.aeon-toolkit.org/en/stable/api_reference/distances.html"
+    ],
+    "verification": "公式API・モデル一覧"
+  },
+  {
+    "name": "ShapeDTW＋kNN",
+    "category": "時系列距離＋近傍分類",
+    "evidence": "汎用・筋電未検証",
+    "input": "筋電の包絡・短時間特徴の系列",
+    "task": "系列分類",
+    "note": "局所形状の記述を使うDTW。",
+    "source_urls": [
+      "https://www.aeon-toolkit.org/en/stable/api_reference/distances.html"
+    ],
+    "verification": "公式API・モデル一覧"
+  },
+  {
+    "name": "TWE＋kNN",
+    "category": "時系列距離＋近傍分類",
+    "evidence": "汎用・筋電未検証",
+    "input": "筋電の包絡・短時間特徴の系列",
+    "task": "系列分類",
+    "note": "time warp edit距離。",
+    "source_urls": [
+      "https://www.aeon-toolkit.org/en/stable/api_reference/distances.html"
+    ],
+    "verification": "公式API・モデル一覧"
+  },
+  {
+    "name": "WDTW＋kNN",
+    "category": "時系列距離＋近傍分類",
+    "evidence": "汎用・筋電未検証",
+    "input": "筋電の包絡・短時間特徴の系列",
+    "task": "系列分類",
+    "note": "時間の対応差に重みを加えるDTW。",
+    "source_urls": [
+      "https://www.aeon-toolkit.org/en/stable/api_reference/distances.html"
+    ],
+    "verification": "公式API・モデル一覧"
+  },
+  {
+    "name": "WDDTW＋kNN",
+    "category": "時系列距離＋近傍分類",
+    "evidence": "汎用・筋電未検証",
+    "input": "筋電の包絡・短時間特徴の系列",
+    "task": "系列分類",
+    "note": "微分系列への重み付きDTW。",
+    "source_urls": [
+      "https://www.aeon-toolkit.org/en/stable/api_reference/distances.html"
+    ],
+    "verification": "公式API・モデル一覧"
+  },
+  {
+    "name": "FgMDM",
+    "category": "共分散・幾何学",
+    "evidence": "転用・顔筋電未検証",
+    "input": "正定値共分散行列",
+    "task": "分類",
+    "note": "geodesic filtering付きMDM。",
+    "source_urls": [
+      "https://pyriemann.readthedocs.io/en/latest/api.html"
+    ],
+    "verification": "公式API一覧"
+  },
+  {
+    "name": "Riemannian kNN",
+    "category": "共分散・幾何学",
+    "evidence": "転用・顔筋電未検証",
+    "input": "正定値共分散行列",
+    "task": "分類",
+    "note": "行列間の距離で近傍分類。",
+    "source_urls": [
+      "https://pyriemann.readthedocs.io/en/latest/api.html"
+    ],
+    "verification": "公式API一覧"
+  },
+  {
+    "name": "Riemannian kernel SVC",
+    "category": "共分散・幾何学",
+    "evidence": "転用・顔筋電未検証",
+    "input": "正定値共分散行列",
+    "task": "分類",
+    "note": "行列カーネルをSVMに利用。既存tangent-space SVMと異なる。",
+    "source_urls": [
+      "https://pyriemann.readthedocs.io/en/latest/api.html"
+    ],
+    "verification": "公式API一覧"
+  },
+  {
+    "name": "Mean Field Classifier",
+    "category": "共分散・幾何学",
+    "evidence": "転用・顔筋電未検証",
+    "input": "正定値共分散行列",
+    "task": "分類",
+    "note": "複数の行列平均を使う分類。",
+    "source_urls": [
+      "https://pyriemann.readthedocs.io/en/latest/api.html"
+    ],
+    "verification": "公式API一覧"
+  },
+  {
+    "name": "Nearest Convex Hull on SPD",
+    "category": "共分散・幾何学",
+    "evidence": "転用・顔筋電未検証",
+    "input": "正定値共分散行列",
+    "task": "分類",
+    "note": "クラスの凸包までの距離で分類。",
+    "source_urls": [
+      "https://pyriemann.readthedocs.io/en/latest/api.html"
+    ],
+    "verification": "公式API一覧"
+  },
+  {
+    "name": "MDWM transfer classifier",
+    "category": "共分散・幾何学",
+    "evidence": "転用・顔筋電未検証",
+    "input": "正定値共分散行列",
+    "task": "分類",
+    "note": "複数ドメインを利用した行列平均の適応。",
+    "source_urls": [
+      "https://pyriemann.readthedocs.io/en/latest/api.html"
+    ],
+    "verification": "公式API一覧"
+  },
+  {
+    "name": "LSTM-FCN",
+    "category": "ニューラル時系列の追加",
+    "evidence": "汎用・筋電未検証",
+    "input": "多ch時系列",
+    "task": "系列分類",
+    "note": "並列FCNとLSTMの定義済み構成。一般の直列CNN-LSTMと区別。",
+    "source_urls": [
+      "https://github.com/timeseriesAI/tsai"
+    ],
+    "verification": "公式モデル一覧"
+  },
+  {
+    "name": "GRU-FCN",
+    "category": "ニューラル時系列の追加",
+    "evidence": "汎用・筋電未検証",
+    "input": "多ch時系列",
+    "task": "系列分類",
+    "note": "LSTM-FCNのGRU構成。",
+    "source_urls": [
+      "https://github.com/timeseriesAI/tsai"
+    ],
+    "verification": "公式モデル一覧"
+  },
+  {
+    "name": "MLSTM-FCN",
+    "category": "ニューラル時系列の追加",
+    "evidence": "汎用・筋電未検証",
+    "input": "多ch時系列",
+    "task": "系列分類",
+    "note": "多変量LSTM-FCN。",
+    "source_urls": [
+      "https://github.com/timeseriesAI/tsai"
+    ],
+    "verification": "公式モデル一覧"
+  },
+  {
+    "name": "mWDN",
+    "category": "ニューラル時系列の追加",
+    "evidence": "汎用・筋電未検証",
+    "input": "多ch時系列",
+    "task": "系列分類",
+    "note": "多段wavelet分解を組み込むネット。",
+    "source_urls": [
+      "https://github.com/timeseriesAI/tsai"
+    ],
+    "verification": "公式モデル一覧"
+  },
+  {
+    "name": "XceptionTime",
+    "category": "ニューラル時系列の追加",
+    "evidence": "汎用・筋電未検証",
+    "input": "多ch時系列",
+    "task": "系列分類",
+    "note": "時系列向けXception型畳み込み。",
+    "source_urls": [
+      "https://github.com/timeseriesAI/tsai"
+    ],
+    "verification": "公式モデル一覧"
+  },
+  {
+    "name": "ResCNN",
+    "category": "ニューラル時系列の追加",
+    "evidence": "汎用・筋電未検証",
+    "input": "多ch時系列",
+    "task": "系列分類",
+    "note": "時系列向け残差CNNの定義済み構成。",
+    "source_urls": [
+      "https://github.com/timeseriesAI/tsai"
+    ],
+    "verification": "公式モデル一覧"
+  },
+  {
+    "name": "Omni-Scale CNN",
+    "category": "ニューラル時系列の追加",
+    "evidence": "汎用・筋電未検証",
+    "input": "多ch時系列",
+    "task": "系列分類",
+    "note": "複数時間スケールの受容野を扱う。",
+    "source_urls": [
+      "https://github.com/timeseriesAI/tsai"
+    ],
+    "verification": "公式モデル一覧"
+  },
+  {
+    "name": "TST（Zerveas）",
+    "category": "ニューラル時系列の追加",
+    "evidence": "汎用・筋電未検証",
+    "input": "多ch時系列",
+    "task": "系列分類",
+    "note": "多変量時系列向けTransformer。既存の一般Transformerヘッド案より具体的。",
+    "source_urls": [
+      "https://github.com/timeseriesAI/tsai"
+    ],
+    "verification": "公式モデル一覧"
+  },
+  {
+    "name": "TSiT",
+    "category": "ニューラル時系列の追加",
+    "evidence": "汎用・筋電未検証",
+    "input": "多ch時系列",
+    "task": "系列分類",
+    "note": "Vision Transformerを時系列へ適用。",
+    "source_urls": [
+      "https://github.com/timeseriesAI/tsai"
+    ],
+    "verification": "公式モデル一覧"
+  },
+  {
+    "name": "XCM",
+    "category": "ニューラル時系列の追加",
+    "evidence": "汎用・筋電未検証",
+    "input": "多ch時系列",
+    "task": "系列分類",
+    "note": "説明可能性を意識した多変量CNN。",
+    "source_urls": [
+      "https://github.com/timeseriesAI/tsai"
+    ],
+    "verification": "公式モデル一覧"
+  },
+  {
+    "name": "gMLP",
+    "category": "ニューラル時系列の追加",
+    "evidence": "汎用・筋電未検証",
+    "input": "多ch時系列",
+    "task": "系列分類",
+    "note": "gatingを持つMLPの系列への適用。",
+    "source_urls": [
+      "https://github.com/timeseriesAI/tsai"
+    ],
+    "verification": "公式モデル一覧"
+  },
+  {
+    "name": "TSPerceiver",
+    "category": "ニューラル時系列の追加",
+    "evidence": "汎用・筋電未検証",
+    "input": "多ch時系列",
+    "task": "系列分類",
+    "note": "Perceiver IOを時系列へ適用。",
+    "source_urls": [
+      "https://github.com/timeseriesAI/tsai"
+    ],
+    "verification": "公式モデル一覧"
+  },
+  {
+    "name": "TSSequencerPlus",
+    "category": "ニューラル時系列の追加",
+    "evidence": "汎用・筋電未検証",
+    "input": "多ch時系列",
+    "task": "系列分類",
+    "note": "Sequencer系の時系列適用。",
+    "source_urls": [
+      "https://github.com/timeseriesAI/tsai"
+    ],
+    "verification": "公式モデル一覧"
+  },
+  {
+    "name": "PatchTST＋分類ヘッド",
+    "category": "ニューラル時系列の追加",
+    "evidence": "汎用・筋電未検証",
+    "input": "多ch時系列",
+    "task": "系列分類",
+    "note": "patch化モデルの転用。元の予測課題と分類課題を区別。",
+    "source_urls": [
+      "https://github.com/timeseriesAI/tsai"
+    ],
+    "verification": "公式モデル一覧"
+  },
+  {
+    "name": "LSTM＋Attention",
+    "category": "ニューラル時系列の追加",
+    "evidence": "汎用・筋電未検証",
+    "input": "多ch時系列",
+    "task": "系列分類",
+    "note": "attention付き再帰構成。LSTM単独と同系統。",
+    "source_urls": [
+      "https://github.com/timeseriesAI/tsai"
+    ],
+    "verification": "公式モデル一覧"
+  },
+  {
+    "name": "GRU＋Attention",
+    "category": "ニューラル時系列の追加",
+    "evidence": "汎用・筋電未検証",
+    "input": "多ch時系列",
+    "task": "系列分類",
+    "note": "attention付きGRU。",
+    "source_urls": [
+      "https://github.com/timeseriesAI/tsai"
+    ],
+    "verification": "公式モデル一覧"
+  },
+  {
+    "name": "LITE／LITETime",
+    "category": "ニューラル時系列の追加",
+    "evidence": "汎用・筋電未検証",
+    "input": "多ch時系列",
+    "task": "系列分類",
+    "note": "軽量な時系列畳み込みとそのアンサンブル。1系列としてまとめる。",
+    "source_urls": [
+      "https://www.aeon-toolkit.org/en/stable/api_reference/classification.html"
+    ],
+    "verification": "公式モデル一覧"
+  },
+  {
+    "name": "LITEMV／LITEMVTime",
+    "category": "ニューラル時系列の追加",
+    "evidence": "汎用・筋電未検証",
+    "input": "多ch時系列",
+    "task": "系列分類",
+    "note": "LITE系の多変量構成。同じ研究系列。",
+    "source_urls": [
+      "https://www.aeon-toolkit.org/en/stable/api_reference/classification.html"
+    ],
+    "verification": "公式モデル一覧"
+  },
+  {
+    "name": "Disjoint CNN",
+    "category": "ニューラル時系列の追加",
+    "evidence": "汎用・筋電未検証",
+    "input": "多ch時系列",
+    "task": "系列分類",
+    "note": "分離した畳み込み構成。",
+    "source_urls": [
+      "https://www.aeon-toolkit.org/en/stable/api_reference/classification.html"
+    ],
+    "verification": "公式モデル一覧"
+  },
+  {
+    "name": "ConvTran",
+    "category": "ニューラル時系列の追加",
+    "evidence": "汎用・筋電未検証",
+    "input": "多ch時系列",
+    "task": "系列分類",
+    "note": "位置符号化を含む畳み込みTransformer。",
+    "source_urls": [
+      "https://github.com/Navidfoumani/ConvTran"
+    ],
+    "verification": "著者公開コード"
+  },
+  {
+    "name": "PatchMTSC",
+    "category": "ニューラル時系列の追加",
+    "evidence": "汎用・筋電未検証",
+    "input": "patch化した多変量時系列",
+    "task": "系列分類",
+    "note": "多変量時系列分類用patchモデル。",
+    "source_urls": [
+      "https://github.com/YanxuanWei/PatchMTSC"
+    ],
+    "verification": "著者公開コード"
+  },
+  {
+    "name": "TimesNet",
+    "category": "ニューラル時系列の追加",
+    "evidence": "汎用・筋電未検証",
+    "input": "多ch時系列",
+    "task": "系列分類",
+    "note": "時間変化を2D表現へ変換。公式コードに分類課題あり。",
+    "source_urls": [
+      "https://github.com/thuml/Time-Series-Library"
+    ],
+    "verification": "公式分類スクリプト"
+  },
+  {
+    "name": "S4",
+    "category": "状態空間・連続時間",
+    "evidence": "転用・顔筋電未検証",
+    "input": "多ch時系列。入力投影とheadが必要",
+    "task": "系列分類のencoder",
+    "note": "構造化状態空間モデル。",
+    "source_urls": [
+      "https://github.com/state-spaces/s4"
+    ],
+    "verification": "著者公開コード一覧"
+  },
+  {
+    "name": "S4D",
+    "category": "状態空間・連続時間",
+    "evidence": "転用・顔筋電未検証",
+    "input": "多ch時系列。入力投影とheadが必要",
+    "task": "系列分類のencoder",
+    "note": "対角状態空間構成。",
+    "source_urls": [
+      "https://github.com/state-spaces/s4"
+    ],
+    "verification": "著者公開コード一覧"
+  },
+  {
+    "name": "DSS",
+    "category": "状態空間・連続時間",
+    "evidence": "転用・顔筋電未検証",
+    "input": "多ch時系列。入力投影とheadが必要",
+    "task": "系列分類のencoder",
+    "note": "diagonal state space系の別構成。",
+    "source_urls": [
+      "https://github.com/state-spaces/s4"
+    ],
+    "verification": "著者公開コード一覧"
+  },
+  {
+    "name": "LSSL",
+    "category": "状態空間・連続時間",
+    "evidence": "転用・顔筋電未検証",
+    "input": "多ch時系列。入力投影とheadが必要",
+    "task": "系列分類のencoder",
+    "note": "linear state-space layer。後段分類器と組み合わせる。",
+    "source_urls": [
+      "https://github.com/state-spaces/s4"
+    ],
+    "verification": "著者公開コード一覧"
+  },
+  {
+    "name": "S5",
+    "category": "状態空間・連続時間",
+    "evidence": "転用・顔筋電未検証",
+    "input": "多ch時系列",
+    "task": "系列分類のencoder",
+    "note": "多入力・多出力の状態空間モデル。",
+    "source_urls": [
+      "https://github.com/lindermanlab/S5"
+    ],
+    "verification": "著者公開コード"
+  },
+  {
+    "name": "Mamba",
+    "category": "状態空間・連続時間",
+    "evidence": "転用・顔筋電未検証",
+    "input": "多ch時系列。入力投影とheadが必要",
+    "task": "系列分類のencoder",
+    "note": "入力依存の状態空間モデル。",
+    "source_urls": [
+      "https://github.com/state-spaces/mamba"
+    ],
+    "verification": "著者公開コード"
+  },
+  {
+    "name": "Mamba-2",
+    "category": "状態空間・連続時間",
+    "evidence": "転用・顔筋電未検証",
+    "input": "多ch時系列。入力投影とheadが必要",
+    "task": "系列分類のencoder",
+    "note": "state-space dualityに基づく改良。同一研究系列を明示。",
+    "source_urls": [
+      "https://github.com/state-spaces/mamba"
+    ],
+    "verification": "著者公開コード"
+  },
+  {
+    "name": "MS4",
+    "category": "状態空間・連続時間",
+    "evidence": "汎用・筋電未検証",
+    "input": "多変量時系列",
+    "task": "系列分類",
+    "note": "S4Dに入力投影とch混合を加える。",
+    "source_urls": [
+      "https://arxiv.org/abs/2605.27406"
+    ],
+    "verification": "原著要旨"
+  },
+  {
+    "name": "MS4N",
+    "category": "状態空間・連続時間",
+    "evidence": "汎用・筋電未検証",
+    "input": "多変量時系列",
+    "task": "系列分類",
+    "note": "MS4に状態正規化を加える変種。",
+    "source_urls": [
+      "https://arxiv.org/abs/2605.27406"
+    ],
+    "verification": "原著要旨"
+  },
+  {
+    "name": "Echo State Network＋readout",
+    "category": "状態空間・連続時間",
+    "evidence": "転用・顔筋電未検証",
+    "input": "時系列",
+    "task": "系列分類の構成",
+    "note": "固定reservoirと学習するreadout。",
+    "source_urls": [
+      "https://reservoirpy.readthedocs.io/en/latest/user_guide/quickstart.html"
+    ],
+    "verification": "公式実装説明"
+  },
+  {
+    "name": "ODE-RNN",
+    "category": "状態空間・連続時間",
+    "evidence": "転用・顔筋電未検証",
+    "input": "時刻付き系列",
+    "task": "系列分類の構成",
+    "note": "連続時間の状態遷移とRNN観測更新。",
+    "source_urls": [
+      "https://github.com/YuliaRubanova/latent_ode"
+    ],
+    "verification": "著者公開コード"
+  },
+  {
+    "name": "Latent ODE＋分類ヘッド",
+    "category": "状態空間・連続時間",
+    "evidence": "転用・顔筋電未検証",
+    "input": "時刻付き系列",
+    "task": "系列分類の構成",
+    "note": "潜在状態の連続時間モデル。規則的な1 kHz筋電での利点は未確認。",
+    "source_urls": [
+      "https://github.com/YuliaRubanova/latent_ode"
+    ],
+    "verification": "著者公開コード"
+  },
+  {
+    "name": "Neural CDE＋分類ヘッド",
+    "category": "状態空間・連続時間",
+    "evidence": "転用・顔筋電未検証",
+    "input": "補間された時系列",
+    "task": "系列分類の構成",
+    "note": "観測系列を制御入力とする微分方程式。",
+    "source_urls": [
+      "https://github.com/patrick-kidger/NeuralCDE"
+    ],
+    "verification": "著者公開コード"
+  },
+  {
+    "name": "GCN＋時間encoder",
+    "category": "グラフ・スパイク",
+    "evidence": "転用・顔筋電未検証",
+    "input": "chを頂点とするグラフ＋時間encoder",
+    "task": "分類の構成",
+    "note": "ch間関係をグラフ畳み込みで扱う適用案。",
+    "source_urls": [
+      "https://pytorch-geometric.readthedocs.io/en/latest/modules/nn.html"
+    ],
+    "verification": "公式API一覧"
+  },
+  {
+    "name": "GAT＋時間encoder",
+    "category": "グラフ・スパイク",
+    "evidence": "転用・顔筋電未検証",
+    "input": "chを頂点とするグラフ＋時間encoder",
+    "task": "分類の構成",
+    "note": "グラフのattentionを使う適用案。",
+    "source_urls": [
+      "https://pytorch-geometric.readthedocs.io/en/latest/modules/nn.html"
+    ],
+    "verification": "公式API一覧"
+  },
+  {
+    "name": "GraphSAGE＋時間encoder",
+    "category": "グラフ・スパイク",
+    "evidence": "転用・顔筋電未検証",
+    "input": "chを頂点とするグラフ＋時間encoder",
+    "task": "分類の構成",
+    "note": "近傍集約でch関係を扱う適用案。",
+    "source_urls": [
+      "https://pytorch-geometric.readthedocs.io/en/latest/modules/nn.html"
+    ],
+    "verification": "公式API一覧"
+  },
+  {
+    "name": "GIN＋時間encoder",
+    "category": "グラフ・スパイク",
+    "evidence": "転用・顔筋電未検証",
+    "input": "chを頂点とするグラフ＋時間encoder",
+    "task": "分類の構成",
+    "note": "graph isomorphism系の集約を使う適用案。",
+    "source_urls": [
+      "https://pytorch-geometric.readthedocs.io/en/latest/modules/nn.html"
+    ],
+    "verification": "公式API一覧"
+  },
+  {
+    "name": "畳み込みSpiking Neural Network",
+    "category": "グラフ・スパイク",
+    "evidence": "転用・顔筋電未検証",
+    "input": "筋電からspikeへの符号化が必要",
+    "task": "分類",
+    "note": "surrogate gradient学習。一般のSELU型SNNとは別概念。",
+    "source_urls": [
+      "https://snntorch.readthedocs.io/en/latest/tutorials/tutorial_6.html"
+    ],
+    "verification": "公式チュートリアル"
+  },
+  {
+    "name": "T-Loss encoder＋分類器",
+    "category": "自己教師あり・事前学習",
+    "evidence": "汎用・筋電未検証",
+    "input": "多変量系列",
+    "task": "表現学習→分類",
+    "note": "triplet損失で系列表現を学習。",
+    "source_urls": [
+      "https://github.com/White-Link/UnsupervisedScalableRepresentationLearningTimeSeries"
+    ],
+    "verification": "著者公開コード"
+  },
+  {
+    "name": "TNC＋分類器",
+    "category": "自己教師あり・事前学習",
+    "evidence": "汎用・筋電未検証",
+    "input": "時系列",
+    "task": "表現学習→分類",
+    "note": "時間的な近傍の対比から表現を学習。",
+    "source_urls": [
+      "https://github.com/sanatonek/TNC_representation_learning"
+    ],
+    "verification": "著者公開コード"
+  },
+  {
+    "name": "TS-TCC＋分類器",
+    "category": "自己教師あり・事前学習",
+    "evidence": "汎用・筋電未検証",
+    "input": "時系列の拡張ペア",
+    "task": "表現学習→分類",
+    "note": "時間・文脈のcontrastive学習。",
+    "source_urls": [
+      "https://github.com/emadeldeen24/TS-TCC"
+    ],
+    "verification": "著者公開コード"
+  },
+  {
+    "name": "CA-TCC＋分類器",
+    "category": "自己教師あり・事前学習",
+    "evidence": "汎用・筋電未検証",
+    "input": "ラベル付き・なし系列",
+    "task": "表現学習→分類",
+    "note": "TS-TCC系の半教師あり構成。",
+    "source_urls": [
+      "https://github.com/emadeldeen24/CA-TCC"
+    ],
+    "verification": "著者公開コード"
+  },
+  {
+    "name": "TF-C＋分類器",
+    "category": "自己教師あり・事前学習",
+    "evidence": "汎用・筋電未検証",
+    "input": "時間・周波数の2表現",
+    "task": "表現学習→分類",
+    "note": "time-frequency consistencyを利用。",
+    "source_urls": [
+      "https://github.com/mims-harvard/TFC-pretraining"
+    ],
+    "verification": "著者公開コード"
+  },
+  {
+    "name": "TimeMAE＋分類器",
+    "category": "自己教師あり・事前学習",
+    "evidence": "汎用・筋電未検証",
+    "input": "patch化時系列",
+    "task": "表現学習→分類",
+    "note": "maskした部分の表現を学習。",
+    "source_urls": [
+      "https://github.com/ustc-time-series/TimeMAE"
+    ],
+    "verification": "著者公開コード"
+  },
+  {
+    "name": "Ti-MAE＋分類器",
+    "category": "自己教師あり・事前学習",
+    "evidence": "汎用・筋電未検証",
+    "input": "時系列",
+    "task": "表現学習→分類",
+    "note": "point-level masked autoencoding。",
+    "source_urls": [
+      "https://arxiv.org/abs/2301.08871"
+    ],
+    "verification": "原著要旨"
+  },
+  {
+    "name": "SimMTM＋分類器",
+    "category": "自己教師あり・事前学習",
+    "evidence": "汎用・筋電未検証",
+    "input": "時系列",
+    "task": "表現学習→分類",
+    "note": "maskされた系列の再構成による事前学習。",
+    "source_urls": [
+      "https://github.com/thuml/SimMTM"
+    ],
+    "verification": "著者公開コード"
+  },
+  {
+    "name": "TimeSiam＋分類器",
+    "category": "自己教師あり・事前学習",
+    "evidence": "汎用・筋電未検証",
+    "input": "時系列ペア",
+    "task": "表現学習→分類",
+    "note": "Siamese型事前学習。",
+    "source_urls": [
+      "https://github.com/thuml/TimeSiam"
+    ],
+    "verification": "著者公開コード"
+  },
+  {
+    "name": "TimesURL＋分類器",
+    "category": "自己教師あり・事前学習",
+    "evidence": "汎用・筋電未検証",
+    "input": "時系列",
+    "task": "表現学習→分類",
+    "note": "contrastiveと再構成を組み合わせた系列表現。",
+    "source_urls": [
+      "https://github.com/Alrash/TimesURL"
+    ],
+    "verification": "著者公開コード"
+  },
+  {
+    "name": "TimeDRL＋分類器",
+    "category": "自己教師あり・事前学習",
+    "evidence": "汎用・筋電未検証",
+    "input": "多変量時系列",
+    "task": "表現学習→分類",
+    "note": "時点と系列の表現を分けて学習。",
+    "source_urls": [
+      "https://github.com/blacksnail789521/timedrl"
+    ],
+    "verification": "著者公開コード"
+  },
+  {
+    "name": "Mantis＋probe",
+    "category": "分類向け基盤モデル",
+    "evidence": "汎用・筋電未検証",
+    "input": "時系列",
+    "task": "系列分類",
+    "note": "凍結encoderの表現と分類器。公開論文の版で学習法に変更がある。",
+    "source_urls": [
+      "https://arxiv.org/abs/2502.15637"
+    ],
+    "verification": "原著要旨"
+  },
+  {
+    "name": "MantisV2＋probe",
+    "category": "分類向け基盤モデル",
+    "evidence": "汎用・筋電未検証",
+    "input": "時系列",
+    "task": "系列分類",
+    "note": "Mantis系の軽量改良encoder。Mantis+は同研究の学習変種として併記。",
+    "source_urls": [
+      "https://arxiv.org/abs/2602.17868"
+    ],
+    "verification": "原著要旨"
+  },
+  {
+    "name": "TS2Vec-FM＋probe",
+    "category": "分類向け基盤モデル",
+    "evidence": "汎用・筋電未検証",
+    "input": "可変長時系列",
+    "task": "系列分類",
+    "note": "2026年10月公開。TS2Vecの再利用型事前学習モデル。",
+    "source_urls": [
+      "https://arxiv.org/abs/2610.28602"
+    ],
+    "verification": "原著要旨"
+  },
+  {
+    "name": "RocketPFN",
+    "category": "分類向け基盤モデル",
+    "evidence": "汎用・筋電未検証",
+    "input": "ROCKET特徴＋ラベル付き参照",
+    "task": "系列分類",
+    "note": "ROCKETとTabPFNを結ぶpipeline。単独の新encoderではない。",
+    "source_urls": [
+      "https://arxiv.org/abs/2606.21786"
+    ],
+    "verification": "原著要旨"
+  },
+  {
+    "name": "TiCT",
+    "category": "分類向け基盤モデル",
+    "evidence": "汎用・筋電未検証",
+    "input": "主に単変量系列＋参照例",
+    "task": "系列分類",
+    "note": "合成データで事前学習したin-context分類。4chへの扱いは要設計。",
+    "source_urls": [
+      "https://arxiv.org/abs/2511.19694"
+    ],
+    "verification": "原著要旨"
+  },
+  {
+    "name": "TIC-FM",
+    "category": "分類向け基盤モデル",
+    "evidence": "汎用・筋電未検証",
+    "input": "系列encoder表現＋参照例",
+    "task": "系列分類",
+    "note": "adapterとlatent-memory Transformerのin-context推論。",
+    "source_urls": [
+      "https://arxiv.org/abs/2602.00620"
+    ],
+    "verification": "原著要旨"
+  },
+  {
+    "name": "TimEE",
+    "category": "分類向け基盤モデル",
+    "evidence": "汎用・筋電未検証",
+    "input": "系列＋ラベル付き参照",
+    "task": "系列分類",
+    "note": "end-to-endのin-context分類。",
+    "source_urls": [
+      "https://arxiv.org/abs/2607.07500"
+    ],
+    "verification": "原著要旨"
+  },
+  {
+    "name": "ChorusTIC",
+    "category": "分類向け基盤モデル",
+    "evidence": "汎用・筋電未検証",
+    "input": "異なるch数の多変量系列＋参照例",
+    "task": "系列分類",
+    "note": "時間・chの両方向を扱うin-contextモデル。",
+    "source_urls": [
+      "https://arxiv.org/abs/2608.24033"
+    ],
+    "verification": "原著要旨"
+  },
+  {
+    "name": "Tabular ResNet",
+    "category": "表形式ニューラル・基盤",
+    "evidence": "汎用・筋電未検証",
+    "input": "筋電から抽出した特徴ベクトル",
+    "task": "特徴分類",
+    "note": "残差MLP。時系列ResNetとは入力・役割が異なる。",
+    "source_urls": [
+      "https://github.com/LAMDA-Tabular/TALENT"
+    ],
+    "verification": "公式ベンチマークの実装一覧"
+  },
+  {
+    "name": "SELU SNN",
+    "category": "表形式ニューラル・基盤",
+    "evidence": "汎用・筋電未検証",
+    "input": "筋電から抽出した特徴ベクトル",
+    "task": "特徴分類",
+    "note": "self-normalizing NN。spiking NNではない。",
+    "source_urls": [
+      "https://github.com/LAMDA-Tabular/TALENT"
+    ],
+    "verification": "公式ベンチマークの実装一覧"
+  },
+  {
+    "name": "DANets",
+    "category": "表形式ニューラル・基盤",
+    "evidence": "汎用・筋電未検証",
+    "input": "筋電から抽出した特徴ベクトル",
+    "task": "特徴分類",
+    "note": "特徴をまとめるtabular構成。",
+    "source_urls": [
+      "https://github.com/LAMDA-Tabular/TALENT"
+    ],
+    "verification": "公式ベンチマークの実装一覧"
+  },
+  {
+    "name": "TabCaps",
+    "category": "表形式ニューラル・基盤",
+    "evidence": "汎用・筋電未検証",
+    "input": "筋電から抽出した特徴ベクトル",
+    "task": "特徴分類",
+    "note": "特徴ベクトルをcapsuleで扱う。",
+    "source_urls": [
+      "https://github.com/LAMDA-Tabular/TALENT"
+    ],
+    "verification": "公式ベンチマークの実装一覧"
+  },
+  {
+    "name": "DCNv2",
+    "category": "表形式ニューラル・基盤",
+    "evidence": "汎用・筋電未検証",
+    "input": "筋電から抽出した特徴ベクトル",
+    "task": "特徴分類",
+    "note": "特徴交差を明示的にモデル化。",
+    "source_urls": [
+      "https://github.com/LAMDA-Tabular/TALENT"
+    ],
+    "verification": "公式ベンチマークの実装一覧"
+  },
+  {
+    "name": "NODE",
+    "category": "表形式ニューラル・基盤",
+    "evidence": "汎用・筋電未検証",
+    "input": "筋電から抽出した特徴ベクトル",
+    "task": "特徴分類",
+    "note": "微分可能なoblivious tree ensemble。",
+    "source_urls": [
+      "https://github.com/LAMDA-Tabular/TALENT"
+    ],
+    "verification": "公式ベンチマークの実装一覧"
+  },
+  {
+    "name": "GrowNet",
+    "category": "表形式ニューラル・基盤",
+    "evidence": "汎用・筋電未検証",
+    "input": "筋電から抽出した特徴ベクトル",
+    "task": "特徴分類",
+    "note": "小型NNを逐次集約するboosting。",
+    "source_urls": [
+      "https://github.com/LAMDA-Tabular/TALENT"
+    ],
+    "verification": "公式ベンチマークの実装一覧"
+  },
+  {
+    "name": "TabNet",
+    "category": "表形式ニューラル・基盤",
+    "evidence": "汎用・筋電未検証",
+    "input": "筋電から抽出した特徴ベクトル",
+    "task": "特徴分類",
+    "note": "逐次attentionで特徴選択。",
+    "source_urls": [
+      "https://github.com/LAMDA-Tabular/TALENT"
+    ],
+    "verification": "公式ベンチマークの実装一覧"
+  },
+  {
+    "name": "TabR",
+    "category": "表形式ニューラル・基盤",
+    "evidence": "汎用・筋電未検証",
+    "input": "筋電から抽出した特徴ベクトル",
+    "task": "特徴分類",
+    "note": "学習例の検索を組み込む。",
+    "source_urls": [
+      "https://github.com/LAMDA-Tabular/TALENT"
+    ],
+    "verification": "公式ベンチマークの実装一覧"
+  },
+  {
+    "name": "ModernNCA",
+    "category": "表形式ニューラル・基盤",
+    "evidence": "汎用・筋電未検証",
+    "input": "筋電から抽出した特徴ベクトル",
+    "task": "特徴分類",
+    "note": "学習した距離空間で近傍を利用。",
+    "source_urls": [
+      "https://github.com/LAMDA-Tabular/TALENT"
+    ],
+    "verification": "公式ベンチマークの実装一覧"
+  },
+  {
+    "name": "AutoInt",
+    "category": "表形式ニューラル・基盤",
+    "evidence": "汎用・筋電未検証",
+    "input": "筋電から抽出した特徴ベクトル",
+    "task": "特徴分類",
+    "note": "特徴間attention。",
+    "source_urls": [
+      "https://github.com/LAMDA-Tabular/TALENT"
+    ],
+    "verification": "公式ベンチマークの実装一覧"
+  },
+  {
+    "name": "SAINT",
+    "category": "表形式ニューラル・基盤",
+    "evidence": "汎用・筋電未検証",
+    "input": "筋電から抽出した特徴ベクトル",
+    "task": "特徴分類",
+    "note": "行・列attention。",
+    "source_urls": [
+      "https://github.com/LAMDA-Tabular/TALENT"
+    ],
+    "verification": "公式ベンチマークの実装一覧"
+  },
+  {
+    "name": "TabTransformer",
+    "category": "表形式ニューラル・基盤",
+    "evidence": "汎用・筋電未検証",
+    "input": "筋電から抽出した特徴ベクトル",
+    "task": "特徴分類",
+    "note": "主にカテゴリ特徴の文脈化。数値のみの筋電では設計適合に注意。",
+    "source_urls": [
+      "https://github.com/LAMDA-Tabular/TALENT"
+    ],
+    "verification": "公式ベンチマークの実装一覧"
+  },
+  {
+    "name": "FT-Transformer",
+    "category": "表形式ニューラル・基盤",
+    "evidence": "汎用・筋電未検証",
+    "input": "筋電から抽出した特徴ベクトル",
+    "task": "特徴分類",
+    "note": "数値特徴もtoken化するTransformer。",
+    "source_urls": [
+      "https://github.com/LAMDA-Tabular/TALENT"
+    ],
+    "verification": "公式ベンチマークの実装一覧"
+  },
+  {
+    "name": "MLP＋TANGOS",
+    "category": "表形式ニューラル・基盤",
+    "evidence": "汎用・筋電未検証",
+    "input": "筋電から抽出した特徴ベクトル",
+    "task": "特徴分類",
+    "note": "gradient attributionに関する正則化構成。単独の新骨格ではない。",
+    "source_urls": [
+      "https://github.com/LAMDA-Tabular/TALENT"
+    ],
+    "verification": "公式ベンチマークの実装一覧"
+  },
+  {
+    "name": "SwitchTab",
+    "category": "表形式ニューラル・基盤",
+    "evidence": "汎用・筋電未検証",
+    "input": "筋電から抽出した特徴ベクトル",
+    "task": "特徴分類",
+    "note": "自己教師ありのencoder–decoder。",
+    "source_urls": [
+      "https://github.com/LAMDA-Tabular/TALENT"
+    ],
+    "verification": "公式ベンチマークの実装一覧"
+  },
+  {
+    "name": "PTaRL",
+    "category": "表形式ニューラル・基盤",
+    "evidence": "汎用・筋電未検証",
+    "input": "筋電から抽出した特徴ベクトル",
+    "task": "特徴分類",
+    "note": "prototype空間を使う学習構成。",
+    "source_urls": [
+      "https://github.com/LAMDA-Tabular/TALENT"
+    ],
+    "verification": "公式ベンチマークの実装一覧"
+  },
+  {
+    "name": "HyperFast",
+    "category": "表形式ニューラル・基盤",
+    "evidence": "汎用・筋電未検証",
+    "input": "筋電から抽出した特徴ベクトル",
+    "task": "特徴分類",
+    "note": "taskごとのNNをhypernetworkで生成。",
+    "source_urls": [
+      "https://github.com/LAMDA-Tabular/TALENT"
+    ],
+    "verification": "公式ベンチマークの実装一覧"
+  },
+  {
+    "name": "TabPTM",
+    "category": "表形式ニューラル・基盤",
+    "evidence": "汎用・筋電未検証",
+    "input": "筋電から抽出した特徴ベクトル",
+    "task": "特徴分類",
+    "note": "異なる表をmeta表現で扱う。",
+    "source_urls": [
+      "https://github.com/LAMDA-Tabular/TALENT"
+    ],
+    "verification": "公式ベンチマークの実装一覧"
+  },
+  {
+    "name": "BiSHop",
+    "category": "表形式ニューラル・基盤",
+    "evidence": "汎用・筋電未検証",
+    "input": "筋電から抽出した特徴ベクトル",
+    "task": "特徴分類",
+    "note": "sparse Hopfield型の表形式モデル。",
+    "source_urls": [
+      "https://github.com/LAMDA-Tabular/TALENT"
+    ],
+    "verification": "公式ベンチマークの実装一覧"
+  },
+  {
+    "name": "ProtoGate",
+    "category": "表形式ニューラル・基盤",
+    "evidence": "汎用・筋電未検証",
+    "input": "筋電から抽出した特徴ベクトル",
+    "task": "特徴分類",
+    "note": "高次元少数例での特徴選択・prototype学習。",
+    "source_urls": [
+      "https://github.com/LAMDA-Tabular/TALENT"
+    ],
+    "verification": "公式ベンチマークの実装一覧"
+  },
+  {
+    "name": "RealMLP",
+    "category": "表形式ニューラル・基盤",
+    "evidence": "汎用・筋電未検証",
+    "input": "筋電から抽出した特徴ベクトル",
+    "task": "特徴分類",
+    "note": "表形式向けに設計したMLP。",
+    "source_urls": [
+      "https://github.com/LAMDA-Tabular/TALENT"
+    ],
+    "verification": "公式ベンチマークの実装一覧"
+  },
+  {
+    "name": "MLP-PLR",
+    "category": "表形式ニューラル・基盤",
+    "evidence": "汎用・筋電未検証",
+    "input": "筋電から抽出した特徴ベクトル",
+    "task": "特徴分類",
+    "note": "周期的な数値埋め込みとMLP。",
+    "source_urls": [
+      "https://github.com/LAMDA-Tabular/TALENT"
+    ],
+    "verification": "公式ベンチマークの実装一覧"
+  },
+  {
+    "name": "ExcelFormer",
+    "category": "表形式ニューラル・基盤",
+    "evidence": "汎用・筋電未検証",
+    "input": "筋電から抽出した特徴ベクトル",
+    "task": "特徴分類",
+    "note": "表形式向けattentionの改良。",
+    "source_urls": [
+      "https://github.com/LAMDA-Tabular/TALENT"
+    ],
+    "verification": "公式ベンチマークの実装一覧"
+  },
+  {
+    "name": "GRANDE",
+    "category": "表形式ニューラル・基盤",
+    "evidence": "汎用・筋電未検証",
+    "input": "筋電から抽出した特徴ベクトル",
+    "task": "特徴分類",
+    "note": "軸に沿う木ensembleを勾配で学習。",
+    "source_urls": [
+      "https://github.com/LAMDA-Tabular/TALENT"
+    ],
+    "verification": "公式ベンチマークの実装一覧"
+  },
+  {
+    "name": "AMFormer",
+    "category": "表形式ニューラル・基盤",
+    "evidence": "汎用・筋電未検証",
+    "input": "筋電から抽出した特徴ベクトル",
+    "task": "特徴分類",
+    "note": "加算・乗算attentionを利用。",
+    "source_urls": [
+      "https://github.com/LAMDA-Tabular/TALENT"
+    ],
+    "verification": "公式ベンチマークの実装一覧"
+  },
+  {
+    "name": "Trompt",
+    "category": "表形式ニューラル・基盤",
+    "evidence": "汎用・筋電未検証",
+    "input": "筋電から抽出した特徴ベクトル",
+    "task": "特徴分類",
+    "note": "promptを用いた表形式学習。",
+    "source_urls": [
+      "https://github.com/LAMDA-Tabular/TALENT"
+    ],
+    "verification": "公式ベンチマークの実装一覧"
+  },
+  {
+    "name": "TabM",
+    "category": "表形式ニューラル・基盤",
+    "evidence": "汎用・筋電未検証",
+    "input": "筋電から抽出した特徴ベクトル",
+    "task": "特徴分類",
+    "note": "パラメータを共有するMLP ensemble。",
+    "source_urls": [
+      "https://github.com/LAMDA-Tabular/TALENT"
+    ],
+    "verification": "公式ベンチマークの実装一覧"
+  },
+  {
+    "name": "Mambular",
+    "category": "表形式ニューラル・基盤",
+    "evidence": "汎用・筋電未検証",
+    "input": "特徴ベクトル",
+    "task": "特徴分類",
+    "note": "表の特徴を状態空間モデルで扱う。",
+    "source_urls": [
+      "https://deeptab.readthedocs.io/en/stable/getting_started/overview.html"
+    ],
+    "verification": "公式実装一覧"
+  },
+  {
+    "name": "MambaTab",
+    "category": "表形式ニューラル・基盤",
+    "evidence": "汎用・筋電未検証",
+    "input": "特徴ベクトル",
+    "task": "特徴分類",
+    "note": "表形式向けMamba構成。",
+    "source_urls": [
+      "https://deeptab.readthedocs.io/en/stable/getting_started/overview.html"
+    ],
+    "verification": "公式実装一覧"
+  },
+  {
+    "name": "MambAttention",
+    "category": "表形式ニューラル・基盤",
+    "evidence": "汎用・筋電未検証",
+    "input": "特徴ベクトル",
+    "task": "特徴分類",
+    "note": "状態空間とattentionの複合。",
+    "source_urls": [
+      "https://deeptab.readthedocs.io/en/stable/getting_started/overview.html"
+    ],
+    "verification": "公式実装一覧"
+  },
+  {
+    "name": "ENODE",
+    "category": "表形式ニューラル・基盤",
+    "evidence": "汎用・筋電未検証",
+    "input": "特徴ベクトル",
+    "task": "特徴分類",
+    "note": "NODE系のensemble構成。",
+    "source_urls": [
+      "https://deeptab.readthedocs.io/en/stable/getting_started/overview.html"
+    ],
+    "verification": "公式実装一覧"
+  },
+  {
+    "name": "NDTF",
+    "category": "表形式ニューラル・基盤",
+    "evidence": "汎用・筋電未検証",
+    "input": "特徴ベクトル",
+    "task": "特徴分類",
+    "note": "ニューラルな木の森林。",
+    "source_urls": [
+      "https://deeptab.readthedocs.io/en/stable/getting_started/overview.html"
+    ],
+    "verification": "公式実装一覧"
+  },
+  {
+    "name": "TabulaRNN",
+    "category": "表形式ニューラル・基盤",
+    "evidence": "汎用・筋電未検証",
+    "input": "特徴ベクトル",
+    "task": "特徴分類",
+    "note": "特徴を再帰的に処理する表形式構成。",
+    "source_urls": [
+      "https://deeptab.readthedocs.io/en/stable/getting_started/overview.html"
+    ],
+    "verification": "公式実装一覧"
+  },
+  {
+    "name": "TabICL／TabICLv2",
+    "category": "表形式ニューラル・基盤",
+    "evidence": "汎用・筋電未検証",
+    "input": "特徴表＋ラベル付き参照",
+    "task": "特徴分類",
+    "note": "表形式in-context学習。版の違いは同じ系列にまとめる。",
+    "source_urls": [
+      "https://github.com/soda-inria/tabicl"
+    ],
+    "verification": "著者公開コード"
+  },
+  {
+    "name": "TabDPT",
+    "category": "表形式ニューラル・基盤",
+    "evidence": "汎用・筋電未検証",
+    "input": "特徴表＋参照例",
+    "task": "特徴分類",
+    "note": "実データの自己教師あり学習・検索を使う。",
+    "source_urls": [
+      "https://arxiv.org/abs/2410.18164"
+    ],
+    "verification": "原著要旨"
+  },
+  {
+    "name": "TabSTAR",
+    "category": "表形式ニューラル・基盤",
+    "evidence": "汎用・筋電未検証",
+    "input": "意味付きの列・テキスト特徴",
+    "task": "特徴分類",
+    "note": "テキスト特徴を含む表に重点。16個の数値だけでは強みの適合が低い候補。",
+    "source_urls": [
+      "https://arxiv.org/abs/2505.18125"
+    ],
+    "verification": "原著要旨"
+  },
+  {
+    "name": "Perceptron",
+    "category": "特徴量分類・学習方式の追加",
+    "evidence": "一般",
+    "input": "現行16特徴、または追加の集約特徴",
+    "task": "母音・単語の分類",
+    "note": "オンライン更新できる線形比較基準。多層MLPとは別。",
+    "source_urls": [
+      "https://scikit-learn.org/stable/modules/linear_model.html"
+    ],
+    "verification": "公式資料で構成・実装を確認。顔筋電での成績は未検証"
+  },
+  {
+    "name": "Passive-Aggressive classifier",
+    "category": "特徴量分類・学習方式の追加",
+    "evidence": "一般",
+    "input": "現行16特徴、または追加の集約特徴",
+    "task": "母音・単語の分類",
+    "note": "誤りに応じて更新する線形オンライン学習。",
+    "source_urls": [
+      "https://jmlr.org/beta/papers/v7/crammer06a.html"
+    ],
+    "verification": "原論文の書誌・要旨を確認。顔筋電は未検証"
+  },
+  {
+    "name": "Radius Neighbors classifier",
+    "category": "特徴量分類・学習方式の追加",
+    "evidence": "一般",
+    "input": "現行16特徴、または追加の集約特徴",
+    "task": "母音・単語の分類",
+    "note": "近傍の個数ではなく半径を指定。近傍なしの場合の処理が必要。",
+    "source_urls": [
+      "https://scikit-learn.org/stable/modules/neighbors.html"
+    ],
+    "verification": "公式資料で構成・実装を確認。顔筋電での成績は未検証"
+  },
+  {
+    "name": "NCA＋kNN",
+    "category": "特徴量分類・学習方式の追加",
+    "evidence": "一般",
+    "input": "現行16特徴、または追加の集約特徴",
+    "task": "母音・単語の分類",
+    "note": "距離を学習してからkNN。NCA単体を認識器とは数えない。",
+    "source_urls": [
+      "https://scikit-learn.org/stable/modules/neighbors.html"
+    ],
+    "verification": "公式資料で構成・実装を確認。顔筋電での成績は未検証"
+  },
+  {
+    "name": "Kernel Density Bayes classifier",
+    "category": "特徴量分類・学習方式の追加",
+    "evidence": "転用",
+    "input": "現行16特徴、または追加の集約特徴",
+    "task": "母音・単語の分類",
+    "note": "クラス別KDEと事前確率から判定する構成案。KDE単体は密度推定器。",
+    "source_urls": [
+      "https://scikit-learn.org/stable/modules/density.html"
+    ],
+    "verification": "公式資料で構成・実装を確認。顔筋電での成績は未検証"
+  },
+  {
+    "name": "Relevance Vector Machine",
+    "category": "特徴量分類・学習方式の追加",
+    "evidence": "一般",
+    "input": "現行16特徴、または追加の集約特徴",
+    "task": "母音・単語の分類",
+    "note": "疎なベイズ基底関数モデル。SVMと同一ではない。",
+    "source_urls": [
+      "https://www.jmlr.org/papers/volume1/tipping01a/tipping01a.pdf"
+    ],
+    "verification": "原論文の分類モデルを確認。顔筋電は未検証"
+  },
+  {
+    "name": "RBF Network",
+    "category": "特徴量分類・学習方式の追加",
+    "evidence": "一般",
+    "input": "現行16特徴、または追加の集約特徴",
+    "task": "母音・単語の分類",
+    "note": "RBF隠れ層と出力層。RBFカーネルSVMとは学習方式が異なる。",
+    "source_urls": [
+      "https://sci2s.ugr.es/keel/pdf/algorithm/articulo/1988-Broomhead-CS.pdf"
+    ],
+    "verification": "原論文の研究機関公開版を確認。顔筋電は未検証"
+  },
+  {
+    "name": "Extreme Learning Machine",
+    "category": "特徴量分類・学習方式の追加",
+    "evidence": "一般",
+    "input": "現行16特徴、または追加の集約特徴",
+    "task": "母音・単語の分類",
+    "note": "固定ランダム隠れ層と出力重みの推定。ランダム種の影響も評価する。",
+    "source_urls": [
+      "https://extreme-learning-machines.org/pdf/ELM-NC-2006.pdf"
+    ],
+    "verification": "原論文本文を確認。顔筋電は未検証"
+  },
+  {
+    "name": "KAN＋分類出力",
+    "category": "特徴量分類・学習方式の追加",
+    "evidence": "転用",
+    "input": "現行16特徴、または追加の集約特徴",
+    "task": "母音・単語の分類",
+    "note": "学習可能な一変数関数を辺に置くネットワーク。少数データで優位とは未確認。",
+    "source_urls": [
+      "https://arxiv.org/abs/2404.19756"
+    ],
+    "verification": "原論文を確認。分類出力と筋電への適用は設計が必要"
+  },
+  {
+    "name": "Explainable Boosting Machine",
+    "category": "特徴量分類・学習方式の追加",
+    "evidence": "一般",
+    "input": "現行16特徴、または追加の集約特徴",
+    "task": "母音・単語の分類",
+    "note": "特徴ごとの寄与を調べる比較候補。解釈しやすさと未知セッション性能は別。",
+    "source_urls": [
+      "https://interpret.ml/docs/ebm.html"
+    ],
+    "verification": "公式資料で構成・実装を確認。顔筋電での成績は未検証"
+  },
+  {
+    "name": "Bagging classifier",
+    "category": "特徴量分類・学習方式の追加",
+    "evidence": "一般",
+    "input": "現行16特徴、または追加の集約特徴",
+    "task": "母音・単語の分類",
+    "note": "基底分類器を再標本化して集約する構成。Random Forestと同義ではない。",
+    "source_urls": [
+      "https://scikit-learn.org/stable/modules/ensemble.html"
+    ],
+    "verification": "公式資料で構成・実装を確認。顔筋電での成績は未検証"
+  },
+  {
+    "name": "Soft Voting ensemble",
+    "category": "特徴量分類・学習方式の追加",
+    "evidence": "一般",
+    "input": "現行16特徴、または追加の集約特徴",
+    "task": "母音・単語の分類",
+    "note": "異なる分類器の校正済み確率を集約。個別モデルを新規原理と数え直さない。",
+    "source_urls": [
+      "https://scikit-learn.org/stable/modules/ensemble.html"
+    ],
+    "verification": "公式資料で構成・実装を確認。顔筋電での成績は未検証"
+  },
+  {
+    "name": "Stacking classifier",
+    "category": "特徴量分類・学習方式の追加",
+    "evidence": "一般",
+    "input": "現行16特徴、または追加の集約特徴",
+    "task": "母音・単語の分類",
+    "note": "検証外予測を使って結合器を学習。内外の分割が必要。",
+    "source_urls": [
+      "https://scikit-learn.org/stable/modules/ensemble.html"
+    ],
+    "verification": "公式資料で構成・実装を確認。顔筋電での成績は未検証"
+  },
+  {
+    "name": "Balanced Bagging",
+    "category": "特徴量分類・学習方式の追加",
+    "evidence": "一般",
+    "input": "現行16特徴、または追加の集約特徴",
+    "task": "母音・単語の分類",
+    "note": "不均衡対策を組み込むBagging。母音が均衡なら必須ではない。",
+    "source_urls": [
+      "https://imbalanced-learn.org/stable/ensemble.html"
+    ],
+    "verification": "公式資料で構成・実装を確認。顔筋電での成績は未検証"
+  },
+  {
+    "name": "Balanced Random Forest",
+    "category": "特徴量分類・学習方式の追加",
+    "evidence": "一般",
+    "input": "現行16特徴、または追加の集約特徴",
+    "task": "母音・単語の分類",
+    "note": "均衡化した標本で木を学習。通常RFの変種。",
+    "source_urls": [
+      "https://imbalanced-learn.org/stable/ensemble.html"
+    ],
+    "verification": "公式資料で構成・実装を確認。顔筋電での成績は未検証"
+  },
+  {
+    "name": "RUSBoost",
+    "category": "特徴量分類・学習方式の追加",
+    "evidence": "一般",
+    "input": "現行16特徴、または追加の集約特徴",
+    "task": "母音・単語の分類",
+    "note": "ランダムな多数クラス削減を組み込むBoosting。",
+    "source_urls": [
+      "https://imbalanced-learn.org/stable/ensemble.html"
+    ],
+    "verification": "公式資料で構成・実装を確認。顔筋電での成績は未検証"
+  },
+  {
+    "name": "EasyEnsemble",
+    "category": "特徴量分類・学習方式の追加",
+    "evidence": "一般",
+    "input": "現行16特徴、または追加の集約特徴",
+    "task": "母音・単語の分類",
+    "note": "多数クラスの部分集合から複数の分類器を構成。",
+    "source_urls": [
+      "https://imbalanced-learn.org/stable/ensemble.html"
+    ],
+    "verification": "公式資料で構成・実装を確認。顔筋電での成績は未検証"
+  },
+  {
+    "name": "Label Propagation",
+    "category": "特徴量分類・学習方式の追加",
+    "evidence": "一般",
+    "input": "現行16特徴、または追加の集約特徴",
+    "task": "母音・単語の分類",
+    "note": "ラベル付き・未ラベル特徴のグラフを使う。テストデータの扱いを明示する。",
+    "source_urls": [
+      "https://scikit-learn.org/stable/modules/semi_supervised.html"
+    ],
+    "verification": "公式資料で構成・実装を確認。顔筋電での成績は未検証"
+  },
+  {
+    "name": "Label Spreading",
+    "category": "特徴量分類・学習方式の追加",
+    "evidence": "一般",
+    "input": "現行16特徴、または追加の集約特徴",
+    "task": "母音・単語の分類",
+    "note": "グラフによる半教師あり学習。Label Propagationと近縁。",
+    "source_urls": [
+      "https://scikit-learn.org/stable/modules/semi_supervised.html"
+    ],
+    "verification": "公式資料で構成・実装を確認。顔筋電での成績は未検証"
+  },
+  {
+    "name": "Self-training＋基底分類器",
+    "category": "特徴量分類・学習方式の追加",
+    "evidence": "一般",
+    "input": "現行16特徴、または追加の集約特徴",
+    "task": "母音・単語の分類",
+    "note": "擬似ラベルを追加する学習構成。独立した新アーキテクチャではない。",
+    "source_urls": [
+      "https://scikit-learn.org/stable/modules/semi_supervised.html"
+    ],
+    "verification": "公式資料で構成・実装を確認。顔筋電での成績は未検証"
+  },
+  {
+    "name": "Jasper＋CTC",
+    "category": "音声認識アーキテクチャからの転用",
+    "evidence": "転用",
+    "input": "筋電の時系列特徴へ入力部を置換",
+    "task": "連続発話→文字列",
+    "note": "畳み込みの深い音声認識器。入力層とラベルを筋電用に再設計する。",
+    "source_urls": [
+      "https://docs.nvidia.com/nemo-framework/user-guide/latest/nemotoolkit/asr/models.html"
+    ],
+    "verification": "公式ASR資料を確認。顔筋電の実証ではない"
+  },
+  {
+    "name": "QuartzNet＋CTC",
+    "category": "音声認識アーキテクチャからの転用",
+    "evidence": "転用",
+    "input": "筋電の時系列特徴へ入力部を置換",
+    "task": "連続発話→文字列",
+    "note": "Jasper系の分離畳み込み。音声の学習済み重みを生筋電へ直接適用できるとはしない。",
+    "source_urls": [
+      "https://docs.nvidia.com/nemo-framework/user-guide/latest/nemotoolkit/asr/models.html"
+    ],
+    "verification": "公式ASR資料を確認。顔筋電の実証ではない"
+  },
+  {
+    "name": "Citrinet＋CTC",
+    "category": "音声認識アーキテクチャからの転用",
+    "evidence": "転用",
+    "input": "筋電の時系列特徴へ入力部を置換",
+    "task": "連続発話→文字列",
+    "note": "QuartzNet系、SE機構とサブワード出力。文章の筋電データが必要。",
+    "source_urls": [
+      "https://docs.nvidia.com/nemo-framework/user-guide/latest/nemotoolkit/asr/models.html"
+    ],
+    "verification": "公式ASR資料を確認。顔筋電の実証ではない"
+  },
+  {
+    "name": "ContextNet＋Transducer",
+    "category": "音声認識アーキテクチャからの転用",
+    "evidence": "転用",
+    "input": "筋電の時系列特徴へ入力部を置換",
+    "task": "連続発話→文字列",
+    "note": "畳み込みencoderとTransducer。語彙・系列ラベルと筋電向け入力が必要。",
+    "source_urls": [
+      "https://docs.nvidia.com/nemo-framework/user-guide/latest/nemotoolkit/asr/models.html"
+    ],
+    "verification": "公式ASR資料を確認。顔筋電の実証ではない"
+  },
+  {
+    "name": "FastConformer＋CTC／RNNT",
+    "category": "音声認識アーキテクチャからの転用",
+    "evidence": "転用",
+    "input": "筋電の時系列特徴へ入力部を置換",
+    "task": "連続発話→文字列",
+    "note": "効率化したConformer。複数デコーダを別モデルとして水増ししない。",
+    "source_urls": [
+      "https://docs.nvidia.com/nemo-framework/user-guide/latest/nemotoolkit/asr/models.html"
+    ],
+    "verification": "公式ASR資料を確認。顔筋電の実証ではない"
+  },
+  {
+    "name": "RNN-Transducer",
+    "category": "音声認識アーキテクチャからの転用",
+    "evidence": "転用",
+    "input": "筋電の時系列特徴へ入力部を置換",
+    "task": "連続発話→文字列",
+    "note": "encoder・予測器・結合器で系列変換。損失だけを独立分類器とは扱わない。",
+    "source_urls": [
+      "https://arxiv.org/abs/1211.3711"
+    ],
+    "verification": "音声認識の原論文を確認。顔筋電は未検証"
+  },
+  {
+    "name": "Branchformer＋系列decoder",
+    "category": "音声認識アーキテクチャからの転用",
+    "evidence": "転用",
+    "input": "筋電の時系列特徴へ入力部を置換",
+    "task": "連続発話→文字列",
+    "note": "注意とcgMLPの並列枝。4ch筋電への効果は未検証。",
+    "source_urls": [
+      "https://arxiv.org/abs/2207.02971"
+    ],
+    "verification": "音声認識の原論文を確認。顔筋電は未検証"
+  },
+  {
+    "name": "E-Branchformer＋系列decoder",
+    "category": "音声認識アーキテクチャからの転用",
+    "evidence": "転用",
+    "input": "筋電の時系列特徴へ入力部を置換",
+    "task": "連続発話→文字列",
+    "note": "Branchformerの結合処理を改良した系列encoder。",
+    "source_urls": [
+      "https://arxiv.org/abs/2210.00077"
+    ],
+    "verification": "音声認識の原論文を確認。顔筋電は未検証"
+  },
+  {
+    "name": "Squeezeformer＋CTC",
+    "category": "音声認識アーキテクチャからの転用",
+    "evidence": "転用",
+    "input": "筋電の時系列特徴へ入力部を置換",
+    "task": "連続発話→文字列",
+    "note": "効率を重視する音声系列encoder。筋電への転用は再学習が必要。",
+    "source_urls": [
+      "https://arxiv.org/abs/2206.00888"
+    ],
+    "verification": "音声認識の原論文を確認。顔筋電は未検証"
+  },
+  {
+    "name": "Zipformer＋CTC／Transducer",
+    "category": "音声認識アーキテクチャからの転用",
+    "evidence": "転用",
+    "input": "筋電の時系列特徴へ入力部を置換",
+    "task": "連続発話→文字列",
+    "note": "複数の時間解像度で処理する音声encoder。",
+    "source_urls": [
+      "https://arxiv.org/abs/2310.11230"
+    ],
+    "verification": "音声認識の原論文を確認。顔筋電は未検証"
+  },
+  {
+    "name": "PhonoBridge",
+    "category": "筋電専用研究",
+    "evidence": "無声筋電",
+    "input": "ch別特徴・ch融合・電極埋込み→音素",
+    "task": "開語彙の文字列認識",
+    "note": "音素をLLMで復元し、前段の誤り傾向に基づくEPGAで学習。2026年10月プレプリント。",
+    "source_urls": [
+      "https://arxiv.org/abs/2610.27678"
+    ],
+    "verification": "原著要旨"
+  },
+  {
+    "name": "Heterogeneous-electrode multi-task decoder（Inoue系）",
+    "category": "複合センサ研究",
+    "evidence": "筋電＋EEG",
+    "input": "異なる電極配置・参加者・データセット",
+    "task": "日本語単語分類・他言語への転移",
+    "note": "2025年。電極構成の異なるEEG/EMGを共通処理へ結びつける。筋電単独4chとは区別。",
+    "source_urls": [
+      "https://www.isca-archive.org/interspeech_2025/inoue25b_interspeech.pdf"
+    ],
+    "verification": "原著本文"
+  },
+  {
+    "name": "NASA wavelet＋SCG neural classifier",
+    "category": "筋電専用研究",
+    "evidence": "顎下・喉の筋電",
+    "input": "complex wavelet特徴",
+    "task": "6小語彙の分類",
+    "note": "2003年。trust-region scaled conjugate gradientで学習するNN。小型MLPと同じ大分類だが、歴史的な専用構成として記録。",
+    "source_urls": [
+      "https://ntrs.nasa.gov/citations/20030018896"
+    ],
+    "verification": "研究機関公開の原著要旨"
+  }
+]
