@@ -1,0 +1,3 @@
+# 縮小LDA（SL001）とMiniRocket＋Ridge（SL032）の比較用
+-r requirements.txt
+aeon==1.6.0

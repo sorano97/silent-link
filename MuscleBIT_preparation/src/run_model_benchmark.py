@@ -387,10 +387,18 @@ def worker(model_id,task):
         print('already running',model_id,task,flush=True);raise SystemExit(75)
     guard.seek(0);guard.truncate();guard.write(str(os.getpid()));guard.flush()
     result=dict(model=spec,task=task,seed=SEED,status='error')
-    from importlib.metadata import version
-    result['software']={name:version(name) for name in ['numpy','scipy','scikit-learn','torch','aeon','pyriemann','keras']}
+    from importlib.metadata import PackageNotFoundError, version
+    packages = ['numpy', 'scipy', 'scikit-learn', 'torch', 'aeon', 'pyriemann', 'keras']
+    if spec['kind'] == 's5_jax':
+        packages.extend(['jax', 'jaxlib', 'flax', 'optax'])
+    result['software'] = {}
+    for name in packages:
+        try:
+            result['software'][name] = version(name)
+        except PackageNotFoundError:
+            # The estimator imports its own dependencies. Record versions of installed packages only.
+            pass
     result['code_sha256']={p.name:hashlib.sha256(p.read_bytes()).hexdigest() for p in [Path(__file__),Path(__file__).with_name('model_benchmark_registry.py'),Path(__file__).with_name('model_benchmark_torch.py'),Path(__file__).with_name('model_benchmark_extra.py'),Path(__file__).with_name('model_benchmark_ssl_more.py'),Path(__file__).with_name('model_benchmark_s5.py')]}
-    if spec['kind']=='s5_jax':result['software'].update({name:version(name) for name in ['jax','jaxlib','flax','optax']})
     path=OUT/'runs'/f'{model_id}_{task}.json'
     (OUT/'partial').mkdir(exist_ok=True)
     partial_path=OUT/'partial'/f'{model_id}_{task}.json'
